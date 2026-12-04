@@ -1,0 +1,1607 @@
+{
+  "retrieved": "2026-12-01",
+  "coverage": "Search-indexed official BattleBots WCVII robot profiles; Episode 701-719 only; profile coverage incomplete",
+  "profiles": [
+    {
+      "name": "Beta",
+      "type": "Hammer",
+      "url": "https://battlebots.com/robot/beta-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Kraken vs Beta",
+          "result": "Beta by JD"
+        },
+        {
+          "episode": "708",
+          "matchup": "Beta vs Shatter",
+          "result": "Beta by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Beta vs Black Dragon",
+          "result": "Black Dragon by KO 1m10s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Bloodsport vs Beta",
+          "result": "Beta by JD"
+        },
+        {
+          "episode": "717",
+          "matchup": "Beta vs Whiplash",
+          "result": "Whiplash by KO 52s"
+        }
+      ]
+    },
+    {
+      "name": "Banshee",
+      "type": "Flipper",
+      "url": "https://battlebots.com/robot/banshee-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Switchback vs Banshee",
+          "result": "Switchback by JD"
+        },
+        {
+          "episode": "706",
+          "matchup": "Banshee vs Valkyrie",
+          "result": "Banshee by JD"
+        },
+        {
+          "episode": "710",
+          "matchup": "Emulsifier vs Banshee",
+          "result": "Emulsifier by KO 1m50s"
+        },
+        {
+          "episode": "715",
+          "matchup": "Blip vs Banshee",
+          "result": "Blip by JD"
+        }
+      ]
+    },
+    {
+      "name": "Big Dill",
+      "type": "Lifter",
+      "url": "https://battlebots.com/robot/big-dill-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Big Dill vs HiJinx",
+          "result": "HiJinx by KO 1m52s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Big Dill vs Skorpios",
+          "result": "Skorpios by KO 1m26s"
+        },
+        {
+          "episode": "709",
+          "matchup": "MaDCaTter vs Big Dill",
+          "result": "MaDCaTter by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "Big Dill vs Free Shipping",
+          "result": "Big Dill by KO 2m9s"
+        }
+      ]
+    },
+    {
+      "name": "Black Dragon",
+      "type": "Egg Beater Spinner",
+      "url": "https://battlebots.com/robot/black-dragon-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Black Dragon vs Monsoon",
+          "result": "Black Dragon by KO 2m5s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Quantum vs Black Dragon",
+          "result": "Quantum by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Beta vs Black Dragon",
+          "result": "Black Dragon by KO 1m10s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Black Dragon vs Riptide",
+          "result": "Riptide by KO 1m1s"
+        },
+        {
+          "episode": "717",
+          "matchup": "RIPeroni vs Black Dragon",
+          "result": "Black Dragon by KO 2m57s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Black Dragon vs Ribbot",
+          "result": "Ribbot by KO 2m14s"
+        }
+      ]
+    },
+    {
+      "name": "Claw Viper",
+      "type": "Lifter",
+      "url": "https://battlebots.com/robot/claw-viper-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Claw Viper vs Ominous",
+          "result": "Claw Viper by KO 2m46s"
+        },
+        {
+          "episode": "705",
+          "matchup": "Claw Viper vs Ribbot",
+          "result": "Claw Viper by JD"
+        },
+        {
+          "episode": "707",
+          "matchup": "Claw Viper vs Overhaul",
+          "result": "Claw Viper by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "HyperShock vs Claw Viper",
+          "result": "HyperShock by KO 1m19s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Claw Viper vs MaDCaTter",
+          "result": "MaDCaTter by JD"
+        }
+      ]
+    },
+    {
+      "name": "Blip",
+      "type": "Flipper",
+      "url": "https://battlebots.com/robot/blip-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "End Game vs Blip",
+          "result": "End Game by JD"
+        },
+        {
+          "episode": "705",
+          "matchup": "Blip vs HUGE",
+          "result": "HUGE by JD"
+        },
+        {
+          "episode": "708",
+          "matchup": "Tantrum vs Blip",
+          "result": "Blip by JD"
+        },
+        {
+          "episode": "715",
+          "matchup": "Blip vs Banshee",
+          "result": "Blip by JD"
+        },
+        {
+          "episode": "717",
+          "matchup": "SawBlaze vs Blip",
+          "result": "SawBlaze by JD"
+        }
+      ]
+    },
+    {
+      "name": "Emulsifier",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/emulsifier-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Emulsifier vs Fusion",
+          "result": "Fusion by JD"
+        },
+        {
+          "episode": "704",
+          "matchup": "Emulsifier vs Malice",
+          "result": "Malice by KO 1m52s"
+        },
+        {
+          "episode": "710",
+          "matchup": "Emulsifier vs Banshee",
+          "result": "Emulsifier by KO 1m50s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Emulsifier vs Quantum",
+          "result": "Quantum by JD"
+        }
+      ]
+    },
+    {
+      "name": "Copperhead",
+      "type": "Drum spinner",
+      "url": "https://battlebots.com/robot/copperhead-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Bloodsport vs Copperhead",
+          "result": "Copperhead by KO 35s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Triton vs Copperhead",
+          "result": "Copperhead by JD"
+        },
+        {
+          "episode": "710",
+          "matchup": "Kraken vs Copperhead",
+          "result": "Copperhead by KO 1m26s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Copperhead vs RIPeroni",
+          "result": "RIPeroni by KO 44s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Copperhead vs Rotator",
+          "result": "Copperhead by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "End Game vs Copperhead",
+          "result": "Copperhead by JD"
+        },
+        {
+          "episode": "719",
+          "matchup": "HUGE vs Copperhead",
+          "result": "HUGE by KO 1m59s"
+        },
+        {
+          "episode": "719",
+          "matchup": "Riptide vs Copperhead",
+          "result": "Copperhead by JD"
+        }
+      ]
+    },
+    {
+      "name": "Cobalt",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/cobalt-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Cobalt vs Death Roll",
+          "result": "Cobalt by KO 1m27s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Minotaur vs Cobalt",
+          "result": "Minotaur by KO 2m54s"
+        },
+        {
+          "episode": "711",
+          "matchup": "Overhaul vs Cobalt",
+          "result": "Cobalt by KO 2m26s"
+        },
+        {
+          "episode": "715",
+          "matchup": "Lucky vs Cobalt",
+          "result": "Cobalt by KO 39s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Cobalt vs Monsoon",
+          "result": "Monsoon by KO 1m48s"
+        }
+      ]
+    },
+    {
+      "name": "End Game",
+      "type": "Bar spinner (vertical)",
+      "url": "https://battlebots.com/robot/end-game-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "End Game vs Blip",
+          "result": "End Game by JD"
+        },
+        {
+          "episode": "706",
+          "matchup": "RIPeroni vs End Game",
+          "result": "RIPeroni by KO 1m37s"
+        },
+        {
+          "episode": "709",
+          "matchup": "End Game vs HyperShock",
+          "result": "End Game by KO 2m37s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Gigabyte vs End Game",
+          "result": "End Game by KO 43s"
+        },
+        {
+          "episode": "716",
+          "matchup": "End Game vs Tantrum",
+          "result": "End Game by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "End Game vs Copperhead",
+          "result": "Copperhead by JD"
+        }
+      ]
+    },
+    {
+      "name": "Free Shipping",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/free-shipping-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Free Shipping vs Gigabyte",
+          "result": "Free Shipping by KO 2m1s"
+        },
+        {
+          "episode": "705",
+          "matchup": "Free Shipping vs Minotaur",
+          "result": "Minotaur by KO 2m1s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Free Shipping vs Hydra",
+          "result": "Hydra by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "Big Dill vs Free Shipping",
+          "result": "Big Dill by KO 2m9s"
+        }
+      ]
+    },
+    {
+      "name": "Fusion",
+      "type": "Vertical Drum, Horizontal Disc combo",
+      "url": "https://battlebots.com/robot/fusion-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Emulsifier vs Fusion",
+          "result": "Fusion by JD"
+        },
+        {
+          "episode": "705",
+          "matchup": "Witch Doctor vs Fusion",
+          "result": "Witch Doctor by JD"
+        },
+        {
+          "episode": "708",
+          "matchup": "HUGE vs Fusion",
+          "result": "HUGE by KO 44s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Rotator vs Fusion",
+          "result": "Rotator by KO 1m53s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Minotaur vs Fusion",
+          "result": "Minotaur by KO 42s"
+        }
+      ]
+    },
+    {
+      "name": "Gruff",
+      "type": "Lifter/Grappler + Torch",
+      "url": "https://battlebots.com/robot/gruff-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "RIPeroni vs Gruff",
+          "result": "Gruff by JD"
+        },
+        {
+          "episode": "704",
+          "matchup": "Gruff vs Quantum",
+          "result": "Quantum by KO 2m52s"
+        },
+        {
+          "episode": "709",
+          "matchup": "Gruff vs Witch Doctor",
+          "result": "Witch Doctor by KO 1m35s"
+        },
+        {
+          "episode": "712",
+          "matchup": "Malice vs Gruff",
+          "result": "Malice by KO 1m30s"
+        }
+      ]
+    },
+    {
+      "name": "HiJinx",
+      "type": "Bar spinner (horizontal)",
+      "url": "https://battlebots.com/robot/hijinx-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Big Dill vs HiJinx",
+          "result": "HiJinx by KO 1m52s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Captain Shrederator vs HiJinx",
+          "result": "Captain Shrederator by KO 2m22s"
+        },
+        {
+          "episode": "709",
+          "matchup": "RIPeroni vs HiJinx",
+          "result": "RIPeroni by KO 1m41s"
+        },
+        {
+          "episode": "715",
+          "matchup": "HiJinx vs Switchback",
+          "result": "Switchback by KO 47s"
+        }
+      ]
+    },
+    {
+      "name": "Horizon",
+      "type": "Horizontal Hammersaw",
+      "url": "https://battlebots.com/robot/horizon-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Shreddit Bro vs Horizon",
+          "result": "Shreddit Bro by JD"
+        },
+        {
+          "episode": "707",
+          "matchup": "Horizon vs Monsoon",
+          "result": "Monsoon by KO 51s"
+        },
+        {
+          "episode": "710",
+          "matchup": "Shatter vs Horizon",
+          "result": "Horizon by JD"
+        },
+        {
+          "episode": "714",
+          "matchup": "Triton vs Horizon",
+          "result": "Triton by KO 2m2s"
+        }
+      ]
+    },
+    {
+      "name": "HyperShock",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/hypershock-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "SawBlaze vs HyperShock",
+          "result": "SawBlaze by JD"
+        },
+        {
+          "episode": "704",
+          "matchup": "Whiplash vs HyperShock",
+          "result": "HyperShock by KO 1m48s"
+        },
+        {
+          "episode": "709",
+          "matchup": "End Game vs HyperShock",
+          "result": "End Game by KO 2m37s"
+        },
+        {
+          "episode": "712",
+          "matchup": "HyperShock vs Claw Viper",
+          "result": "HyperShock by KO 1m19s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Lucky vs HyperShock",
+          "result": "HyperShock by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "Riptide vs HyperShock",
+          "result": "Riptide by KO 1m17s"
+        }
+      ]
+    },
+    {
+      "name": "HYDRA",
+      "type": "Launcher",
+      "url": "https://battlebots.com/robot/hydra-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Rotator vs Hydra",
+          "result": "Hydra by KO 1m24s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Hydra vs Tantrum",
+          "result": "Tantrum by KO 1m57s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Free Shipping vs Hydra",
+          "result": "Hydra by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "SawBlaze vs Hydra",
+          "result": "Hydra by JD"
+        },
+        {
+          "episode": "717",
+          "matchup": "Hydra vs Death Roll",
+          "result": "Hydra by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "Hydra vs Whiplash",
+          "result": "Hydra by KO 1m31s"
+        },
+        {
+          "episode": "719",
+          "matchup": "Hydra vs Ribbot",
+          "result": "Ribbot by KO 2m39s"
+        }
+      ]
+    },
+    {
+      "name": "HUGE",
+      "type": "Bar spinner (vertical)",
+      "url": "https://battlebots.com/robot/huge-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "HUGE vs Shatter",
+          "result": "HUGE by KO 2m"
+        },
+        {
+          "episode": "705",
+          "matchup": "Blip vs HUGE",
+          "result": "HUGE by JD"
+        },
+        {
+          "episode": "708",
+          "matchup": "HUGE vs Fusion",
+          "result": "HUGE by KO 44s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Starchild vs HUGE",
+          "result": "HUGE by JD"
+        },
+        {
+          "episode": "716",
+          "matchup": "HUGE vs Skorpios",
+          "result": "HUGE by KO 1m"
+        },
+        {
+          "episode": "718",
+          "matchup": "HUGE vs MaDCaTter",
+          "result": "HUGE by JD"
+        },
+        {
+          "episode": "719",
+          "matchup": "HUGE vs Copperhead",
+          "result": "HUGE by KO 1m59s"
+        },
+        {
+          "episode": "719",
+          "matchup": "HUGE vs SawBlaze",
+          "result": "SawBlaze by JD"
+        },
+        {
+          "episode": "719",
+          "matchup": "Witch Doctor vs HUGE",
+          "result": "HUGE by JD"
+        }
+      ]
+    },
+    {
+      "name": "Jackpot",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/jackpot-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Jackpot vs Skorpios",
+          "result": "Skorpios by KO 55s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Rotator vs Jackpot",
+          "result": "Rotator by KO 2m49s"
+        },
+        {
+          "episode": "709",
+          "matchup": "Ribbot vs Jackpot",
+          "result": "Jackpot by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Captain Shrederator vs Jackpot",
+          "result": "Jackpot by JD"
+        },
+        {
+          "episode": "716",
+          "matchup": "Witch Doctor vs Jackpot",
+          "result": "Witch Doctor by KO 2m21s"
+        }
+      ]
+    },
+    {
+      "name": "Lock-Jaw",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/lock-jaw-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Lock-Jaw vs Malice",
+          "result": "Lock-Jaw by JD"
+        },
+        {
+          "episode": "705",
+          "matchup": "Lock-Jaw vs SawBlaze",
+          "result": "SawBlaze by KO 2m36s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Lock-Jaw vs Glitch",
+          "result": "Lock-Jaw by KO 52s"
+        },
+        {
+          "episode": "712",
+          "matchup": "MaDCaTter vs Lock-Jaw",
+          "result": "Lock-Jaw by KO 2m59s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Lock-Jaw vs Bloodsport",
+          "result": "Lock-Jaw by KO 1m23s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Witch Doctor vs Lock-Jaw",
+          "result": "Witch Doctor by KO 57s"
+        }
+      ]
+    },
+    {
+      "name": "MaDCatTer",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/madcatter-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Whiplash vs MaDCaTter",
+          "result": "MaDCaTter by KO 1m57s"
+        },
+        {
+          "episode": "705",
+          "matchup": "MaDCaTter vs Riptide",
+          "result": "Riptide by KO 1m1s"
+        },
+        {
+          "episode": "709",
+          "matchup": "MaDCaTter vs Big Dill",
+          "result": "MaDCaTter by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "MaDCaTter vs Lock-Jaw",
+          "result": "Lock-Jaw by KO 2m59s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Claw Viper vs MaDCaTter",
+          "result": "MaDCaTter by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "HUGE vs MaDCaTter",
+          "result": "HUGE by JD"
+        }
+      ]
+    },
+    {
+      "name": "OVERHAUL",
+      "type": "Grappler",
+      "url": "https://battlebots.com/robot/overhaul-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Overhaul vs Starchild",
+          "result": "Overhaul by JD"
+        },
+        {
+          "episode": "707",
+          "matchup": "Claw Viper vs Overhaul",
+          "result": "Claw Viper by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Overhaul vs Cobalt",
+          "result": "Cobalt by KO 2m26s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Shreddit Bro vs Overhaul",
+          "result": "Shreddit Bro by JD"
+        }
+      ]
+    },
+    {
+      "name": "Ominous",
+      "type": "Drum spinner",
+      "url": "https://battlebots.com/robot/ominous-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Claw Viper vs Ominous",
+          "result": "Claw Viper by KO 2m46s"
+        },
+        {
+          "episode": "710",
+          "matchup": "Ominous vs Shreddit Bro",
+          "result": "Ominous by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Ominous vs Switchback",
+          "result": "Switchback by KO 1m14s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Ominous vs Shatter",
+          "result": "Shatter by JD"
+        }
+      ]
+    },
+    {
+      "name": "Quantum",
+      "type": "Crusher",
+      "url": "https://battlebots.com/robot/quantum-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Quantum vs Captain Shrederator",
+          "result": "Quantum by KO 2m38s"
+        },
+        {
+          "episode": "704",
+          "matchup": "Gruff vs Quantum",
+          "result": "Quantum by KO 2m52s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Quantum vs Black Dragon",
+          "result": "Quantum by JD"
+        },
+        {
+          "episode": "713",
+          "matchup": "Emulsifier vs Quantum",
+          "result": "Quantum by JD"
+        },
+        {
+          "episode": "717",
+          "matchup": "Quantum vs Ribbot",
+          "result": "Ribbot by KO 1m28s"
+        }
+      ]
+    },
+    {
+      "name": "ROTATOR",
+      "type": "Disc spinner (horizontal)",
+      "url": "https://battlebots.com/robot/rotator-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Rotator vs Hydra",
+          "result": "Hydra by KO 1m24s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Rotator vs Jackpot",
+          "result": "Rotator by KO 2m49s"
+        },
+        {
+          "episode": "711",
+          "matchup": "Rotator vs Bloodsport",
+          "result": "Bloodsport by KO 1m47s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Rotator vs Fusion",
+          "result": "Rotator by KO 1m53s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Copperhead vs Rotator",
+          "result": "Copperhead by JD"
+        }
+      ]
+    },
+    {
+      "name": "Starchild",
+      "type": "Thwackbot",
+      "url": "https://battlebots.com/robot/starchild-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Overhaul vs Starchild",
+          "result": "Overhaul by JD"
+        },
+        {
+          "episode": "707",
+          "matchup": "Starchild vs Mammoth",
+          "result": "Mammoth by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Starchild vs Gigabyte",
+          "result": "Gigabyte by JD"
+        },
+        {
+          "episode": "714",
+          "matchup": "Starchild vs HUGE",
+          "result": "HUGE by JD"
+        }
+      ]
+    },
+    {
+      "name": "Valkyrie",
+      "type": "Disc spinner (horizontal)",
+      "url": "https://battlebots.com/robot/valkyrie-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Valkyrie vs Mammoth",
+          "result": "Valkyrie by KO 1m45s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Banshee vs Valkyrie",
+          "result": "Banshee by JD"
+        },
+        {
+          "episode": "709",
+          "matchup": "Malice vs Valkyrie",
+          "result": "Malice by JD"
+        },
+        {
+          "episode": "714",
+          "matchup": "Valkyrie vs Glitch",
+          "result": "Valkyrie by JD"
+        }
+      ]
+    },
+    {
+      "name": "Switchback",
+      "type": "Articulated Drum Spinner",
+      "url": "https://battlebots.com/robot/switchback-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Switchback vs Banshee",
+          "result": "Switchback by JD"
+        },
+        {
+          "episode": "706",
+          "matchup": "Switchback vs Death Roll",
+          "result": "Death Roll by KO 1m44s"
+        },
+        {
+          "episode": "711",
+          "matchup": "Ominous vs Switchback",
+          "result": "Switchback by KO 1m14s"
+        },
+        {
+          "episode": "715",
+          "matchup": "HiJinx vs Switchback",
+          "result": "Switchback by KO 47s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Switchback vs Malice",
+          "result": "Malice by JD"
+        }
+      ]
+    },
+    {
+      "name": "Tantrum",
+      "type": "Puncher",
+      "url": "https://battlebots.com/robot/tantrum-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Tantrum vs Minotaur",
+          "result": "Minotaur by KO 1m20s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Hydra vs Tantrum",
+          "result": "Tantrum by KO 1m57s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Tantrum vs Blip",
+          "result": "Blip by JD"
+        },
+        {
+          "episode": "715",
+          "matchup": "Tantrum vs Whiplash",
+          "result": "Whiplash by KO 59s"
+        },
+        {
+          "episode": "716",
+          "matchup": "End Game vs Tantrum",
+          "result": "End Game by JD"
+        }
+      ]
+    },
+    {
+      "name": "Whiplash",
+      "type": "Articulated Lifter / Vertical Disc Spinner",
+      "url": "https://battlebots.com/robot/whiplash-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Whiplash vs MaDCaTter",
+          "result": "MaDCaTter by KO 1m57s"
+        },
+        {
+          "episode": "704",
+          "matchup": "Whiplash vs HyperShock",
+          "result": "HyperShock by KO 1m48s"
+        },
+        {
+          "episode": "710",
+          "matchup": "Monsoon vs Whiplash",
+          "result": "Whiplash by JD"
+        },
+        {
+          "episode": "715",
+          "matchup": "Tantrum vs Whiplash",
+          "result": "Whiplash by KO 59s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Beta vs Whiplash",
+          "result": "Whiplash by KO 52s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Hydra vs Whiplash",
+          "result": "Hydra by KO 1m31s"
+        }
+      ]
+    },
+    {
+      "name": "Witch Doctor",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/witch-doctor-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Ribbot vs Witch Doctor",
+          "result": "Witch Doctor by KO 1m15s"
+        },
+        {
+          "episode": "705",
+          "matchup": "Witch Doctor vs Fusion",
+          "result": "Witch Doctor by JD"
+        },
+        {
+          "episode": "709",
+          "matchup": "Gruff vs Witch Doctor",
+          "result": "Witch Doctor by KO 1m35s"
+        },
+        {
+          "episode": "715",
+          "matchup": "Minotaur vs Witch Doctor",
+          "result": "Minotaur by JD"
+        },
+        {
+          "episode": "716",
+          "matchup": "Witch Doctor vs Jackpot",
+          "result": "Witch Doctor by KO 2m21s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Witch Doctor vs Lock-Jaw",
+          "result": "Witch Doctor by KO 57s"
+        },
+        {
+          "episode": "719",
+          "matchup": "Witch Doctor vs HUGE",
+          "result": "HUGE by JD"
+        }
+      ]
+    },
+    {
+      "name": "Bloodsport",
+      "type": "Bar spinner (horizontal)",
+      "url": "https://battlebots.com/robot/bloodsport-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Bloodsport vs Copperhead",
+          "result": "Copperhead by KO 35s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Bloodsport vs Gigabyte",
+          "result": "Bloodsport by KO 2m2s"
+        },
+        {
+          "episode": "711",
+          "matchup": "Rotator vs Bloodsport",
+          "result": "Bloodsport by KO 1m47s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Bloodsport vs Beta",
+          "result": "Beta by JD"
+        },
+        {
+          "episode": "716",
+          "matchup": "Lock-Jaw vs Bloodsport",
+          "result": "Lock-Jaw by KO 1m23s"
+        }
+      ]
+    },
+    {
+      "name": "Gigabyte",
+      "type": "Full Body Spinner",
+      "url": "https://battlebots.com/robot/gigabyte-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Free Shipping vs Gigabyte",
+          "result": "Free Shipping by KO 2m1s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Bloodsport vs Gigabyte",
+          "result": "Bloodsport by KO 2m2s"
+        },
+        {
+          "episode": "711",
+          "matchup": "Starchild vs Gigabyte",
+          "result": "Gigabyte by JD"
+        },
+        {
+          "episode": "713",
+          "matchup": "Gigabyte vs End Game",
+          "result": "End Game by KO 43s"
+        }
+      ]
+    },
+    {
+      "name": "Glitch",
+      "type": "Egg Beater Spinner",
+      "url": "https://battlebots.com/robot/glitch-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Riptide vs Glitch",
+          "result": "Riptide by KO 47s"
+        },
+        {
+          "episode": "708",
+          "matchup": "Lock-Jaw vs Glitch",
+          "result": "Lock-Jaw by KO 52s"
+        },
+        {
+          "episode": "711",
+          "matchup": "Glitch vs Triton",
+          "result": "Triton by KO 1m46s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Valkyrie vs Glitch",
+          "result": "Valkyrie by JD"
+        }
+      ]
+    },
+    {
+      "name": "Kraken",
+      "type": "Kinetic Krusher",
+      "url": "https://battlebots.com/robot/kraken-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Kraken vs Beta",
+          "result": "Beta by JD"
+        },
+        {
+          "episode": "707",
+          "matchup": "Lucky vs Kraken",
+          "result": "Lucky by JD"
+        },
+        {
+          "episode": "710",
+          "matchup": "Kraken vs Copperhead",
+          "result": "Copperhead by KO 1m26s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Mammoth vs Kraken",
+          "result": "Mammoth by JD"
+        }
+      ]
+    },
+    {
+      "name": "LUCKY!",
+      "type": "Flipper",
+      "url": "https://battlebots.com/robot/lucky-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Triton vs Lucky",
+          "result": "Lucky by KO 1m12s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Lucky vs Kraken",
+          "result": "Lucky by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "Lucky vs Shreddit Bro",
+          "result": "Lucky by KO 1m15s"
+        },
+        {
+          "episode": "715",
+          "matchup": "Lucky vs Cobalt",
+          "result": "Cobalt by KO 39s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Lucky vs HyperShock",
+          "result": "HyperShock by JD"
+        }
+      ]
+    },
+    {
+      "name": "Malice",
+      "type": "Horizontal Drum Spinner",
+      "url": "https://battlebots.com/robot/malice-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Lock-Jaw vs Malice",
+          "result": "Lock-Jaw by JD"
+        },
+        {
+          "episode": "704",
+          "matchup": "Emulsifier vs Malice",
+          "result": "Malice by KO 1m52s"
+        },
+        {
+          "episode": "709",
+          "matchup": "Malice vs Valkyrie",
+          "result": "Malice by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "Malice vs Gruff",
+          "result": "Malice by KO 1m30s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Switchback vs Malice",
+          "result": "Malice by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "Minotaur vs Malice",
+          "result": "Minotaur by JD"
+        }
+      ]
+    },
+    {
+      "name": "Mammoth",
+      "type": "Rotary Flipper",
+      "url": "https://battlebots.com/robot/mammoth-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "Valkyrie vs Mammoth",
+          "result": "Valkyrie by KO 1m45s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Starchild vs Mammoth",
+          "result": "Mammoth by JD"
+        },
+        {
+          "episode": "710",
+          "matchup": "Death Roll vs Mammoth",
+          "result": "Death Roll by KO 48s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Mammoth vs Kraken",
+          "result": "Mammoth by JD"
+        }
+      ]
+    },
+    {
+      "name": "Minotaur",
+      "type": "Drum spinner",
+      "url": "https://battlebots.com/robot/minotaur-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Tantrum vs Minotaur",
+          "result": "Minotaur by KO 1m20s"
+        },
+        {
+          "episode": "705",
+          "matchup": "Free Shipping vs Minotaur",
+          "result": "Minotaur by KO 2m1s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Minotaur vs Cobalt",
+          "result": "Minotaur by KO 2m54s"
+        },
+        {
+          "episode": "715",
+          "matchup": "Minotaur vs Witch Doctor",
+          "result": "Minotaur by JD"
+        },
+        {
+          "episode": "717",
+          "matchup": "Minotaur vs Fusion",
+          "result": "Minotaur by KO 42s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Minotaur vs Malice",
+          "result": "Minotaur by JD"
+        },
+        {
+          "episode": "719",
+          "matchup": "Minotaur vs SawBlaze",
+          "result": "SawBlaze by KO 2m53s"
+        }
+      ]
+    },
+    {
+      "name": "Monsoon",
+      "type": "Bar spinner (vertical)",
+      "url": "https://battlebots.com/robot/monsoon-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Black Dragon vs Monsoon",
+          "result": "Black Dragon by KO 2m5s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Horizon vs Monsoon",
+          "result": "Monsoon by KO 51s"
+        },
+        {
+          "episode": "710",
+          "matchup": "Monsoon vs Whiplash",
+          "result": "Whiplash by JD"
+        },
+        {
+          "episode": "715",
+          "matchup": "Monsoon vs Death Roll",
+          "result": "Monsoon by KO 52s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Cobalt vs Monsoon",
+          "result": "Monsoon by KO 1m48s"
+        },
+        {
+          "episode": "718",
+          "matchup": "SawBlaze vs Monsoon",
+          "result": "SawBlaze by KO 2m8s"
+        }
+      ]
+    },
+    {
+      "name": "Ribbot",
+      "type": "Modular",
+      "url": "https://battlebots.com/robot/ribbot-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Ribbot vs Witch Doctor",
+          "result": "Witch Doctor by KO 1m15s"
+        },
+        {
+          "episode": "705",
+          "matchup": "Claw Viper vs Ribbot",
+          "result": "Claw Viper by JD"
+        },
+        {
+          "episode": "709",
+          "matchup": "Ribbot vs Jackpot",
+          "result": "Jackpot by JD"
+        },
+        {
+          "episode": "713",
+          "matchup": "Skorpios vs Ribbot",
+          "result": "Ribbot by KO 2m15s"
+        },
+        {
+          "episode": "717",
+          "matchup": "Quantum vs Ribbot",
+          "result": "Ribbot by KO 1m28s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Black Dragon vs Ribbot",
+          "result": "Ribbot by KO 2m14s"
+        },
+        {
+          "episode": "719",
+          "matchup": "Hydra vs Ribbot",
+          "result": "Ribbot by KO 2m39s"
+        },
+        {
+          "episode": "719",
+          "matchup": "SawBlaze vs Ribbot",
+          "result": "SawBlaze by JD"
+        }
+      ]
+    },
+    {
+      "name": "RIPperoni",
+      "type": "Disc spinner (vertical)",
+      "url": "https://battlebots.com/robot/ripperoni-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "RIPeroni vs Gruff",
+          "result": "Gruff by JD"
+        },
+        {
+          "episode": "706",
+          "matchup": "RIPeroni vs End Game",
+          "result": "RIPeroni by KO 1m37s"
+        },
+        {
+          "episode": "709",
+          "matchup": "RIPeroni vs HiJinx",
+          "result": "RIPeroni by KO 1m41s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Copperhead vs RIPeroni",
+          "result": "RIPeroni by KO 44s"
+        },
+        {
+          "episode": "717",
+          "matchup": "RIPeroni vs Black Dragon",
+          "result": "Black Dragon by KO 2m57s"
+        }
+      ]
+    },
+    {
+      "name": "Riptide",
+      "type": "Egg Beater Spinner",
+      "url": "https://battlebots.com/robot/riptide-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "Riptide vs Glitch",
+          "result": "Riptide by KO 47s"
+        },
+        {
+          "episode": "705",
+          "matchup": "MaDCaTter vs Riptide",
+          "result": "Riptide by KO 1m1s"
+        },
+        {
+          "episode": "710",
+          "matchup": "Riptide vs Captain Shrederator",
+          "result": "Riptide by KO 1m9s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Black Dragon vs Riptide",
+          "result": "Riptide by KO 1m1s"
+        },
+        {
+          "episode": "716",
+          "matchup": "Riptide vs Shatter",
+          "result": "Riptide by KO 1m56s"
+        },
+        {
+          "episode": "718",
+          "matchup": "Riptide vs HyperShock",
+          "result": "Riptide by KO 1m17s"
+        },
+        {
+          "episode": "719",
+          "matchup": "Riptide vs Copperhead",
+          "result": "Copperhead by JD"
+        }
+      ]
+    },
+    {
+      "name": "SawBlaze",
+      "type": "Hammer Saw",
+      "url": "https://battlebots.com/robot/sawblaze-wcvii/",
+      "fights": [
+        {
+          "episode": "702",
+          "matchup": "SawBlaze vs HyperShock",
+          "result": "SawBlaze by JD"
+        },
+        {
+          "episode": "705",
+          "matchup": "Lock-Jaw vs SawBlaze",
+          "result": "SawBlaze by KO 2m36s"
+        },
+        {
+          "episode": "709",
+          "matchup": "Skorpios vs SawBlaze",
+          "result": "SawBlaze by KO 49s"
+        },
+        {
+          "episode": "712",
+          "matchup": "SawBlaze vs Hydra",
+          "result": "Hydra by JD"
+        },
+        {
+          "episode": "717",
+          "matchup": "SawBlaze vs Blip",
+          "result": "SawBlaze by JD"
+        },
+        {
+          "episode": "718",
+          "matchup": "SawBlaze vs Monsoon",
+          "result": "SawBlaze by KO 2m8s"
+        },
+        {
+          "episode": "719",
+          "matchup": "HUGE vs SawBlaze",
+          "result": "SawBlaze by JD"
+        },
+        {
+          "episode": "719",
+          "matchup": "Minotaur vs SawBlaze",
+          "result": "SawBlaze by KO 2m53s"
+        },
+        {
+          "episode": "719",
+          "matchup": "SawBlaze vs Ribbot",
+          "result": "SawBlaze by JD"
+        }
+      ]
+    },
+    {
+      "name": "Shatter!",
+      "type": "Hammer / Sword",
+      "url": "https://battlebots.com/robot/shatter-wcvii/",
+      "fights": [
+        {
+          "episode": "701",
+          "matchup": "HUGE vs Shatter",
+          "result": "HUGE by KO 2m"
+        },
+        {
+          "episode": "708",
+          "matchup": "Beta vs Shatter",
+          "result": "Beta by JD"
+        },
+        {
+          "episode": "710",
+          "matchup": "Shatter vs Horizon",
+          "result": "Horizon by JD"
+        },
+        {
+          "episode": "714",
+          "matchup": "Ominous vs Shatter",
+          "result": "Shatter by JD"
+        },
+        {
+          "episode": "716",
+          "matchup": "Riptide vs Shatter",
+          "result": "Riptide by KO 1m56s"
+        }
+      ]
+    },
+    {
+      "name": "SHREDDIT BRO!",
+      "type": "Beater/Drum Spinner",
+      "url": "https://battlebots.com/robot/shreddit-bro-wcvii/",
+      "fights": [
+        {
+          "episode": "704",
+          "matchup": "Shreddit Bro vs Horizon",
+          "result": "Shreddit Bro by JD"
+        },
+        {
+          "episode": "710",
+          "matchup": "Ominous vs Shreddit Bro",
+          "result": "Ominous by JD"
+        },
+        {
+          "episode": "712",
+          "matchup": "Lucky vs Shreddit Bro",
+          "result": "Lucky by KO 1m15s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Shreddit Bro vs Overhaul",
+          "result": "Shreddit Bro by JD"
+        }
+      ]
+    },
+    {
+      "name": "Skorpios",
+      "type": "Hammer Saw",
+      "url": "https://battlebots.com/robot/skorpios-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Jackpot vs Skorpios",
+          "result": "Skorpios by KO 55s"
+        },
+        {
+          "episode": "706",
+          "matchup": "Big Dill vs Skorpios",
+          "result": "Skorpios by KO 1m26s"
+        },
+        {
+          "episode": "709",
+          "matchup": "Skorpios vs SawBlaze",
+          "result": "SawBlaze by KO 49s"
+        },
+        {
+          "episode": "713",
+          "matchup": "Skorpios vs Ribbot",
+          "result": "Ribbot by KO 2m15s"
+        },
+        {
+          "episode": "716",
+          "matchup": "HUGE vs Skorpios",
+          "result": "HUGE by KO 1m"
+        }
+      ]
+    },
+    {
+      "name": "Triton",
+      "type": "Bar spinner (horizontal)",
+      "url": "https://battlebots.com/robot/triton-wcvii/",
+      "fights": [
+        {
+          "episode": "703",
+          "matchup": "Triton vs Lucky",
+          "result": "Lucky by KO 1m12s"
+        },
+        {
+          "episode": "707",
+          "matchup": "Triton vs Copperhead",
+          "result": "Copperhead by JD"
+        },
+        {
+          "episode": "711",
+          "matchup": "Glitch vs Triton",
+          "result": "Triton by KO 1m46s"
+        },
+        {
+          "episode": "714",
+          "matchup": "Triton vs Horizon",
+          "result": "Triton by KO 2m2s"
+        }
+      ]
+    }
+  ]
+}

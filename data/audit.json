@@ -1,0 +1,37 @@
+{
+  "profile_count": 48,
+  "input_observations": 253,
+  "included_fights": 127,
+  "duplicate_observations": 122,
+  "excluded_observations": [],
+  "excluded_fights": [
+    {
+      "episode": 704,
+      "winner": "Overhaul",
+      "loser": "Starchild",
+      "reason": "unclassified weapon family"
+    },
+    {
+      "episode": 707,
+      "winner": "Mammoth",
+      "loser": "Starchild",
+      "reason": "unclassified weapon family"
+    },
+    {
+      "episode": 711,
+      "winner": "Gigabyte",
+      "loser": "Starchild",
+      "reason": "unclassified weapon family"
+    },
+    {
+      "episode": 714,
+      "winner": "HUGE",
+      "loser": "Starchild",
+      "reason": "unclassified weapon family"
+    }
+  ],
+  "conflicting_fights": [],
+  "unknown_weapon_fights": 9,
+  "missing_ko_times": 0,
+  "scope": "Profiles retrieved via search index; episodes 701\u2013719 only. Coverage may be incomplete. Final bracket begins after episode 715; verify exceptional episodes against the official bracket."
+}

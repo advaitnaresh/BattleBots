@@ -1,0 +1,128 @@
+episode,stage,winner,loser,winner_type,loser_type,winner_family,loser_family,method,ko_seconds,source_urls,source_count
+701,Fight night,Quantum,Captain Shrederator,Crusher,Unknown,Control / crusher,Unknown,KO,158,https://battlebots.com/robot/quantum-wcvii/,1
+701,Fight night,Free Shipping,Gigabyte,Disc spinner (vertical),Full Body Spinner,Vertical spinner,Full-body spinner,KO,121,https://battlebots.com/robot/free-shipping-wcvii/ | https://battlebots.com/robot/gigabyte-wcvii/,2
+701,Fight night,Riptide,Glitch,Egg Beater Spinner,Egg Beater Spinner,Vertical spinner,Vertical spinner,KO,47,https://battlebots.com/robot/glitch-wcvii/ | https://battlebots.com/robot/riptide-wcvii/,2
+701,Fight night,Gruff,RIPeroni,Lifter/Grappler + Torch,Disc spinner (vertical),Control / crusher,Vertical spinner,JD,,https://battlebots.com/robot/gruff-wcvii/ | https://battlebots.com/robot/ripperoni-wcvii/,2
+701,Fight night,HUGE,Shatter,Bar spinner (vertical),Hammer / Sword,Vertical spinner,Hammer,KO,120,https://battlebots.com/robot/huge-wcvii/ | https://battlebots.com/robot/shatter-wcvii/,2
+701,Fight night,Minotaur,Tantrum,Drum spinner,Puncher,Vertical spinner,Puncher,KO,80,https://battlebots.com/robot/minotaur-wcvii/ | https://battlebots.com/robot/tantrum-wcvii/,2
+701,Fight night,Witch Doctor,Ribbot,Disc spinner (vertical),Modular,Vertical spinner,Mixed / modular,KO,75,https://battlebots.com/robot/ribbot-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+702,Fight night,Switchback,Banshee,Articulated Drum Spinner,Flipper,Vertical spinner,Flipper,JD,,https://battlebots.com/robot/banshee-wcvii/ | https://battlebots.com/robot/switchback-wcvii/,2
+702,Fight night,HiJinx,Big Dill,Bar spinner (horizontal),Lifter,Horizontal spinner,Control / crusher,KO,112,https://battlebots.com/robot/big-dill-wcvii/ | https://battlebots.com/robot/hijinx-wcvii/,2
+702,Fight night,End Game,Blip,Bar spinner (vertical),Flipper,Vertical spinner,Flipper,JD,,https://battlebots.com/robot/blip-wcvii/ | https://battlebots.com/robot/end-game-wcvii/,2
+702,Fight night,Fusion,Emulsifier,"Vertical Drum, Horizontal Disc combo",Disc spinner (vertical),Mixed / modular,Vertical spinner,JD,,https://battlebots.com/robot/emulsifier-wcvii/ | https://battlebots.com/robot/fusion-wcvii/,2
+702,Fight night,SawBlaze,HyperShock,Hammer Saw,Disc spinner (vertical),Hammer saw,Vertical spinner,JD,,https://battlebots.com/robot/hypershock-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+702,Fight night,MaDCaTter,Whiplash,Disc spinner (vertical),Articulated Lifter / Vertical Disc Spinner,Vertical spinner,Mixed / modular,KO,117,https://battlebots.com/robot/madcatter-wcvii/ | https://battlebots.com/robot/whiplash-wcvii/,2
+702,Fight night,Valkyrie,Mammoth,Disc spinner (horizontal),Rotary Flipper,Horizontal spinner,Flipper,KO,105,https://battlebots.com/robot/mammoth-wcvii/ | https://battlebots.com/robot/valkyrie-wcvii/,2
+703,Fight night,Copperhead,Bloodsport,Drum spinner,Bar spinner (horizontal),Vertical spinner,Horizontal spinner,KO,35,https://battlebots.com/robot/bloodsport-wcvii/ | https://battlebots.com/robot/copperhead-wcvii/,2
+703,Fight night,Claw Viper,Ominous,Lifter,Drum spinner,Control / crusher,Vertical spinner,KO,166,https://battlebots.com/robot/claw-viper-wcvii/ | https://battlebots.com/robot/ominous-wcvii/,2
+703,Fight night,Cobalt,Death Roll,Disc spinner (vertical),Unknown,Vertical spinner,Unknown,KO,87,https://battlebots.com/robot/cobalt-wcvii/,1
+703,Fight night,Hydra,Rotator,Launcher,Disc spinner (horizontal),Flipper,Horizontal spinner,KO,84,https://battlebots.com/robot/hydra-wcvii/ | https://battlebots.com/robot/rotator-wcvii/,2
+703,Fight night,Skorpios,Jackpot,Hammer Saw,Disc spinner (vertical),Hammer saw,Vertical spinner,KO,55,https://battlebots.com/robot/jackpot-wcvii/ | https://battlebots.com/robot/skorpios-wcvii/,2
+703,Fight night,Lock-Jaw,Malice,Disc spinner (vertical),Horizontal Drum Spinner,Vertical spinner,Horizontal spinner,JD,,https://battlebots.com/robot/lock-jaw-wcvii/ | https://battlebots.com/robot/malice-wcvii/,2
+703,Fight night,Lucky,Triton,Flipper,Bar spinner (horizontal),Flipper,Horizontal spinner,KO,72,https://battlebots.com/robot/lucky-wcvii/ | https://battlebots.com/robot/triton-wcvii/,2
+704,Fight night,Beta,Kraken,Hammer,Kinetic Krusher,Hammer,Control / crusher,JD,,https://battlebots.com/robot/beta-wcvii/ | https://battlebots.com/robot/kraken-wcvii/,2
+704,Fight night,Black Dragon,Monsoon,Egg Beater Spinner,Bar spinner (vertical),Vertical spinner,Vertical spinner,KO,125,https://battlebots.com/robot/black-dragon-wcvii/ | https://battlebots.com/robot/monsoon-wcvii/,2
+704,Fight night,Malice,Emulsifier,Horizontal Drum Spinner,Disc spinner (vertical),Horizontal spinner,Vertical spinner,KO,112,https://battlebots.com/robot/emulsifier-wcvii/ | https://battlebots.com/robot/malice-wcvii/,2
+704,Fight night,Quantum,Gruff,Crusher,Lifter/Grappler + Torch,Control / crusher,Control / crusher,KO,172,https://battlebots.com/robot/gruff-wcvii/ | https://battlebots.com/robot/quantum-wcvii/,2
+704,Fight night,Shreddit Bro,Horizon,Beater/Drum Spinner,Horizontal Hammersaw,Vertical spinner,Hammer saw,JD,,https://battlebots.com/robot/horizon-wcvii/ | https://battlebots.com/robot/shreddit-bro-wcvii/,2
+704,Fight night,HyperShock,Whiplash,Disc spinner (vertical),Articulated Lifter / Vertical Disc Spinner,Vertical spinner,Mixed / modular,KO,108,https://battlebots.com/robot/hypershock-wcvii/ | https://battlebots.com/robot/whiplash-wcvii/,2
+705,Fight night,HUGE,Blip,Bar spinner (vertical),Flipper,Vertical spinner,Flipper,JD,,https://battlebots.com/robot/blip-wcvii/ | https://battlebots.com/robot/huge-wcvii/,2
+705,Fight night,Claw Viper,Ribbot,Lifter,Modular,Control / crusher,Mixed / modular,JD,,https://battlebots.com/robot/claw-viper-wcvii/ | https://battlebots.com/robot/ribbot-wcvii/,2
+705,Fight night,Minotaur,Free Shipping,Drum spinner,Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,121,https://battlebots.com/robot/free-shipping-wcvii/ | https://battlebots.com/robot/minotaur-wcvii/,2
+705,Fight night,Witch Doctor,Fusion,Disc spinner (vertical),"Vertical Drum, Horizontal Disc combo",Vertical spinner,Mixed / modular,JD,,https://battlebots.com/robot/fusion-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+705,Fight night,SawBlaze,Lock-Jaw,Hammer Saw,Disc spinner (vertical),Hammer saw,Vertical spinner,KO,156,https://battlebots.com/robot/lock-jaw-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+705,Fight night,Riptide,MaDCaTter,Egg Beater Spinner,Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,61,https://battlebots.com/robot/madcatter-wcvii/ | https://battlebots.com/robot/riptide-wcvii/,2
+706,Fight night,Banshee,Valkyrie,Flipper,Disc spinner (horizontal),Flipper,Horizontal spinner,JD,,https://battlebots.com/robot/banshee-wcvii/ | https://battlebots.com/robot/valkyrie-wcvii/,2
+706,Fight night,Skorpios,Big Dill,Hammer Saw,Lifter,Hammer saw,Control / crusher,KO,86,https://battlebots.com/robot/big-dill-wcvii/ | https://battlebots.com/robot/skorpios-wcvii/,2
+706,Fight night,Captain Shrederator,HiJinx,Unknown,Bar spinner (horizontal),Unknown,Horizontal spinner,KO,142,https://battlebots.com/robot/hijinx-wcvii/,1
+706,Fight night,Death Roll,Switchback,Unknown,Articulated Drum Spinner,Unknown,Vertical spinner,KO,104,https://battlebots.com/robot/switchback-wcvii/,1
+706,Fight night,RIPeroni,End Game,Disc spinner (vertical),Bar spinner (vertical),Vertical spinner,Vertical spinner,KO,97,https://battlebots.com/robot/end-game-wcvii/ | https://battlebots.com/robot/ripperoni-wcvii/,2
+706,Fight night,Tantrum,Hydra,Puncher,Launcher,Puncher,Flipper,KO,117,https://battlebots.com/robot/hydra-wcvii/ | https://battlebots.com/robot/tantrum-wcvii/,2
+706,Fight night,Rotator,Jackpot,Disc spinner (horizontal),Disc spinner (vertical),Horizontal spinner,Vertical spinner,KO,169,https://battlebots.com/robot/jackpot-wcvii/ | https://battlebots.com/robot/rotator-wcvii/,2
+707,Fight night,Bloodsport,Gigabyte,Bar spinner (horizontal),Full Body Spinner,Horizontal spinner,Full-body spinner,KO,122,https://battlebots.com/robot/bloodsport-wcvii/ | https://battlebots.com/robot/gigabyte-wcvii/,2
+707,Fight night,Claw Viper,Overhaul,Lifter,Grappler,Control / crusher,Control / crusher,JD,,https://battlebots.com/robot/claw-viper-wcvii/ | https://battlebots.com/robot/overhaul-wcvii/,2
+707,Fight night,Minotaur,Cobalt,Drum spinner,Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,174,https://battlebots.com/robot/cobalt-wcvii/ | https://battlebots.com/robot/minotaur-wcvii/,2
+707,Fight night,Copperhead,Triton,Drum spinner,Bar spinner (horizontal),Vertical spinner,Horizontal spinner,JD,,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/triton-wcvii/,2
+707,Fight night,Monsoon,Horizon,Bar spinner (vertical),Horizontal Hammersaw,Vertical spinner,Hammer saw,KO,51,https://battlebots.com/robot/horizon-wcvii/ | https://battlebots.com/robot/monsoon-wcvii/,2
+707,Fight night,Lucky,Kraken,Flipper,Kinetic Krusher,Flipper,Control / crusher,JD,,https://battlebots.com/robot/kraken-wcvii/ | https://battlebots.com/robot/lucky-wcvii/,2
+708,Fight night,Beta,Shatter,Hammer,Hammer / Sword,Hammer,Hammer,JD,,https://battlebots.com/robot/beta-wcvii/ | https://battlebots.com/robot/shatter-wcvii/,2
+708,Fight night,Quantum,Black Dragon,Crusher,Egg Beater Spinner,Control / crusher,Vertical spinner,JD,,https://battlebots.com/robot/black-dragon-wcvii/ | https://battlebots.com/robot/quantum-wcvii/,2
+708,Fight night,Blip,Tantrum,Flipper,Puncher,Flipper,Puncher,JD,,https://battlebots.com/robot/blip-wcvii/ | https://battlebots.com/robot/tantrum-wcvii/,2
+708,Fight night,Hydra,Free Shipping,Launcher,Disc spinner (vertical),Flipper,Vertical spinner,JD,,https://battlebots.com/robot/free-shipping-wcvii/ | https://battlebots.com/robot/hydra-wcvii/,2
+708,Fight night,HUGE,Fusion,Bar spinner (vertical),"Vertical Drum, Horizontal Disc combo",Vertical spinner,Mixed / modular,KO,44,https://battlebots.com/robot/fusion-wcvii/ | https://battlebots.com/robot/huge-wcvii/,2
+708,Fight night,Lock-Jaw,Glitch,Disc spinner (vertical),Egg Beater Spinner,Vertical spinner,Vertical spinner,KO,52,https://battlebots.com/robot/glitch-wcvii/ | https://battlebots.com/robot/lock-jaw-wcvii/,2
+709,Fight night,MaDCaTter,Big Dill,Disc spinner (vertical),Lifter,Vertical spinner,Control / crusher,JD,,https://battlebots.com/robot/big-dill-wcvii/ | https://battlebots.com/robot/madcatter-wcvii/,2
+709,Fight night,End Game,HyperShock,Bar spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,157,https://battlebots.com/robot/end-game-wcvii/ | https://battlebots.com/robot/hypershock-wcvii/,2
+709,Fight night,Witch Doctor,Gruff,Disc spinner (vertical),Lifter/Grappler + Torch,Vertical spinner,Control / crusher,KO,95,https://battlebots.com/robot/gruff-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+709,Fight night,RIPeroni,HiJinx,Disc spinner (vertical),Bar spinner (horizontal),Vertical spinner,Horizontal spinner,KO,101,https://battlebots.com/robot/hijinx-wcvii/ | https://battlebots.com/robot/ripperoni-wcvii/,2
+709,Fight night,Jackpot,Ribbot,Disc spinner (vertical),Modular,Vertical spinner,Mixed / modular,JD,,https://battlebots.com/robot/jackpot-wcvii/ | https://battlebots.com/robot/ribbot-wcvii/,2
+709,Fight night,Malice,Valkyrie,Horizontal Drum Spinner,Disc spinner (horizontal),Horizontal spinner,Horizontal spinner,JD,,https://battlebots.com/robot/malice-wcvii/ | https://battlebots.com/robot/valkyrie-wcvii/,2
+709,Fight night,SawBlaze,Skorpios,Hammer Saw,Hammer Saw,Hammer saw,Hammer saw,KO,49,https://battlebots.com/robot/sawblaze-wcvii/ | https://battlebots.com/robot/skorpios-wcvii/,2
+710,Fight night,Emulsifier,Banshee,Disc spinner (vertical),Flipper,Vertical spinner,Flipper,KO,110,https://battlebots.com/robot/banshee-wcvii/ | https://battlebots.com/robot/emulsifier-wcvii/,2
+710,Fight night,Riptide,Captain Shrederator,Egg Beater Spinner,Unknown,Vertical spinner,Unknown,KO,69,https://battlebots.com/robot/riptide-wcvii/,1
+710,Fight night,Copperhead,Kraken,Drum spinner,Kinetic Krusher,Vertical spinner,Control / crusher,KO,86,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/kraken-wcvii/,2
+710,Fight night,Death Roll,Mammoth,Unknown,Rotary Flipper,Unknown,Flipper,KO,48,https://battlebots.com/robot/mammoth-wcvii/,1
+710,Fight night,Horizon,Shatter,Horizontal Hammersaw,Hammer / Sword,Hammer saw,Hammer,JD,,https://battlebots.com/robot/horizon-wcvii/ | https://battlebots.com/robot/shatter-wcvii/,2
+710,Fight night,Whiplash,Monsoon,Articulated Lifter / Vertical Disc Spinner,Bar spinner (vertical),Mixed / modular,Vertical spinner,JD,,https://battlebots.com/robot/monsoon-wcvii/ | https://battlebots.com/robot/whiplash-wcvii/,2
+710,Fight night,Ominous,Shreddit Bro,Drum spinner,Beater/Drum Spinner,Vertical spinner,Vertical spinner,JD,,https://battlebots.com/robot/ominous-wcvii/ | https://battlebots.com/robot/shreddit-bro-wcvii/,2
+711,Fight night,Black Dragon,Beta,Egg Beater Spinner,Hammer,Vertical spinner,Hammer,KO,70,https://battlebots.com/robot/beta-wcvii/ | https://battlebots.com/robot/black-dragon-wcvii/,2
+711,Fight night,Bloodsport,Rotator,Bar spinner (horizontal),Disc spinner (horizontal),Horizontal spinner,Horizontal spinner,KO,107,https://battlebots.com/robot/bloodsport-wcvii/ | https://battlebots.com/robot/rotator-wcvii/,2
+711,Fight night,Jackpot,Captain Shrederator,Disc spinner (vertical),Unknown,Vertical spinner,Unknown,JD,,https://battlebots.com/robot/jackpot-wcvii/,1
+711,Fight night,Cobalt,Overhaul,Disc spinner (vertical),Grappler,Vertical spinner,Control / crusher,KO,146,https://battlebots.com/robot/cobalt-wcvii/ | https://battlebots.com/robot/overhaul-wcvii/,2
+711,Fight night,Triton,Glitch,Bar spinner (horizontal),Egg Beater Spinner,Horizontal spinner,Vertical spinner,KO,106,https://battlebots.com/robot/glitch-wcvii/ | https://battlebots.com/robot/triton-wcvii/,2
+711,Fight night,Switchback,Ominous,Articulated Drum Spinner,Drum spinner,Vertical spinner,Vertical spinner,KO,74,https://battlebots.com/robot/ominous-wcvii/ | https://battlebots.com/robot/switchback-wcvii/,2
+712,Fight night,Big Dill,Free Shipping,Lifter,Disc spinner (vertical),Control / crusher,Vertical spinner,KO,129,https://battlebots.com/robot/big-dill-wcvii/ | https://battlebots.com/robot/free-shipping-wcvii/,2
+712,Fight night,HyperShock,Claw Viper,Disc spinner (vertical),Lifter,Vertical spinner,Control / crusher,KO,79,https://battlebots.com/robot/claw-viper-wcvii/ | https://battlebots.com/robot/hypershock-wcvii/,2
+712,Fight night,Malice,Gruff,Horizontal Drum Spinner,Lifter/Grappler + Torch,Horizontal spinner,Control / crusher,KO,90,https://battlebots.com/robot/gruff-wcvii/ | https://battlebots.com/robot/malice-wcvii/,2
+712,Fight night,Hydra,SawBlaze,Launcher,Hammer Saw,Flipper,Hammer saw,JD,,https://battlebots.com/robot/hydra-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+712,Fight night,Lock-Jaw,MaDCaTter,Disc spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,179,https://battlebots.com/robot/lock-jaw-wcvii/ | https://battlebots.com/robot/madcatter-wcvii/,2
+712,Fight night,Lucky,Shreddit Bro,Flipper,Beater/Drum Spinner,Flipper,Vertical spinner,KO,75,https://battlebots.com/robot/lucky-wcvii/ | https://battlebots.com/robot/shreddit-bro-wcvii/,2
+713,Fight night,RIPeroni,Copperhead,Disc spinner (vertical),Drum spinner,Vertical spinner,Vertical spinner,KO,44,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/ripperoni-wcvii/,2
+713,Fight night,Quantum,Emulsifier,Crusher,Disc spinner (vertical),Control / crusher,Vertical spinner,JD,,https://battlebots.com/robot/emulsifier-wcvii/ | https://battlebots.com/robot/quantum-wcvii/,2
+713,Fight night,End Game,Gigabyte,Bar spinner (vertical),Full Body Spinner,Vertical spinner,Full-body spinner,KO,43,https://battlebots.com/robot/end-game-wcvii/ | https://battlebots.com/robot/gigabyte-wcvii/,2
+713,Fight night,Rotator,Fusion,Disc spinner (horizontal),"Vertical Drum, Horizontal Disc combo",Horizontal spinner,Mixed / modular,KO,113,https://battlebots.com/robot/fusion-wcvii/ | https://battlebots.com/robot/rotator-wcvii/,2
+713,Fight night,Shreddit Bro,Overhaul,Beater/Drum Spinner,Grappler,Vertical spinner,Control / crusher,JD,,https://battlebots.com/robot/overhaul-wcvii/ | https://battlebots.com/robot/shreddit-bro-wcvii/,2
+713,Fight night,Ribbot,Skorpios,Modular,Hammer Saw,Mixed / modular,Hammer saw,KO,135,https://battlebots.com/robot/ribbot-wcvii/ | https://battlebots.com/robot/skorpios-wcvii/,2
+714,Fight night,Beta,Bloodsport,Hammer,Bar spinner (horizontal),Hammer,Horizontal spinner,JD,,https://battlebots.com/robot/beta-wcvii/ | https://battlebots.com/robot/bloodsport-wcvii/,2
+714,Fight night,Riptide,Black Dragon,Egg Beater Spinner,Egg Beater Spinner,Vertical spinner,Vertical spinner,KO,61,https://battlebots.com/robot/black-dragon-wcvii/ | https://battlebots.com/robot/riptide-wcvii/,2
+714,Fight night,Valkyrie,Glitch,Disc spinner (horizontal),Egg Beater Spinner,Horizontal spinner,Vertical spinner,JD,,https://battlebots.com/robot/glitch-wcvii/ | https://battlebots.com/robot/valkyrie-wcvii/,2
+714,Fight night,Triton,Horizon,Bar spinner (horizontal),Horizontal Hammersaw,Horizontal spinner,Hammer saw,KO,122,https://battlebots.com/robot/horizon-wcvii/ | https://battlebots.com/robot/triton-wcvii/,2
+714,Fight night,Mammoth,Kraken,Rotary Flipper,Kinetic Krusher,Flipper,Control / crusher,JD,,https://battlebots.com/robot/kraken-wcvii/ | https://battlebots.com/robot/mammoth-wcvii/,2
+714,Fight night,Shatter,Ominous,Hammer / Sword,Drum spinner,Hammer,Vertical spinner,JD,,https://battlebots.com/robot/ominous-wcvii/ | https://battlebots.com/robot/shatter-wcvii/,2
+715,Fight night,Blip,Banshee,Flipper,Flipper,Flipper,Flipper,JD,,https://battlebots.com/robot/banshee-wcvii/ | https://battlebots.com/robot/blip-wcvii/,2
+715,Fight night,Cobalt,Lucky,Disc spinner (vertical),Flipper,Vertical spinner,Flipper,KO,39,https://battlebots.com/robot/cobalt-wcvii/ | https://battlebots.com/robot/lucky-wcvii/,2
+715,Fight night,Monsoon,Death Roll,Bar spinner (vertical),Unknown,Vertical spinner,Unknown,KO,52,https://battlebots.com/robot/monsoon-wcvii/,1
+715,Fight night,Switchback,HiJinx,Articulated Drum Spinner,Bar spinner (horizontal),Vertical spinner,Horizontal spinner,KO,47,https://battlebots.com/robot/hijinx-wcvii/ | https://battlebots.com/robot/switchback-wcvii/,2
+715,Fight night,Minotaur,Witch Doctor,Drum spinner,Disc spinner (vertical),Vertical spinner,Vertical spinner,JD,,https://battlebots.com/robot/minotaur-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+715,Fight night,Whiplash,Tantrum,Articulated Lifter / Vertical Disc Spinner,Puncher,Mixed / modular,Puncher,KO,59,https://battlebots.com/robot/tantrum-wcvii/ | https://battlebots.com/robot/whiplash-wcvii/,2
+716,Championship bracket,Lock-Jaw,Bloodsport,Disc spinner (vertical),Bar spinner (horizontal),Vertical spinner,Horizontal spinner,KO,83,https://battlebots.com/robot/bloodsport-wcvii/ | https://battlebots.com/robot/lock-jaw-wcvii/,2
+716,Championship bracket,MaDCaTter,Claw Viper,Disc spinner (vertical),Lifter,Vertical spinner,Control / crusher,JD,,https://battlebots.com/robot/claw-viper-wcvii/ | https://battlebots.com/robot/madcatter-wcvii/,2
+716,Championship bracket,Copperhead,Rotator,Drum spinner,Disc spinner (horizontal),Vertical spinner,Horizontal spinner,JD,,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/rotator-wcvii/,2
+716,Championship bracket,End Game,Tantrum,Bar spinner (vertical),Puncher,Vertical spinner,Puncher,JD,,https://battlebots.com/robot/end-game-wcvii/ | https://battlebots.com/robot/tantrum-wcvii/,2
+716,Championship bracket,HUGE,Skorpios,Bar spinner (vertical),Hammer Saw,Vertical spinner,Hammer saw,KO,60,https://battlebots.com/robot/huge-wcvii/ | https://battlebots.com/robot/skorpios-wcvii/,2
+716,Championship bracket,HyperShock,Lucky,Disc spinner (vertical),Flipper,Vertical spinner,Flipper,JD,,https://battlebots.com/robot/hypershock-wcvii/ | https://battlebots.com/robot/lucky-wcvii/,2
+716,Championship bracket,Witch Doctor,Jackpot,Disc spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,141,https://battlebots.com/robot/jackpot-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+716,Championship bracket,Riptide,Shatter,Egg Beater Spinner,Hammer / Sword,Vertical spinner,Hammer,KO,116,https://battlebots.com/robot/riptide-wcvii/ | https://battlebots.com/robot/shatter-wcvii/,2
+717,Championship bracket,Whiplash,Beta,Articulated Lifter / Vertical Disc Spinner,Hammer,Mixed / modular,Hammer,KO,52,https://battlebots.com/robot/beta-wcvii/ | https://battlebots.com/robot/whiplash-wcvii/,2
+717,Championship bracket,Black Dragon,RIPeroni,Egg Beater Spinner,Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,177,https://battlebots.com/robot/black-dragon-wcvii/ | https://battlebots.com/robot/ripperoni-wcvii/,2
+717,Championship bracket,SawBlaze,Blip,Hammer Saw,Flipper,Hammer saw,Flipper,JD,,https://battlebots.com/robot/blip-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+717,Championship bracket,Monsoon,Cobalt,Bar spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,108,https://battlebots.com/robot/cobalt-wcvii/ | https://battlebots.com/robot/monsoon-wcvii/,2
+717,Championship bracket,Hydra,Death Roll,Launcher,Unknown,Flipper,Unknown,JD,,https://battlebots.com/robot/hydra-wcvii/,1
+717,Championship bracket,Minotaur,Fusion,Drum spinner,"Vertical Drum, Horizontal Disc combo",Vertical spinner,Mixed / modular,KO,42,https://battlebots.com/robot/fusion-wcvii/ | https://battlebots.com/robot/minotaur-wcvii/,2
+717,Championship bracket,Malice,Switchback,Horizontal Drum Spinner,Articulated Drum Spinner,Horizontal spinner,Vertical spinner,JD,,https://battlebots.com/robot/malice-wcvii/ | https://battlebots.com/robot/switchback-wcvii/,2
+717,Championship bracket,Ribbot,Quantum,Modular,Crusher,Mixed / modular,Control / crusher,KO,88,https://battlebots.com/robot/quantum-wcvii/ | https://battlebots.com/robot/ribbot-wcvii/,2
+718,Championship bracket,Ribbot,Black Dragon,Modular,Egg Beater Spinner,Mixed / modular,Vertical spinner,KO,134,https://battlebots.com/robot/black-dragon-wcvii/ | https://battlebots.com/robot/ribbot-wcvii/,2
+718,Championship bracket,Copperhead,End Game,Drum spinner,Bar spinner (vertical),Vertical spinner,Vertical spinner,JD,,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/end-game-wcvii/,2
+718,Championship bracket,HUGE,MaDCaTter,Bar spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,JD,,https://battlebots.com/robot/huge-wcvii/ | https://battlebots.com/robot/madcatter-wcvii/,2
+718,Championship bracket,Hydra,Whiplash,Launcher,Articulated Lifter / Vertical Disc Spinner,Flipper,Mixed / modular,KO,91,https://battlebots.com/robot/hydra-wcvii/ | https://battlebots.com/robot/whiplash-wcvii/,2
+718,Championship bracket,Riptide,HyperShock,Egg Beater Spinner,Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,77,https://battlebots.com/robot/hypershock-wcvii/ | https://battlebots.com/robot/riptide-wcvii/,2
+718,Championship bracket,Witch Doctor,Lock-Jaw,Disc spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,KO,57,https://battlebots.com/robot/lock-jaw-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+718,Championship bracket,Minotaur,Malice,Drum spinner,Horizontal Drum Spinner,Vertical spinner,Horizontal spinner,JD,,https://battlebots.com/robot/malice-wcvii/ | https://battlebots.com/robot/minotaur-wcvii/,2
+718,Championship bracket,SawBlaze,Monsoon,Hammer Saw,Bar spinner (vertical),Hammer saw,Vertical spinner,KO,128,https://battlebots.com/robot/monsoon-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+719,Championship bracket,HUGE,Copperhead,Bar spinner (vertical),Drum spinner,Vertical spinner,Vertical spinner,KO,119,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/huge-wcvii/,2
+719,Championship bracket,Copperhead,Riptide,Drum spinner,Egg Beater Spinner,Vertical spinner,Vertical spinner,JD,,https://battlebots.com/robot/copperhead-wcvii/ | https://battlebots.com/robot/riptide-wcvii/,2
+719,Championship bracket,SawBlaze,HUGE,Hammer Saw,Bar spinner (vertical),Hammer saw,Vertical spinner,JD,,https://battlebots.com/robot/huge-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+719,Championship bracket,HUGE,Witch Doctor,Bar spinner (vertical),Disc spinner (vertical),Vertical spinner,Vertical spinner,JD,,https://battlebots.com/robot/huge-wcvii/ | https://battlebots.com/robot/witch-doctor-wcvii/,2
+719,Championship bracket,Ribbot,Hydra,Modular,Launcher,Mixed / modular,Flipper,KO,159,https://battlebots.com/robot/hydra-wcvii/ | https://battlebots.com/robot/ribbot-wcvii/,2
+719,Championship bracket,SawBlaze,Minotaur,Hammer Saw,Drum spinner,Hammer saw,Vertical spinner,KO,173,https://battlebots.com/robot/minotaur-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
+719,Championship bracket,SawBlaze,Ribbot,Hammer Saw,Modular,Hammer saw,Mixed / modular,JD,,https://battlebots.com/robot/ribbot-wcvii/ | https://battlebots.com/robot/sawblaze-wcvii/,2
