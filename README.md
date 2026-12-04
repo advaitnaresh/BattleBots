@@ -1,40 +1,71 @@
 # Inside the BattleBox
 
-**Live dashboard:** https://battlebots-wd5a.onrender.com/
+**An interactive visual exploration of BattleBots weapon designs and fight outcomes.**
 
-An exploratory visualization of BattleBots World Championship VII fight outcomes and robot weapon designs. The data is drawn from official robot profiles and is not yet a verified complete season census.
+[Open the live dashboard](https://battlebots-wd5a.onrender.com/) · [View the source code](https://github.com/advaitnaresh/BattleBots)
+
+Inside the BattleBox asks: **How do different weapon designs compare in fight outcomes and knockout results?** It brings together fight records, interactive 3D weapon schematics, and linked charts so viewers can explore the designs behind the numbers.
+
+## Explore the dashboard
+
+- **3D design lab:** Choose a weapon family or robot, rotate the model, inspect its components, and switch between available weapon variants. The models illustrate general mechanical designs; they are not measured replicas.
+- **Weapon family outcomes:** Compare win rates using labeled wins and robot appearances. Click a bar to filter the other views while keeping the family comparison visible.
+- **Fight outcomes and matchups:** Compare knockout and judges’ decision counts, then explore recorded wins between weapon families in the matchup matrix. A zero indicates no recorded wins in that direction; hover for the number of recorded matchup fights.
+- **Weapon variants and knockout timing:** Explore the original weapon descriptions and the elapsed times of recorded knockouts.
+- **Fight explorer:** Inspect the underlying fights and follow links to the available source profiles.
+
+Use the **stage**, **weapon family**, and **robot** filters to narrow the data. **Clear selection** resets the family and robot selections; it leaves the stage filter unchanged. The 3D view requires a browser with WebGL2 support; descriptive text remains available if the view cannot run.
+
+## Data and interpretation
+
+The dataset is an exploratory compilation of official **World Championship VII** robot profile observations for episodes **701–719**:
+
+- **127 fights** are included after deduplication and the exclusions described below.
+- The source extraction covers **48 of 50** scheduled robot profiles. Nine included fights involve at least one robot with an unknown weapon.
+- **Four fights involving Starchild** were excluded when the unclassified family was removed. This also excludes those four results for its opponents; the original observations remain in the source data and the exclusions are recorded in the audit.
+- Fight-stage labels are inferred from episode numbers and have not been fully verified against the official bracket. The dataset is not a verified complete season census.
+
+Win rates count **robot appearances**, not independent fights. When two robots in the same family meet, that fight contributes one win and one loss to the family. Knockout timing includes only recorded knockouts with a time. Results are descriptive: differences in opponents, individual robots, driving, repairs, and sample sizes mean a weapon type alone cannot be credited with causing a win.
 
 ## Run locally
 
+From the project directory, create a virtual environment and install the dependencies:
+
 ```bash
-cd BattleBots
 python3 -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 python app.py
 ```
 
-Open http://127.0.0.1:8051/. Choose a stage, weapon family, or robot. Click a family bar to update the other views and use Clear selection to reset the family and robot (the stage remains selected). Hover over marks for details. The family comparison keeps other families visible. The matchup matrix reports row-family wins against column-family opponents; hover to see the total number of recorded fights between those families. Unknown weapons are excluded from that matrix. The weapon-variants chart preserves the original profile descriptions and shows the 12 most frequent variants by robot appearance; choosing a family narrows it to that family's descriptions. The fight explorer links back to the source profiles.
+On Windows, activate the environment with `.venv\Scripts\activate` instead. Open **http://127.0.0.1:8051/** in your browser. If port 8051 is already in use, stop the existing dashboard process or change the port in `app.py`.
 
-The interactive design section contains procedural 3D CAD schematics for nine displayed weapon families and their key mechanical variants (disc, drum, eggbeater, and tall bar vertical spinners; horizontal bars, undercutters, and horizontal drums; wedge flippers; articulated hammer saws; hydraulic crushers and lifter/grapplers; overhead hammers; hybrid/combo designs; sliding punchers; full-body shell spinners). Select a weapon family button to filter the dashboard and switch between mechanical architectures, drag to orbit, scroll to zoom, hover or click parts for component notes, or toggle Animate, Explode, Labels, and CAD Edges. Selecting a specific robot in the filter bar automatically displays its matching illustrative archetype. The shapes are explanatory illustrations, not measured replicas or a physical fight simulation. An unmodeled placeholder is displayed for Unknown profiles. The model descriptions and selection buttons provide a text-based alternative when WebGL2 is unavailable. Charts use 2D positions for more reliable numerical comparison.
+## Project files
 
-## Data and limitations
+| Path | Purpose |
+| --- | --- |
+| `app.py` | Dash dashboard, linked charts, filters, and 3D model endpoint |
+| `robot_schematic.py` | Procedural weapon and robot geometry |
+| `assets/` | WebGL renderer, styling, and visual assets |
+| `data/fights.csv` | Cleaned fight-level data used by the dashboard |
+| `data/official_profiles.json` | Extracted profile observations and source URLs |
+| `data/audit.json` | Counts, exclusions, conflicts, and dataset scope |
+| `scripts/prepare_data.py` | Rebuilds the fight CSV and audit from profile observations |
+| `scripts/fetch_profiles.py` | Optional source-page download for further auditing |
+| `render.yaml` | Configuration for a Python web service on Render |
 
-`data/official_profiles.json` contains extracted official robot profile observations with source URLs, original weapon descriptions, and episode results. The extraction covers 48 of 50 scheduled profile URLs; the two missing profiles are Captain Shrederator and Death Roll. `scripts/prepare_data.py` normalizes aliases, combines duplicate reports of the same bout, retains provenance, and writes `data/fights.csv` and `data/audit.json`. The committed CSV includes 127 distinct episode 701–719 fights, with nine involving at least one robot whose weapon is unknown. Four fights involving Starchild (whose profile describes a Thwackbot) are deliberately excluded because its family was unclassified; the original profile observations remain in the source data. This exclusion also removes its opponents’ results from the analysis. This is not a verified complete census. Stage labels are inferred from episode number and must be checked against the official bracket; names, mappings, outcome disagreements, and event scope also need review before making final claims. Episode 725 and unaired entries are excluded. KO times are conditional on recorded knockouts. Weapon family classifications are interpretive; original descriptions are retained in the explorer.
+Run `python scripts/prepare_data.py` to regenerate `data/fights.csv` and `data/audit.json` from the included observations. The optional fetch script requires internet access and does not automatically regenerate `official_profiles.json`.
 
-`python scripts/prepare_data.py` rebuilds the CSV from the included observations. `scripts/fetch_profiles.py` downloads source HTML for further auditing; it does not reconstruct `official_profiles.json` automatically. An internet connection is required for that optional download.
+## Hosting
 
-Results are observational. Different robots, opponent matchups, repairs, driving, tournament selection and small samples prevent attributing outcomes to weapon type alone. Family comparison rates count robot appearances, not independent fights; a fight within one family contributes two appearances.
+The dashboard runs on Render because Dash callbacks and the 3D model endpoint require a Python server. A free Render instance may take a minute or longer to wake after inactivity, so open the dashboard before a presentation. This service was connected using the public repository URL; future code changes require a manual deploy unless a Git provider connection or Blueprint is configured for automatic deployment.
+
+The included `render.yaml` supplies the build and start commands for a compatible Python web service. The older `Inside_the_BattleBox_Interactive.html` slide companion predates the current 127-fight dataset; its numerical claims should be refreshed before it is used for a final presentation.
 
 ## Sources and credits
 
-- BattleBots WCVII match schedule: https://battlebots.com/fights/
-- Official robot profiles: https://battlebots.com/world-championship-vii-robots/
-- Official tournament bracket: https://battlebots.com/bracket/
-- Generated robot artwork is illustrative, not an image of actual competitors. Independent academic project, not affiliated with BattleBots.
+- [Official BattleBots World Championship VII robot profiles](https://battlebots.com/world-championship-vii-robots/)
+- [BattleBots fight schedule](https://battlebots.com/fights/)
+- [BattleBots championship bracket](https://battlebots.com/bracket/)
 
-## Presentation and deployment
-
-`Inside_the_BattleBox_Interactive.html` is an older slide companion; its data values predate the current 127-fight analysis and should be updated before use in a final presentation.
-
-`render.yaml` configures a Python web service. After linking the GitHub repository to a Render account, deploy the blueprint or create a Python web service with `pip install -r requirements.txt` as the build command and `gunicorn app:server --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120` as the start command. A web server is required for the Dash callbacks and 3D model endpoint; GitHub Pages alone cannot run them.
+Robot artwork and 3D schematics are illustrative. This is an independent academic project and is not affiliated with BattleBots.
