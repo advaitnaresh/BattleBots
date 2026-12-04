@@ -35,6 +35,6 @@ Results are observational. Different robots, opponent matchups, repairs, driving
 
 ## Presentation and deployment
 
-`PRESENTATION_GUIDE.md` contains a timed, approximately six-minute live-demo script and a five-minute fallback. `Inside_the_BattleBox_Interactive.html` is an older slide companion; its data values predate the current 127-fight analysis and should be updated before use in a final presentation.
+`Inside_the_BattleBox_Interactive.html` is an older slide companion; its data values predate the current 127-fight analysis and should be updated before use in a final presentation.
 
 `render.yaml` configures a Python web service. After linking the GitHub repository to a Render account, deploy the blueprint or create a Python web service with `pip install -r requirements.txt` as the build command and `gunicorn app:server --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120` as the start command. A web server is required for the Dash callbacks and 3D model endpoint; GitHub Pages alone cannot run them.
