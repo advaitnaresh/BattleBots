@@ -1,5 +1,7 @@
 # Inside the BattleBox
 
+**Live dashboard:** https://battlebots-wd5a.onrender.com/
+
 An exploratory visualization of BattleBots World Championship VII fight outcomes and robot weapon designs. The data is drawn from official robot profiles and is not yet a verified complete season census.
 
 ## Run locally
