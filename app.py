@@ -287,15 +287,15 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('01  ·  Weapon family outcomes'),
-                        html.P('Win rate per robot appearance; labels show wins and appearances. Select a bar to filter other views.'),
+                        html.P('Wins ÷ robot appearances; labels show n; hover for wins. Select a bar to filter other views. Small n means less stable rates.'),
                         dcc.Graph(id='rates', config={'displayModeBar': False}),
                     ],
                     className='card',
                 ),
                 html.Section(
                     [
-                        html.H2('02  ·  How fights ended'),
-                        html.P('Knockouts and judges’ decisions by weapon family. One winning robot per fight.'),
+                        html.H2('02  ·  Knockout rate'),
+                        html.P('KO wins ÷ robot appearances, with counts shown. Compare rates only with their sample sizes in mind.'),
                         dcc.Graph(id='outcomes', config={'displayModeBar': False}),
                     ],
                     className='card',
@@ -304,7 +304,7 @@ app.layout = html.Div(
                     [
                         html.H2('03  ·  Weapon matchup matrix'),
                         html.P(
-                            'Each cell counts row-family wins against the column family. Zero means no wins, not necessarily no fights. Hover for matchup totals; unknown weapons are excluded.'
+                            'Row: winner family · column: opponent family. — means no recorded matchup; 0 means they fought, but the row family did not win. Unknown weapons excluded.'
                         ),
                         dcc.Graph(id='matrix', config={'displayModeBar': False}),
                     ],
@@ -506,7 +506,7 @@ def update(stage, family, robot):
             y=stats.family,
             orientation='h',
             marker_color=[ORANGE if f == family else '#738499' for f in stats.family],
-            text=[f'{r:.1f}%  ({w}/{n})' for r, w, n in zip(stats.rate, stats.wins, stats.fights)],
+            text=[f'{r:.1f}%  (n={n})' for r, w, n in zip(stats.rate, stats.wins, stats.fights)],
             textposition='outside',
             cliponaxis=False,
             customdata=stats[['family', 'wins', 'fights']],
@@ -518,23 +518,22 @@ def update(stage, family, robot):
     fig.update_layout(margin=dict(l=150, r=35, t=22, b=60))
 
     selected = base if not family else base[(base.winner_family == family) | (base.loser_family == family)]
-    outcome = selected.groupby(['winner_family', 'method']).size().unstack(fill_value=0)
-    bars = go.Figure()
-    for method, color in [('KO', ORANGE), ('JD', BLUE)]:
-        vals = outcome[method] if method in outcome else [0] * len(outcome)
-        bars.add_bar(
-            name='Knockout' if method == 'KO' else 'Judges’ decision',
-            x=list(outcome.index),
-            y=vals,
-            marker_color=color,
-            hovertemplate='%{x}<br>%{y} wins<extra>' + method + '</extra>',
-        )
-    bars.update_layout(barmode='group')
-    bars.update_yaxes(title='Winning fights', rangemode='tozero')
-    layout(bars, max(400, 35 * len(stats) + 130))
-    bars.update_xaxes(tickangle=-35)
-    bars.update_layout(margin=dict(l=60, r=20, t=22, b=130))
-
+    # The family comparison is computed from the same base as the win-rate view;
+    # selecting a family highlights it without hiding its peers.
+    ko_wins = base[base.method == 'KO'].groupby('winner_family').size()
+    values = stats.copy()
+    values['ko'] = values.family.map(ko_wins).fillna(0).astype(int)
+    values['ko_rate'] = values.ko / values.fights * 100
+    bars = go.Figure(go.Bar(
+        x=values.ko_rate, y=values.family, orientation='h',
+        marker_color=[ORANGE if f == family else BLUE for f in values.family],
+        text=[f'{rate:.1f}%  (n={n})' for rate,k,n in zip(values.ko_rate,values.ko,values.fights)],
+        textposition='outside', cliponaxis=False, customdata=values[['ko','fights']],
+        hovertemplate='%{y}<br>KO wins: %{customdata[0]} / %{customdata[1]} appearances<br>KO rate: %{x:.1f}%<extra></extra>'
+    ))
+    bars.update_xaxes(range=[0,115],title='Knockout wins per appearance (%)')
+    layout(bars, max(360,35*len(stats)+90))
+    bars.update_layout(margin=dict(l=150,r=35,t=22,b=60))
     names = sorted((set(selected.winner_family) | set(selected.loser_family)) - {'Unknown'})
     subset = selected[selected.winner_family.isin(names) & selected.loser_family.isin(names)]
     cross = pd.crosstab(subset.winner_family, subset.loser_family).reindex(index=names, columns=names, fill_value=0)
@@ -546,8 +545,8 @@ def update(stage, family, robot):
             z=cross.values,
             x=names,
             y=names,
-            colorscale=[[0, '#243348'], [1, '#ff9d32']],
-            text=cross.values,
+            colorscale=[[0, '#25354b'], [0.35, '#bc8c4d'], [1, '#ffe1a6']],
+            text=[['—' if totals.loc[row,col] == 0 else str(cross.loc[row,col]) for col in names] for row in names],
             texttemplate='%{text}',
             customdata=totals.values,
             hovertemplate='Winner: %{y}<br>Opponent: %{x}<br>Recorded wins: %{z}<br>Recorded matchup fights: %{customdata}<extra></extra>',
