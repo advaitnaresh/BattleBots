@@ -25,7 +25,7 @@ BLUE = '#58a9dc'
 GRAY = '#b6c3cf'
 BG = '#101723'
 INK = '#f2f5f7'
-families = sorted(set(df.winner_family) | set(df.loser_family))
+families = sorted((set(df.winner_family) | set(df.loser_family)) - {'Unknown'})
 
 
 def layout(fig, height=340):
@@ -52,14 +52,19 @@ def calculate(data):
         ],
         ignore_index=True,
     )
+    # Unknown is missing information, not a weapon family. Retain each fight
+    # in the explorer and count the known opponent's appearance.
+    appearances = appearances[appearances.family != 'Unknown']
     stats = appearances.groupby('family', dropna=False).agg(fights=('win', 'size'), wins=('win', 'sum')).reset_index()
     stats['rate'] = stats.wins / stats.fights * 100
     return stats.sort_values('fights', ascending=True)
 
 
-def family_evidence(stage, fam):
+def family_evidence(stage, fam, year='all'):
     """Compute live descriptive stats for a weapon family under the selected stage."""
     base = df if stage == 'all' else df[df.stage == stage]
+    if year != 'all':
+        base = base[base.year == int(year)]
     appearances = pd.concat(
         [
             base[['winner', 'winner_family', 'method', 'ko_seconds']].rename(columns={'winner': 'robot', 'winner_family': 'family'}).assign(win=1),
@@ -119,7 +124,7 @@ app.layout = html.Div(
             [
                 html.Div(
                     [
-                        html.Div('A VISUAL EXPLORATION  /  WORLD CHAMPIONSHIP VII', className='eyebrow'),
+                        html.Div('A VISUAL EXPLORATION  /  BATTLEBOTS', className='eyebrow'),
                         html.H1(['INSIDE THE', html.Br(), 'BATTLEBOX']),
                         html.P('Robot designs. Real fights. One big question.'),
                         html.A('Explore the fights  ↓', href='#explore', className='hero-link'),
@@ -133,12 +138,19 @@ app.layout = html.Div(
                 html.Div('THE QUESTION', className='eyebrow'),
                 html.H2('Which weapon designs win and score knockouts most often?'),
                 html.P('Follow the evidence from broad weapon families to the distinctive designs hidden within them.'),
+                html.P('A partial multi-season compilation. Rates describe recorded robot appearances; they do not establish that a weapon causes a victory.', className='notice'),
             ],
             className='question',
             id='explore',
         ),
         html.Div(
             [
+                html.Label([
+                    'Season',
+                    dcc.Dropdown(id='year', options=[{'label': 'All included seasons', 'value': 'all'}] + [
+                        {'label': '2021–22' if y == 2021 else str(y), 'value': str(y)}
+                        for y in sorted(df.year.unique())], value='all', clearable=False),
+                ]),
                 html.Label(
                     [
                         'Stage',
@@ -148,6 +160,7 @@ app.layout = html.Div(
                                 {'label': 'All recorded fights', 'value': 'all'},
                                 {'label': 'Fight night', 'value': 'Fight night'},
                                 {'label': 'Championship bracket', 'value': 'Championship bracket'},
+                                {'label': 'Stage not verified', 'value': 'Stage not verified'},
                             ],
                             value='all',
                             clearable=False,
@@ -304,7 +317,7 @@ app.layout = html.Div(
                     [
                         html.H2('03  ·  Weapon matchup matrix'),
                         html.P(
-                            'Row: winner family · column: opponent family. — means no recorded matchup; 0 means they fought, but the row family did not win. Unknown weapons excluded.'
+                            'Row: winner family · column: opponent family. Ø means no recorded matchup; 0 means they fought, but the row family did not win. Unknown weapons excluded.'
                         ),
                         dcc.Graph(id='matrix', config={'displayModeBar': False}),
                     ],
@@ -343,8 +356,8 @@ app.layout = html.Div(
         html.Footer(
             [
                 'Data: ',
-                html.A('official BattleBots WCVII robot profiles', href='https://battlebots.com/world-championship-vii-robots/', target='_blank'),
-                '. Episodes 701–719.',
+                html.A('BattleBots season profiles', href='https://battlebots.com/robots/', target='_blank'),
+                ' and linked season results. Coverage and classifications vary by season.',
             ]
         ),
     ],
@@ -392,12 +405,13 @@ def select_variant(family, robot, variant_clicks):
     Output('lab-stage-badge', 'children'),
     Output({'type': 'lab-family-btn', 'family': ALL}, 'aria-pressed'),
     Input('stage', 'value'),
+    Input('year', 'value'),
     Input('family', 'value'),
     Input('robot', 'value'),
     Input('lab-variant', 'data'),
     State({'type': 'lab-family-btn', 'family': ALL}, 'id'),
 )
-def update_lab(stage, family, robot, variant_override, btn_ids):
+def update_lab(stage, year, family, robot, variant_override, btn_ids):
     active_fam, active_var = resolve_archetype(family, variant_override, robot)
     pressed = ['true' if family == bid['family'] else 'false' for bid in btn_ids]
 
@@ -444,7 +458,7 @@ def update_lab(stage, family, robot, variant_override, btn_ids):
         summary = opt['summary']
         examples_text = opt['examples']
 
-    ev = family_evidence(stage, active_fam)
+    ev = family_evidence(stage, active_fam, year)
     desc_children = [
         html.Div(kicker, className='lab-desc-kicker'),
         html.Strong(title),
@@ -453,9 +467,9 @@ def update_lab(stage, family, robot, variant_override, btn_ids):
             className='lab-evidence',
             children=[
                 html.Div([html.Span('Win rate'), html.Strong(f'{ev["win_rate"]} ({ev["wins"]}/{ev["appearances"]})')]),
-                html.Div([html.Span('Wins by KO'), html.Strong(ev['ko_share'])]),
+                html.Div([html.Span('KO share of wins'), html.Strong(ev['ko_share'])]),
                 html.Div([html.Span('Median KO'), html.Strong(ev['median_ko'])]),
-                html.Div([html.Span('WCVII examples'), html.Strong(examples_text)]),
+                html.Div([html.Span('Example robots'), html.Strong(examples_text)]),
             ],
         ),
     ]
@@ -492,11 +506,14 @@ clientside_callback(
     Output('status', 'children'),
     Output('metrics', 'children'),
     Input('stage', 'value'),
+    Input('year', 'value'),
     Input('family', 'value'),
     Input('robot', 'value'),
 )
-def update(stage, family, robot):
+def update(stage, year, family, robot):
     base = df if stage == 'all' else df[df.stage == stage]
+    if year != 'all':
+        base = base[base.year == int(year)]
     if robot:
         base = base[(base.winner == robot) | (base.loser == robot)]
     stats = calculate(base)
@@ -546,13 +563,19 @@ def update(stage, family, robot):
             x=names,
             y=names,
             colorscale=[[0, '#25354b'], [0.35, '#bc8c4d'], [1, '#ffe1a6']],
-            text=[['—' if totals.loc[row,col] == 0 else str(cross.loc[row,col]) for col in names] for row in names],
+            text=[['' if totals.loc[row,col] == 0 else str(cross.loc[row,col]) for col in names] for row in names],
             texttemplate='%{text}',
             customdata=totals.values,
             hovertemplate='Winner: %{y}<br>Opponent: %{x}<br>Recorded wins: %{z}<br>Recorded matchup fights: %{customdata}<extra></extra>',
             colorbar=dict(title='Wins'),
         )
     )
+    matrix.add_trace(go.Heatmap(
+        z=[[1 if totals.loc[row,col] == 0 else None for col in names] for row in names],
+        x=names, y=names, colorscale=[[0, '#526274'], [1, '#526274']],
+        showscale=False, text=[['Ø' if totals.loc[row,col] == 0 else '' for col in names] for row in names],
+        texttemplate='%{text}', hovertemplate='No recorded matchup<extra></extra>',
+    ))
     matrix.update_xaxes(title='Opponent weapon family', tickangle=-35)
     matrix.update_yaxes(title='Winning weapon family')
     layout(matrix, 560)
@@ -607,13 +630,17 @@ def update(stage, family, robot):
     layout(dots, 340)
     dots.update_layout(margin=dict(l=150, r=20, t=22, b=60))
 
-    rows = [html.Tr([html.Th(x) for x in ['Episode', 'Winner', 'Winner weapon', 'Loser', 'Loser weapon', 'Result', 'Source']])]
-    for _, r in selected.sort_values(['episode', 'winner']).iterrows():
+    rows = [html.Tr([html.Th(x) for x in ['Season', 'Episode', 'Winner', 'Winner weapon', 'Loser', 'Loser weapon', 'Result', 'Source']])]
+    for _, r in selected.sort_values(['year', 'episode', 'winner']).iterrows():
         result = r['method'] + (f' · {int(r.ko_seconds)}s' if pd.notna(r.ko_seconds) else '')
-        sources = [html.A(f'Profile {i+1}', href=url, target='_blank', rel='noopener noreferrer') for i, url in enumerate(r.source_urls.split(' | '))]
+        urls = r.source_urls.split(' | ')
+        labels = (['Fight results', 'Winner profile', 'Loser profile'] if r.year != 2023
+                  else [f'Official profile {i+1}' for i in range(len(urls))])
+        sources = [html.A(labels[i], href=url, target='_blank', rel='noopener noreferrer') for i, url in enumerate(urls)]
         rows.append(
             html.Tr(
                 [
+                    html.Td(str(r.year)),
                     html.Td(str(r.episode)),
                     html.Td(r.winner),
                     html.Td(r.winner_type),
@@ -638,6 +665,7 @@ def update(stage, family, robot):
     ]
     status = (
         f'Showing {len(selected)} of {len(df)} recorded fights'
+        + (f' · Season: {year}' if year != 'all' else '')
         + (f' · Weapon family: {family}' if family else '')
         + (f' · Robot: {robot}' if robot else '')
     )

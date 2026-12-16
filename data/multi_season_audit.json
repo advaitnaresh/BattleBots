@@ -1,0 +1,1272 @@
+{
+  "coverage": {
+    "2015": {
+      "profiles": 28,
+      "episode_card_candidates": 0,
+      "table_candidates": 27,
+      "distinct_candidates": 27,
+      "missing_profile": 4,
+      "unclassified": 11,
+      "included": 12,
+      "unpaired_result_mentions": 0
+    },
+    "2016": {
+      "profiles": 60,
+      "episode_card_candidates": 0,
+      "table_candidates": 54,
+      "distinct_candidates": 54,
+      "missing_profile": 5,
+      "unclassified": 9,
+      "included": 40,
+      "unpaired_result_mentions": 0
+    },
+    "2018": {
+      "profiles": 55,
+      "episode_card_candidates": 87,
+      "table_candidates": 23,
+      "distinct_candidates": 109,
+      "missing_profile": 6,
+      "unclassified": 8,
+      "included": 95,
+      "unpaired_result_mentions": 20
+    },
+    "2019": {
+      "profiles": 69,
+      "episode_card_candidates": 98,
+      "table_candidates": 22,
+      "distinct_candidates": 120,
+      "missing_profile": 6,
+      "unclassified": 19,
+      "included": 95,
+      "unpaired_result_mentions": 12
+    },
+    "2020": {
+      "profiles": 62,
+      "episode_card_candidates": 95,
+      "table_candidates": 0,
+      "distinct_candidates": 95,
+      "missing_profile": 3,
+      "unclassified": 11,
+      "included": 81,
+      "unpaired_result_mentions": 1
+    },
+    "2021": {
+      "profiles": 63,
+      "episode_card_candidates": 90,
+      "table_candidates": 0,
+      "distinct_candidates": 90,
+      "missing_profile": 0,
+      "unclassified": 4,
+      "included": 86,
+      "unpaired_result_mentions": 4
+    }
+  },
+  "needs_review": [
+    {
+      "season": 6,
+      "episode": 1,
+      "winner": "Icewave",
+      "loser": "Razorback",
+      "method": "KO",
+      "ko_seconds": 90,
+      "source_kind": "result table",
+      "winner_type": "Gas Powered Bar Spinner",
+      "loser_type": "Grappling Lifter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 1,
+      "winner": "Warrior Clan",
+      "loser": "Nightmare",
+      "method": "KO",
+      "ko_seconds": 112,
+      "source_kind": "result table",
+      "winner_type": "Spinner with Lifting Tail and Flame Throwing Distraction Robots",
+      "loser_type": "Vertical Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 2,
+      "winner": "Tombstone",
+      "loser": "Counter Revolution",
+      "method": "KO",
+      "ko_seconds": 37,
+      "source_kind": "result table",
+      "winner_type": "Bar Spinner",
+      "loser_type": "Dual Vertical Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 2,
+      "winner": "Stinger",
+      "loser": "Captain Shrederator",
+      "method": "KO",
+      "ko_seconds": 112,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 6,
+      "episode": 2,
+      "winner": "Radioactive",
+      "loser": "Sweet Revenge",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "HammerBot with Articulated Driving Pods",
+      "loser_type": "Bar Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 2,
+      "winner": "Ghost Raptor",
+      "loser": "Complete Control",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 6,
+      "episode": 3,
+      "winner": "Icewave",
+      "loser": "Chomp",
+      "method": "KO",
+      "ko_seconds": 60,
+      "source_kind": "result table",
+      "winner_type": "Gas Powered Bar Spinner",
+      "loser_type": "Crusher with flamethrower",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 3,
+      "winner": "Stinger",
+      "loser": "Warhead",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 6,
+      "episode": 3,
+      "winner": "Ghost Raptor",
+      "loser": "Warrior Clan",
+      "method": "KO",
+      "ko_seconds": 177,
+      "source_kind": "result table",
+      "winner_type": "Articulated Bar Spinner with Lifter",
+      "loser_type": "Spinner with Lifting Tail and Flame Throwing Distraction Robots",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 4,
+      "winner": "Tombstone",
+      "loser": "Radioactive",
+      "method": "KO",
+      "ko_seconds": 69,
+      "source_kind": "result table",
+      "winner_type": "Bar Spinner",
+      "loser_type": "HammerBot with Articulated Driving Pods",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 5,
+      "winner": "Bronco",
+      "loser": "Stinger",
+      "method": "KO",
+      "ko_seconds": 78,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 6,
+      "episode": 5,
+      "winner": "Tombstone",
+      "loser": "Witch Doctor",
+      "method": "KO",
+      "ko_seconds": 61,
+      "source_kind": "result table",
+      "winner_type": "Bar Spinner",
+      "loser_type": "Drum Spinner with Flame-Spitting Partner Bot",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 5,
+      "winner": "Ghost Raptor",
+      "loser": "Icewave",
+      "method": "KO",
+      "ko_seconds": 46,
+      "source_kind": "result table",
+      "winner_type": "Articulated Bar Spinner with Lifter",
+      "loser_type": "Gas Powered Bar Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 6,
+      "winner": "Tombstone",
+      "loser": "Bronco",
+      "method": "KO",
+      "ko_seconds": 129,
+      "source_kind": "result table",
+      "winner_type": "Bar Spinner",
+      "loser_type": "Launcher",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 6,
+      "episode": 6,
+      "winner": "Bite Force",
+      "loser": "Tombstone",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "Grappler",
+      "loser_type": "Bar Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 2,
+      "winner": "The Ringmaster",
+      "loser": "Ultimo Destructo",
+      "method": "KO",
+      "ko_seconds": 108,
+      "source_kind": "result table",
+      "winner_type": "Ring Spinner",
+      "loser_type": "Launcher",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 2,
+      "winner": "Escape Velocity",
+      "loser": "OverDrive",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "Launcher",
+      "loser_type": "Quick and Nimble Bar Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 2,
+      "winner": "Tombstone",
+      "loser": "Black Ice",
+      "method": "KO",
+      "ko_seconds": 61,
+      "source_kind": "result table",
+      "winner_type": "Bar spinner (horizontal)",
+      "loser_type": "Shooter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 2,
+      "winner": "Warrior Clan",
+      "loser": "Splatter",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "Spinner with Lifting Tail and Flame Throwing Distraction Robots",
+      "loser_type": "Articulated Spinning Disc",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 2,
+      "winner": "Stinger",
+      "loser": "Nightmare",
+      "method": "KO",
+      "ko_seconds": 44,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 7,
+      "episode": 2,
+      "winner": "Warhead",
+      "loser": "The Obwalden Overlord",
+      "method": "KO",
+      "ko_seconds": 179,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 7,
+      "episode": 3,
+      "winner": "Brutus",
+      "loser": "Moebius",
+      "method": "KO",
+      "ko_seconds": 47,
+      "source_kind": "result table",
+      "winner_type": "Shooter",
+      "loser_type": "Full Body Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 3,
+      "winner": "Son of Whyachi",
+      "loser": "Ghost Raptor",
+      "method": "KO",
+      "ko_seconds": 65,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 7,
+      "episode": 5,
+      "winner": "Poison Arrow",
+      "loser": "Son of Whyachi",
+      "method": "KO",
+      "ko_seconds": 58,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 7,
+      "episode": 6,
+      "winner": "HyperShock",
+      "loser": "Warrior Clan",
+      "method": "KO",
+      "ko_seconds": 132,
+      "source_kind": "result table",
+      "winner_type": "Drum spinner",
+      "loser_type": "Spinner with Lifting Tail and Flame Throwing Distraction Robots",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 6,
+      "winner": "Mega Tento",
+      "loser": "Stinger",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 7,
+      "episode": 6,
+      "winner": "Brutus",
+      "loser": "Lock-Jaw",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "Shooter",
+      "loser_type": "Launcher",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 6,
+      "winner": "Bite Force",
+      "loser": "The Ringmaster",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "Bar spinner (vertical)",
+      "loser_type": "Ring Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 7,
+      "episode": 8,
+      "winner": "Tombstone",
+      "loser": "Brutus",
+      "method": "KO",
+      "ko_seconds": 59,
+      "source_kind": "result table",
+      "winner_type": "Bar spinner (horizontal)",
+      "loser_type": "Shooter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 1,
+      "winner_text": "DUCK!",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 1,
+      "winner_text": "Sharkoprion",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 3,
+      "winner_text": "The Four Horsemen",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 4,
+      "winner_text": "Gemini",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 6,
+      "winner_text": "Valkyrie",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 7,
+      "winner_text": "Deviled Egg",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 17,
+      "winner_text": "WAR Hawk",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 17,
+      "winner_text": "Bombshell",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner_text": "#12 Monsoon",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner_text": "#16 Bombshell",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner_text": "#4 Minotaur",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner_text": "#9 Lock-Jaw",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner_text": "36 seconds), #4 Minotaur",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 19,
+      "winner_text": "#3 Bite Force",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 19,
+      "winner_text": "#11 ROTATOR",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 19,
+      "winner_text": "#2 Bronco",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 19,
+      "winner_text": "#10 Whiplash",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 19,
+      "winner_text": "79 seconds), #10 Whiplash",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 20,
+      "winner_text": "#4 Minotaur",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 20,
+      "winner_text": "#3 Bite Force",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner": "Monsoon",
+      "loser": "SawBlaze",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "winner_type": "Bar spinner (vertical)",
+      "loser_type": "Saw bot/flamethrower",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 18,
+      "winner": "Lock-Jaw",
+      "loser": "Son of Whyachi",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 8,
+      "episode": 3,
+      "winner": "SawBlaze",
+      "loser": "Overhaul",
+      "method": "KO",
+      "ko_seconds": 94,
+      "source_kind": "episode fight card",
+      "winner_type": "Saw bot/flamethrower",
+      "loser_type": "Grappler",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 4,
+      "winner": "Basilisk & Double Dutch",
+      "loser": "Parallax & Bale Spear",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 8,
+      "episode": 5,
+      "winner": "Brutus",
+      "loser": "Son of Whyachi",
+      "method": "KO",
+      "ko_seconds": 41,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 8,
+      "episode": 6,
+      "winner": "SawBlaze",
+      "loser": "Reality",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Saw bot/flamethrower",
+      "loser_type": "Drum spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 7,
+      "winner": "Son of Whyachi",
+      "loser": "Lucky",
+      "method": "KO",
+      "ko_seconds": 94,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 8,
+      "episode": 7,
+      "winner": "SawBlaze",
+      "loser": "Mohawk",
+      "method": "KO",
+      "ko_seconds": 127,
+      "source_kind": "episode fight card",
+      "winner_type": "Saw bot/flamethrower",
+      "loser_type": "Fire Attack Piercer",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 9,
+      "winner": "Mecha Rampage",
+      "loser": "Double Jeopardy",
+      "method": "KO",
+      "ko_seconds": 56,
+      "source_kind": "episode fight card",
+      "winner_type": "Bar spinner (horizontal)",
+      "loser_type": "Shooter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 10,
+      "winner": "Son of Whyachi",
+      "loser": "Monsoon",
+      "method": "KO",
+      "ko_seconds": 54,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 8,
+      "episode": 13,
+      "winner": "Son of Whyachi",
+      "loser": "End Game",
+      "method": "KO",
+      "ko_seconds": 43,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 8,
+      "episode": 14,
+      "winner": "Bronco",
+      "loser": "SawBlaze",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Launcher",
+      "loser_type": "Saw bot/flamethrower",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 15,
+      "winner": "SawBlaze",
+      "loser": "End Game",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Saw bot/flamethrower",
+      "loser_type": "Disc spinner (vertical)",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 8,
+      "episode": 16,
+      "winner": "Reality",
+      "loser": "Mohawk",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Drum spinner",
+      "loser_type": "Fire Attack Piercer",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 1,
+      "winner_text": "Gruff",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 9,
+      "winner_text": "Rainbow",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 14,
+      "winner_text": "Uppercut",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 14,
+      "winner_text": "Minotaur",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "Bite Force",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "Lock-Jaw",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "Tombstone",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "Whiplash",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "Witch Doctor",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "SawBlaze",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "Minotaur",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner_text": "DeathRoll",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 9,
+      "episode": 15,
+      "winner": "SawBlaze",
+      "loser": "Son of Whyachi",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "result table",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 9,
+      "episode": 16,
+      "winner": "Witch Doctor",
+      "loser": "SawBlaze",
+      "method": "KO",
+      "ko_seconds": 80,
+      "source_kind": "result table",
+      "winner_type": "Disc spinner (vertical)",
+      "loser_type": "Overhead Saw/Flamethrower",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 1,
+      "winner": "SawBlaze",
+      "loser": "Rotator",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Overhead Saw/Flamethrower",
+      "loser_type": "Disc spinner (horizontal)",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 1,
+      "winner": "HyperShock",
+      "loser": "Valkyrie",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Disc spinner (vertical)",
+      "loser_type": "Undercutter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 2,
+      "winner": "Son of Whyachi",
+      "loser": "HUGE",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 9,
+      "episode": 2,
+      "winner": "Mammoth",
+      "loser": "Axe Backwards",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Giant Spinning \u201cTrunk\u201d",
+      "loser_type": "Full Bodied Drum Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 2,
+      "winner": "Gigabyte",
+      "loser": "Chronos",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Full Bodied Spinner",
+      "loser_type": "Ring Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 3,
+      "winner": "Skorpios",
+      "loser": "Copperhead",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Top Attack Saw",
+      "loser_type": "Drum spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 4,
+      "winner": "Tombstone",
+      "loser": "SawBlaze",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Bar spinner (horizontal)",
+      "loser_type": "Overhead Saw/Flamethrower",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 5,
+      "winner": "Uppercut",
+      "loser": "Mammoth",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Puncher",
+      "loser_type": "Giant Spinning \u201cTrunk\u201d",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 5,
+      "winner": "Whiplash",
+      "loser": "Son of Whyachi",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 9,
+      "episode": 6,
+      "winner": "Skorpios",
+      "loser": "Sidewinder",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Top Attack Saw",
+      "loser_type": "Bar spinner (horizontal)",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 6,
+      "winner": "Valkyrie",
+      "loser": "Ragnar\u00f6k",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Undercutter",
+      "loser_type": "Axe",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 7,
+      "winner": "SawBlaze",
+      "loser": "Blacksmith",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Overhead Saw/Flamethrower",
+      "loser_type": "Hammer",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 9,
+      "winner": "WanHoo",
+      "loser": "Mammoth",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Disc spinner (vertical)",
+      "loser_type": "Giant Spinning \u201cTrunk\u201d",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 9,
+      "winner": "Son of Whyachi",
+      "loser": "Texas Twister",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 9,
+      "episode": 10,
+      "winner": "Skorpios",
+      "loser": "Tantrum",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Top Attack Saw",
+      "loser_type": "Puncher",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 10,
+      "winner": "Valkyrie",
+      "loser": "Monsoon",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Undercutter",
+      "loser_type": "Bar spinner (vertical)",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 10,
+      "winner": "Chronos",
+      "loser": "Copperhead",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Ring Spinner",
+      "loser_type": "Drum spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 11,
+      "winner": "SawBlaze",
+      "loser": "Ribbot",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Overhead Saw/Flamethrower",
+      "loser_type": "Modular",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 12,
+      "winner": "Son of Whyachi",
+      "loser": "Kraken",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 9,
+      "episode": 13,
+      "winner": "Uppercut",
+      "loser": "Skorpios",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Puncher",
+      "loser_type": "Top Attack Saw",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 14,
+      "winner": "Quantum",
+      "loser": "Valkyrie",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Crusher",
+      "loser_type": "Undercutter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 14,
+      "winner": "Lock-Jaw",
+      "loser": "Skorpios",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Disc spinner (vertical)",
+      "loser_type": "Top Attack Saw",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 9,
+      "episode": 14,
+      "winner": "Son of Whyachi",
+      "loser": "Copperhead",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 10,
+      "episode": 9,
+      "winner_text": "",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 10,
+      "episode": 1,
+      "winner": "Rusty",
+      "loser": "Sporkinok",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Hammer",
+      "loser_type": "Spork Lilith Specht",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 1,
+      "winner": "SMEEEEEEEEEEE",
+      "loser": "Sharkoprion",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 10,
+      "episode": 3,
+      "winner": "Valkyrie",
+      "loser": "Tantrum",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Undercutter",
+      "loser_type": "Puncher",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 6,
+      "winner": "Valkyrie",
+      "loser": "Rotator",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Undercutter",
+      "loser_type": "Disc Spinner (horizontal)",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 6,
+      "winner": "Slap Box",
+      "loser": "Sharkoprion",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 10,
+      "episode": 6,
+      "winner": "Pain Train",
+      "loser": "SMEEEEEEEEEEE",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Beater Drum Hybrid",
+      "loser_type": "Entanglement Device",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 7,
+      "winner": "SubZero",
+      "loser": "Sporkinok",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Flipper",
+      "loser_type": "Spork Lilith Specht",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 7,
+      "winner": "Tracer",
+      "loser": "Bale Spear",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Disc Spinner (vertical)",
+      "loser_type": "Poker",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 8,
+      "winner": "Bloodsport",
+      "loser": "Chronos",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Bar spinner (horizontal)",
+      "loser_type": "Ring Spinner",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 10,
+      "winner": "P1",
+      "loser": "SMEEEEEEEEEEE",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Lifter",
+      "loser_type": "Entanglement Device",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 10,
+      "winner": "Whiplash",
+      "loser": "Valkyrie",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Articulated Lifter / Vertical Disc Spinner",
+      "loser_type": "Undercutter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 11,
+      "winner": "Black Dragon",
+      "loser": "SlawMow!",
+      "method": "KO",
+      "ko_seconds": 128,
+      "source_kind": "episode fight card",
+      "reason": "no exact season-specific profile match"
+    },
+    {
+      "season": 10,
+      "episode": 11,
+      "winner": "Valkyrie",
+      "loser": "SubZero",
+      "method": "KO",
+      "ko_seconds": 99,
+      "source_kind": "episode fight card",
+      "winner_type": "Undercutter",
+      "loser_type": "Flipper",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 10,
+      "episode": 13,
+      "winner": "Whiplash",
+      "loser": "Valkyrie",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Articulated Lifter / Vertical Disc Spinner",
+      "loser_type": "Undercutter",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 11,
+      "episode": 11,
+      "winner_text": "Skorpios",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 11,
+      "episode": 12,
+      "winner_text": "Hydra",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 11,
+      "episode": 12,
+      "winner_text": "Hydra",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 11,
+      "episode": 12,
+      "winner_text": "58 seconds) and Rotator",
+      "reason": "ambiguous pairing or result"
+    },
+    {
+      "season": 11,
+      "episode": 3,
+      "winner": "Witch Doctor",
+      "loser": "DUCK!",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Disc spinner (vertical)",
+      "loser_type": "Fowl Language",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 11,
+      "episode": 5,
+      "winner": "P1",
+      "loser": "J\u00e4ger",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Lifter",
+      "loser_type": "Multibot",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 11,
+      "episode": 5,
+      "winner": "Dragon Slayer",
+      "loser": "Duck!",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Bar spinner (vertical)",
+      "loser_type": "Fowl Language",
+      "reason": "ambiguous or unclassified weapon"
+    },
+    {
+      "season": 11,
+      "episode": 9,
+      "winner": "Riptide",
+      "loser": "DUCK!",
+      "method": "KO",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "winner_type": "Egg Beater Spinner",
+      "loser_type": "Fowl Language",
+      "reason": "ambiguous or unclassified weapon"
+    }
+  ]
+}

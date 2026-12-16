@@ -10,20 +10,20 @@ Inside the BattleBox asks: **How do different weapon designs compare in fight ou
 
 - **3D design lab:** Choose a weapon family or robot, rotate the model, inspect its components, and switch between available weapon variants. The models illustrate general mechanical designs; they are not measured replicas.
 - **Weapon family outcomes:** Compare win rates using labeled wins and robot appearances. Click a bar to filter the other views while keeping the family comparison visible.
-- **Knockout outcomes and matchups:** Compare knockout wins per robot appearance, with sample sizes shown and knockout counts available on hover. In the matchup matrix, a dash means no recorded fights; zero means fights occurred but the row family recorded no wins. Hover for recorded matchup totals.
+- **Knockout outcomes and matchups:** Compare knockout wins per robot appearance, with sample sizes shown and knockout counts available on hover. In the matchup matrix, Ø means no recorded fights; zero means fights occurred but the row family recorded no wins. Hover for recorded matchup totals.
 - **Weapon variants and knockout timing:** Explore the original weapon descriptions and the elapsed times of recorded knockouts.
 - **Fight explorer:** Inspect the underlying fights and follow links to the available source profiles.
 
-Use the **stage**, **weapon family**, and **robot** filters to narrow the data. **Clear selection** resets the family and robot selections; it leaves the stage filter unchanged. The 3D view requires a browser with WebGL2 support; descriptive text remains available if the view cannot run.
+Use the **season**, **stage**, **weapon family**, and **robot** filters to narrow the data. **Clear selection** resets the family and robot selections; it leaves season and stage unchanged. The 3D view requires a browser with WebGL2 support; descriptive text remains available if the view cannot run.
 
 ## Data and interpretation
 
-The dataset is an exploratory compilation of official **World Championship VII** robot profile observations for episodes **701–719**:
+The dataset is a **partial compilation** of 536 one-on-one fights across seven seasons. It combines official season-specific robot descriptions with season-result tables and episode summaries from Wikipedia; the original 2023 subset uses official World Championship VII robot histories:
 
-- **127 fights** are included after deduplication and the exclusions described below.
-- The source extraction covers **48 of 50** scheduled robot profiles. Nine included fights involve at least one robot with an unknown weapon.
-- **Four fights involving Starchild** were excluded when the unclassified family was removed. This also excludes those four results for its opponents; the original observations remain in the source data and the exclusions are recorded in the audit.
-- Fight-stage labels are inferred from episode numbers and have not been fully verified against the official bracket. The dataset is not a verified complete season census.
+- The six earlier seasons contribute **409 fights**: 2015 (12), 2016 (40), 2018 (95), 2019 (95), 2020 (81), and 2021–22 (86). In 495 distinct earlier-season candidates, 24 lacked an exact season-specific profile match and 62 had at least one unclassified weapon description; these fights were excluded. Other unpaired result mentions and multi-robot fights also require review. The exclusions can bias the results.
+- **127 fights** are included from 2023. The extraction covers **48 of 50** scheduled profiles; nine included fights have an unknown weapon. Four fights involving Starchild were excluded with the unclassified family, also removing those opponents' results.
+- Earlier-season stage labels are **not verified**; the 2023 labels are inferred from episode numbers. Not all seasons, episodes, robots, or available fights are represented.
+- The same robot may appear repeatedly, and its fight-specific weapon configuration may differ from its season profile. Groupings are a documented interpretation, not official weapon categories. Only 197 of 347 knockout records include a recorded time.
 
 Win rates count **robot appearances**, not independent fights. When two robots in the same family meet, that fight contributes one win and one loss to the family. Knockout timing includes only recorded knockouts with a time. Results are descriptive: differences in opponents, individual robots, driving, repairs, and sample sizes mean a weapon type alone cannot be credited with causing a win.
 
@@ -48,24 +48,30 @@ On Windows, activate the environment with `.venv\Scripts\activate` instead. Open
 | `robot_schematic.py` | Procedural weapon and robot geometry |
 | `assets/` | WebGL renderer, styling, and visual assets |
 | `data/fights.csv` | Cleaned fight-level data used by the dashboard |
+| `data/fights_wc7.csv` | Preserved 2023 dataset before the multi-season merge |
+| `data/multi_season_candidates.csv` | Earlier-season rows matched to season-specific profiles |
+| `data/multi_season_audit.json` | Earlier-season coverage and excluded or ambiguous records |
 | `data/official_profiles.json` | Extracted profile observations and source URLs |
 | `data/audit.json` | Counts, exclusions, conflicts, and dataset scope |
 | `scripts/prepare_data.py` | Rebuilds the fight CSV and audit from profile observations |
+| `scripts/expand_seasons.py` | Builds earlier-season candidates from downloaded season HTML; requires Pandas and lxml |
+| `scripts/merge_seasons.py` | Combines the preserved WCVII subset and earlier-season candidates |
 | `scripts/fetch_profiles.py` | Optional source-page download for further auditing |
 | `render.yaml` | Configuration for a Python web service on Render |
 
-Run `python scripts/prepare_data.py` to regenerate `data/fights.csv` and `data/audit.json` from the included observations. The optional fetch script requires internet access and does not automatically regenerate `official_profiles.json`.
+The application reads the checked-in `data/fights.csv` directly. To reproduce the merged file from its included inputs, run `python scripts/merge_seasons.py`. **Do not run `scripts/prepare_data.py` on the merged file:** it recreates the original WCVII-only dataset. The earlier-season extractor accepts a directory of season-result and robot-index HTML snapshots and an output directory; its module docstring describes usage. HTML retrieval and classification require review and are not an automatic claim of complete coverage.
 
 ## Hosting
 
 The dashboard runs on Render because Dash callbacks and the 3D model endpoint require a Python server. A free Render instance may take a minute or longer to wake after inactivity, so open the dashboard before a presentation. This service was connected using the public repository URL; future code changes require a manual deploy unless a Git provider connection or Blueprint is configured for automatic deployment.
 
-The included `render.yaml` supplies the build and start commands for a compatible Python web service. The older `Inside_the_BattleBox_Interactive.html` slide companion predates the current 127-fight dataset; its numerical claims should be refreshed before it is used for a final presentation.
+The included `render.yaml` supplies the build and start commands for a compatible Python web service. The older `Inside_the_BattleBox_Interactive.html` slide companion predates the multi-season dataset and should not be used for current numerical claims.
 
 ## Sources and credits
 
 - [Official BattleBots World Championship VII robot profiles](https://battlebots.com/world-championship-vii-robots/)
 - [BattleBots fight schedule](https://battlebots.com/fights/)
 - [BattleBots championship bracket](https://battlebots.com/bracket/)
+- [BattleBots television season results, beginning with 2015](https://en.wikipedia.org/wiki/BattleBots_season_6) (episode summaries and result tables; television seasons 6–11)
 
 Robot artwork and 3D schematics are illustrative. This is an independent academic project and is not affiliated with BattleBots.
