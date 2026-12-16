@@ -2,7 +2,7 @@
 
 **An interactive visual exploration of BattleBots weapon designs and fight outcomes.**
 
-[Open the live dashboard](https://battlebots-wd5a.onrender.com/) · [View the source code](https://github.com/advaitnaresh/BattleBots)
+[Run the dashboard locally](#run-locally) · [View the source code](https://github.com/advaitnaresh/BattleBots)
 
 Inside the BattleBox asks: **How do different weapon designs compare in fight outcomes and knockout results?** It brings together fight records, interactive 3D weapon schematics, and linked charts so viewers can explore the designs behind the numbers.
 
@@ -63,7 +63,7 @@ The application reads the checked-in `data/fights.csv` directly. To reproduce th
 
 ## Hosting
 
-The dashboard runs on Render because Dash callbacks and the 3D model endpoint require a Python server. A free Render instance may take a minute or longer to wake after inactivity, so open the dashboard before a presentation. This service was connected using the public repository URL; future code changes require a manual deploy unless a Git provider connection or Blueprint is configured for automatic deployment.
+The dashboard can run on Render because Dash callbacks and the 3D model endpoint require a Python server. A free Render instance may take a minute or longer to wake after inactivity. The existing Render service was connected using the public repository URL and requires a manual deploy for repository updates unless a Git provider connection or Blueprint is configured for automatic deployment. Until the current commit is deployed, use the local setup above for the multi-season version.
 
 The included `render.yaml` supplies the build and start commands for a compatible Python web service. The older `Inside_the_BattleBox_Interactive.html` slide companion predates the multi-season dataset and should not be used for current numerical claims.
 
