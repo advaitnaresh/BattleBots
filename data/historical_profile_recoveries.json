@@ -1,0 +1,240 @@
+[
+  {
+    "year": 2019,
+    "episode": 8,
+    "winner": "Deep Six",
+    "loser": "Axe Backwards",
+    "winner_type": "Bar spinner (vertical)",
+    "loser_type": "Full Bodied Drum Spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "ko_seconds": "61",
+    "sources": [
+      "https://battlebots.com/robot/axe-backwards-2020/",
+      "https://battlebots.com/robot/deep-six-2021/",
+      "https://doorfliesopen.com/2019/08/01/battlebots-beat-alexa-play-despacito/"
+    ]
+  },
+  {
+    "year": 2019,
+    "episode": 10,
+    "winner": "MadCatter",
+    "loser": "Ragnar\u00f6k",
+    "winner_type": "Hammer",
+    "loser_type": "Axe",
+    "winner_family": "Hammer",
+    "loser_family": "Hammer",
+    "method": "KO",
+    "ko_seconds": "76",
+    "sources": [
+      "https://battlebots.com/robot/madcatter-2021/",
+      "https://battlebots.com/robot/ragnarok-2019/",
+      "https://battlebots.fandom.com/wiki/MadCatter"
+    ]
+  },
+  {
+    "year": 2019,
+    "episode": 12,
+    "winner": "Marvin",
+    "loser": "Axe Backwards",
+    "winner_type": "Disc spinner (horizontal)",
+    "loser_type": "Full Bodied Drum Spinner",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/axe-backwards-2020/",
+      "https://battlebots.com/robot/marvin-2019/",
+      "https://battlebotsupdate.com/battlebots-s9-e12/"
+    ]
+  },
+  {
+    "year": 2019,
+    "episode": 12,
+    "winner": "Falcon",
+    "loser": "Marvin",
+    "winner_type": "Drum spinner",
+    "loser_type": "Disc spinner (horizontal)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Horizontal spinner",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/falcon-2019/",
+      "https://battlebots.com/robot/marvin-2019/",
+      "https://battlebotsupdate.com/battlebots-s9-e12/"
+    ]
+  },
+  {
+    "year": 2019,
+    "episode": 12,
+    "winner": "Valkyrie",
+    "loser": "Petunia",
+    "winner_type": "Undercutter",
+    "loser_type": "Crusher",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Control / crusher",
+    "method": "KO",
+    "ko_seconds": "62",
+    "sources": [
+      "https://battlebots.com/robot/petunia-2019/",
+      "https://battlebots.com/robot/valkyrie-2021/"
+    ]
+  },
+  {
+    "year": 2019,
+    "episode": 13,
+    "winner": "Free Shipping",
+    "loser": "RailGun Max",
+    "winner_type": "Lifter",
+    "loser_type": "Egg Beater Spinner",
+    "winner_family": "Control / crusher",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/free-shipping-2021/",
+      "https://battlebots.com/robot/railgun-max/",
+      "https://battlebotsupdate.com/battlebots-s9-e13/"
+    ]
+  },
+  {
+    "year": 2019,
+    "episode": 14,
+    "winner": "Minotaur",
+    "loser": "Cobalt",
+    "winner_type": "Drum spinner",
+    "loser_type": "Disc spinner (vertical)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/cobalt-2021/",
+      "https://battlebots.com/robot/minotaur-2021/",
+      "https://en.wikipedia.org/wiki/BattleBots_season_9"
+    ]
+  },
+  {
+    "year": 2020,
+    "episode": 11,
+    "winner": "Black Dragon",
+    "loser": "SlamMow!",
+    "winner_type": "Egg Beater Spinner",
+    "loser_type": "Grappler",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Control / crusher",
+    "method": "KO",
+    "ko_seconds": "128",
+    "sources": [
+      "https://battlebots.com/robot/black-dragon-2021/",
+      "https://battlebots.com/robot/slammow-2020/",
+      "https://battlebots.com/robot/slammo-2021/",
+      "https://battlebots.com/tournament/battlebots-2020-world-championship/"
+    ]
+  },
+  {
+    "year": 2021,
+    "episode": 1,
+    "winner": "JackPot",
+    "loser": "Deadlift",
+    "winner_type": "Disc spinner (vertical)",
+    "loser_type": "Grappler",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Control / crusher",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/deadlift-2021/",
+      "https://battlebots.com/robot/jackpot-2021/",
+      "https://battlebotsupdate.com/battlebots-s11-unaired-fights-part-1/"
+    ]
+  },
+  {
+    "year": 2021,
+    "episode": 2,
+    "winner": "Shatter!",
+    "loser": "SubZero",
+    "winner_type": "Hammer / Sword",
+    "loser_type": "Flipper",
+    "winner_family": "Hammer",
+    "loser_family": "Flipper",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/shatter-2021/",
+      "https://battlebots.com/robot/subzero-2021/",
+      "https://battlebotsupdate.com/battlebots-s11-unaired-fights-part-1/"
+    ]
+  },
+  {
+    "year": 2021,
+    "episode": 3,
+    "winner": "Claw Viper",
+    "loser": "Pardon My French",
+    "winner_type": "Grappler",
+    "loser_type": "Drum spinner",
+    "winner_family": "Control / crusher",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "ko_seconds": "104",
+    "sources": [
+      "https://battlebots.com/robot/claw-viper-2021/",
+      "https://battlebots.com/robot/pardon-my-french-2021/",
+      "https://battlebotsupdate.com/battlebots-s11-unaired-fights-part-1/"
+    ]
+  },
+  {
+    "year": 2021,
+    "episode": 4,
+    "winner": "Retrograde",
+    "loser": "Rampage",
+    "winner_type": "Undercutter + Lifter",
+    "loser_type": "Disc spinner (vertical)",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/rampage-2021/",
+      "https://battlebots.com/robot/retrograde-2021/",
+      "https://hugebattlebots.com/team-huge-battlebots-blog/huge-vs-retrograde-2021-fight-2"
+    ]
+  },
+  {
+    "year": 2021,
+    "episode": 6,
+    "winner": "SMEEEEEEEEEEEEE",
+    "loser": "Deep Six",
+    "winner_type": "Grappler",
+    "loser_type": "Bar spinner (vertical)",
+    "winner_family": "Control / crusher",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "ko_seconds": "89",
+    "sources": [
+      "https://battlebots.com/robot/deep-six-2021/",
+      "https://battlebots.com/robot/smeeeeeeeeeeeeeeeeee-2021/",
+      "https://doorfliesopen.com/2022/08/11/battlebots-beat-the-original-legend-killer/"
+    ]
+  },
+  {
+    "year": 2021,
+    "episode": 9,
+    "winner": "Defender",
+    "loser": "Retrograde",
+    "winner_type": "Lifter / Grappler",
+    "loser_type": "Undercutter + Lifter",
+    "winner_family": "Control / crusher",
+    "loser_family": "Horizontal spinner",
+    "method": "JD",
+    "ko_seconds": "",
+    "sources": [
+      "https://battlebots.com/robot/defender-2021/",
+      "https://battlebots.com/robot/retrograde-2021/",
+      "https://battlebotsupdate.com/battlebots-s11-unaired-fights-part-2/"
+    ]
+  }
+]

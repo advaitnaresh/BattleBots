@@ -1,0 +1,6 @@
+season,episode,winner,loser,method,ko_seconds,source_kind,winner_type,loser_type,reason,official_profile,review_note
+6,2,Tombstone,Counter Revolution,KO,37,result table,Bar Spinner,Dual Vertical Spinner,ambiguous or unclassified weapon,https://battlebots.com/robot/tombstone/,Official match history confirms outcome; verify weapon family before inclusion.
+6,4,Tombstone,Radioactive,KO,69,result table,Bar Spinner,HammerBot with Articulated Driving Pods,ambiguous or unclassified weapon,https://battlebots.com/robot/tombstone/,Official match history confirms outcome; verify weapon family before inclusion.
+6,5,Tombstone,Witch Doctor,KO,61,result table,Bar Spinner,Drum Spinner with Flame-Spitting Partner Bot,ambiguous or unclassified weapon,https://battlebots.com/robot/tombstone/,Official match history confirms outcome; verify weapon family before inclusion.
+6,6,Tombstone,Bronco,KO,129,result table,Bar Spinner,Launcher,ambiguous or unclassified weapon,https://battlebots.com/robot/tombstone/,"KO time conflict: episode table 129 s, official profile 146 s; do not silently choose."
+6,6,Bite Force,Tombstone,JD,,result table,Grappler,Bar Spinner,ambiguous or unclassified weapon,https://battlebots.com/robot/tombstone/,Official match history confirms outcome; verify weapon family before inclusion.

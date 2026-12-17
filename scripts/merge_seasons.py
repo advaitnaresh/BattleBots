@@ -78,6 +78,19 @@ for row in json.loads((data / 'tombstone_2015_recoveries.json').read_text()):
         'method': row['method'], 'ko_seconds': row['ko_seconds'] or '',
         'source_urls': ' | '.join(row['sources']), 'source_count': str(len(row['sources'])),
     })
+# Additional one-on-one season fights reviewed against official match histories.
+# Source disagreements are resolved explicitly in the review file, not inferred.
+for row in json.loads((data / 'historical_profile_recoveries.json').read_text()):
+    records.append({
+        'year': str(row['year']), 'episode': str(row['episode']),
+        'stage': 'Stage not verified', 'winner': row['winner'], 'loser': row['loser'],
+        'winner_type': row['winner_type'], 'loser_type': row['loser_type'],
+        'winner_family': row['winner_family'], 'loser_family': row['loser_family'],
+        'method': row['method'], 'ko_seconds': row['ko_seconds'] or '',
+        'source_urls': ' | '.join(row['sources']), 'source_count': str(len(row['sources'])),
+    })
+identities = [(r['year'], tuple(sorted((norm(r['winner']), norm(r['loser'])))), r['episode']) for r in records]
+assert len(identities) == len(set(identities)), 'Duplicate season, episode and matchup'
 records.sort(key=lambda r: (int(r['year']), int(r['episode']), r['winner']))
 fields = ['year', 'episode', 'stage', 'winner', 'loser', 'winner_type', 'loser_type', 'winner_family', 'loser_family', 'method', 'ko_seconds', 'source_urls', 'source_count']
 with (data / 'fights.csv').open('w', newline='') as f:
