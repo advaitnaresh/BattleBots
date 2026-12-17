@@ -96,7 +96,7 @@ def family_evidence(stage, fam, year='all', robot=None):
     n_app = int(len(sub))
     n_win = int(sub.win.sum()) if n_app else 0
     win_rate = (n_win / n_app * 100.0) if n_app else 0.0
-    wins_df = base[(base.winner_family == fam) & base.method.isin(['KO', 'JD'])]
+    wins_df = base[(base.winner_family == fam) & base.method.isin(['KO', 'JD', 'Tapout'])]
     ko_wins = int((wins_df.method == 'KO').sum()) if len(wins_df) else 0
     ko_share = (ko_wins / len(wins_df) * 100.0) if len(wins_df) else 0.0
     ko_times = wins_df.loc[(wins_df.method == 'KO') & wins_df.ko_seconds.notna(), 'ko_seconds']
@@ -326,7 +326,7 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('02  ·  Knockout rate'),
-                        html.P('KO wins ÷ appearances in fights with a documented finish method. Results with unknown methods are excluded; the available methods may not represent all fights.'),
+                        html.P('KO wins ÷ appearances with a documented finish. Tap-outs count as appearances but not as knockouts; unknown methods are excluded.'),
                         dcc.Graph(id='outcomes', config={'displayModeBar': False}),
                     ],
                     className='card',
@@ -594,7 +594,7 @@ def update(stage, year, family, robot):
     # The method is not yet confirmed for Pro League results. Such fights
     # contribute to win rates, but neither the numerator nor denominator of
     # the knockout rate. A zero denominator must not be displayed as 0%.
-    methods_known = base[base.method.isin(['KO', 'JD'])]
+    methods_known = base[base.method.isin(['KO', 'JD', 'Tapout'])]
     ko_wins = methods_known[methods_known.method == 'KO'].groupby('winner_family').size()
     values = calculate(methods_known)
     values['ko'] = values.family.map(ko_wins).fillna(0).astype(int)

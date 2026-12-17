@@ -8,11 +8,12 @@
     "loser_type": "Drum spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26478758&postcount=51"
     ]
   },
   {
@@ -24,11 +25,12 @@
     "loser_type": "Eggbeater drum spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showthread.php?720986-Battlebots-Pro-League=&p=26478758"
     ]
   },
   {
@@ -78,13 +80,14 @@
     "loser_type": "Vertical spinner; Lifter",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/terrortops",
       "https://klvsh.com/en/fighters/minotaur",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -115,13 +118,14 @@
     "loser_type": "Articulating overhead saw; Hammer saw; (WC IV-Present); Articulating flamethrower fangs (WC V); Overhead flamethrower; (WC VII-Present); Overhead swinging knife; (WC VII-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Hammer saw",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/terrortops",
       "https://klvsh.com/en/fighters/skorpios",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -133,13 +137,14 @@
     "loser_type": "Undercutter spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Horizontal spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/manta",
       "https://klvsh.com/en/fighters/valkyrie",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26450478&postcount=22"
     ]
   },
   {
@@ -170,13 +175,14 @@
     "loser_type": "Vertical bar spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/huge",
       "https://klvsh.com/en/fighters/minotaur",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://www.reddit.com/r/battlebots/comments/1vhcbhc/the_road_to_the_finals_gets_crowded_battlebots/"
     ]
   },
   {
@@ -188,13 +194,14 @@
     "loser_type": "Horizontal spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Horizontal spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/minotaur",
       "https://klvsh.com/en/fighters/bloodsport",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -206,13 +213,14 @@
     "loser_type": "Undercutter spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Horizontal spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/terrortops",
       "https://klvsh.com/en/fighters/valkyrie",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26437673&postcount=7"
     ]
   },
   {
@@ -224,13 +232,14 @@
     "loser_type": "Articulating overhead saw; Hammer saw; (WC IV-Present); Articulating flamethrower fangs (WC V); Overhead flamethrower; (WC VII-Present); Overhead swinging knife; (WC VII-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Hammer saw",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/manta",
       "https://klvsh.com/en/fighters/skorpios",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -242,13 +251,14 @@
     "loser_type": "Horizontal bar spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Horizontal spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/madcatter",
       "https://klvsh.com/en/fighters/tombstone",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://battlebotsglobe.com/robots/madcatter/"
     ]
   },
   {
@@ -260,12 +270,13 @@
     "loser_type": "Eggbeater drum spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://github.com/katnyeung/battlebots-2026-report",
-      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-14-17-recap-on-outside-of-the-box"
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-14-17-recap-on-outside-of-the-box",
+      "https://forums.giantitp.com/showsinglepost.php?p=26480490&postcount=57"
     ]
   },
   {
@@ -277,12 +288,13 @@
     "loser_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://github.com/katnyeung/battlebots-2026-report",
-      "https://www.youtube.com/watch?v=UU6Xy0NsPY8"
+      "https://www.youtube.com/watch?v=UU6Xy0NsPY8",
+      "https://forums.giantitp.com/showsinglepost.php?p=26480490&postcount=57"
     ]
   },
   {
@@ -294,13 +306,14 @@
     "loser_type": "Vertical disk spinner; Horizontal undercutter; Vertical bar spinner; Lifter (WC IV); Eggbeater spinner; (BB BB Pro League)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/ribbot",
       "https://klvsh.com/en/fighters/orbitron",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-11-13-recap-on-outside-of-the-box"
     ]
   },
   {
@@ -350,13 +363,14 @@
     "loser_type": "Vertical spinning disk",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/death-roll",
       "https://klvsh.com/en/fighters/end-game",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26464960&postcount=40"
     ]
   },
   {
@@ -387,13 +401,14 @@
     "loser_type": "Vertical drisk spinner; Vertical disk spinner; (Proving Ground 2024-Present); Flamethrower; (Proving Ground 2025-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/madcatter",
       "https://klvsh.com/en/fighters/disarray",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showthread.php?720986-Battlebots-Pro-League=&p=26475142"
     ]
   },
   {
@@ -425,13 +440,14 @@
     "loser_type": "Undercutter spinner",
     "winner_family": "Hammer saw",
     "loser_family": "Horizontal spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/valkyrie",
       "https://klvsh.com/en/fighters/skorpios",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26463336&postcount=39"
     ]
   },
   {
@@ -462,13 +478,14 @@
     "loser_type": "Vertical spinner; Lifter",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/manta",
       "https://klvsh.com/en/fighters/terrortops",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -480,13 +497,14 @@
     "loser_type": "Vertical spinner; Lifting forks; (WC VII-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/cobalt",
       "https://klvsh.com/en/fighters/jackpot",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showthread.php?720986-Battlebots-Pro-League=&p=26478758"
     ]
   },
   {
@@ -517,13 +535,14 @@
     "loser_type": "Articulating eggbeater; spinner (WC VII-Present); Articulating drum spinner; (WC VI-BB: Champions I)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/switchback",
       "https://klvsh.com/en/fighters/orbitron",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -535,13 +554,14 @@
     "loser_type": "Vertical spinner; Lifting forks; (WC VII-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/the-twins",
       "https://klvsh.com/en/fighters/jackpot",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -553,13 +573,14 @@
     "loser_type": "Vertical spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/golden-fury",
       "https://klvsh.com/en/fighters/end-game",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showthread.php?720986-Battlebots-Pro-League=&p=26447753"
     ]
   },
   {
@@ -571,13 +592,14 @@
     "loser_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/witch-doctor",
       "https://klvsh.com/en/fighters/ribbot",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26447629&postcount=16"
     ]
   },
   {
@@ -589,13 +611,14 @@
     "loser_type": "Vertical spinning disk",
     "winner_family": "Horizontal spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/malice",
       "https://klvsh.com/en/fighters/death-roll",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://www.reddit.com/r/battlebots/comments/1vhcbhc/the_road_to_the_finals_gets_crowded_battlebots/"
     ]
   },
   {
@@ -607,7 +630,7 @@
     "loser_type": "Vertical drisk spinner; Vertical disk spinner; (Proving Ground 2024-Present); Flamethrower; (Proving Ground 2025-Present)",
     "winner_family": "Horizontal spinner",
     "loser_family": "Vertical spinner",
-    "method": "KO",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
@@ -615,7 +638,7 @@
       "https://klvsh.com/en/fighters/calypso",
       "https://github.com/katnyeung/battlebots-2026-report",
       "https://battlebotsglobe.com/robots/calypso/",
-      "https://www.reddit.com/r/battlebots/comments/1wcvtfw/this_was_the_worst_pro_league_episode/"
+      "https://forums.spacebattles.com/threads/battlebots-revival.327090/page-42"
     ]
   },
   {
@@ -627,13 +650,14 @@
     "loser_type": "Eggbeater drum spinner",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/copperhead",
       "https://klvsh.com/en/fighters/cobalt",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
     ]
   },
   {
@@ -645,13 +669,14 @@
     "loser_type": "Vertical spinner; Hydraulic arms (WC I); Lifting wedges (WC II)",
     "winner_family": "Horizontal spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/bloodsport",
       "https://klvsh.com/en/fighters/hypershock",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.spacebattles.com/threads/battlebots-revival.327090/page-42"
     ]
   },
   {
@@ -663,13 +688,14 @@
     "loser_type": "Horizontal spinner (WC II); Vertical spinner; (WC IV-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/the-twins",
       "https://klvsh.com/en/fighters/cobalt",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26447086&postcount=15"
     ]
   },
   {
@@ -681,13 +707,14 @@
     "loser_type": "Twin vertical spinners",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/witch-doctor",
       "https://klvsh.com/en/fighters/orbitron",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26440612&postcount=10"
     ]
   },
   {
@@ -699,13 +726,14 @@
     "loser_type": "Vertical disk spinner; Horizontal undercutter; Vertical bar spinner; Lifter (WC IV); Eggbeater spinner; (BB BB Pro League)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/switchback",
       "https://klvsh.com/en/fighters/ribbot",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26437673&postcount=7"
     ]
   },
   {
@@ -717,13 +745,14 @@
     "loser_type": "Vertical drisk spinner; Vertical disk spinner; (Proving Ground 2024-Present); Flamethrower; (Proving Ground 2025-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/magnitude",
       "https://klvsh.com/en/fighters/disarray",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26437673&postcount=7"
     ]
   },
   {
@@ -735,13 +764,14 @@
     "loser_type": "Vertical spinner; Lifting forks; (WC VII-Present)",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "Tapout",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/copperhead",
       "https://klvsh.com/en/fighters/jackpot",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showthread.php?720986-Battlebots-Pro-League=&p=26447753"
     ]
   },
   {
@@ -753,13 +783,14 @@
     "loser_type": "Vertical spinning disk",
     "winner_family": "Vertical spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "JD",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/golden-fury",
       "https://klvsh.com/en/fighters/death-roll",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/showsinglepost.php?p=26441504&postcount=12"
     ]
   },
   {
@@ -790,13 +821,14 @@
     "loser_type": "Vertical spinner",
     "winner_family": "Horizontal spinner",
     "loser_family": "Vertical spinner",
-    "method": "Unknown",
+    "method": "KO",
     "sources": [
       "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
       "https://www.youtube.com/watch?v=PuSRBK444WY",
       "https://klvsh.com/en/fighters/malice",
       "https://klvsh.com/en/fighters/end-game",
-      "https://github.com/katnyeung/battlebots-2026-report"
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://battlebotsglobe.com/robots/end-game/"
     ]
   }
 ]
