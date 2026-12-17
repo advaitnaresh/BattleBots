@@ -89,6 +89,17 @@ for row in json.loads((data / 'historical_profile_recoveries.json').read_text())
         'method': row['method'], 'ko_seconds': row['ko_seconds'] or '',
         'source_urls': ' | '.join(row['sources']), 'source_count': str(len(row['sources'])),
     })
+# Pro League results can contribute to win rates even if the finish method
+# remains unknown. Never infer knockout wins from missing finish methods.
+for row in json.loads((data / 'pro_league_2026_recoveries.json').read_text()):
+    records.append({
+        'year': '2026', 'episode': str(row['episode']), 'stage': row['stage'],
+        'winner': row['winner'], 'loser': row['loser'],
+        'winner_type': row['winner_type'], 'loser_type': row['loser_type'],
+        'winner_family': row['winner_family'], 'loser_family': row['loser_family'],
+        'method': row['method'], 'ko_seconds': '',
+        'source_urls': ' | '.join(row['sources']), 'source_count': str(len(row['sources'])),
+    })
 identities = [(r['year'], tuple(sorted((norm(r['winner']), norm(r['loser'])))), r['episode']) for r in records]
 assert len(identities) == len(set(identities)), 'Duplicate season, episode and matchup'
 records.sort(key=lambda r: (int(r['year']), int(r['episode']), r['winner']))

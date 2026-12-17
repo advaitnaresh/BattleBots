@@ -1,0 +1,802 @@
+[
+  {
+    "episode": 16,
+    "stage": "Pro League playoffs",
+    "winner": "Witch Doctor",
+    "loser": "Minotaur",
+    "winner_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
+    "loser_type": "Drum spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 16,
+    "stage": "Pro League playoffs",
+    "winner": "The Twins",
+    "loser": "Manta",
+    "winner_type": "2x Vertical spinners",
+    "loser_type": "Eggbeater drum spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 15,
+    "stage": "Pro League playoffs",
+    "winner": "Manta",
+    "loser": "Orbitron",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "Twin vertical spinners",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/manta",
+      "https://klvsh.com/en/fighters/orbitron",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-14-17-recap-on-outside-of-the-box"
+    ]
+  },
+  {
+    "episode": 15,
+    "stage": "Pro League playoffs",
+    "winner": "Witch Doctor",
+    "loser": "MadCatter",
+    "winner_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
+    "loser_type": "Vertical spinner; Axe; (WC IV-BB: Bounty Hunters); Lifting arm; (WC IV-WC VII)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/madcatter",
+      "https://klvsh.com/en/fighters/witch-doctor",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-14-17-recap-on-outside-of-the-box"
+    ]
+  },
+  {
+    "episode": 14,
+    "stage": "Pro League playoffs",
+    "winner": "Minotaur",
+    "loser": "TerrorTops",
+    "winner_type": "Drum spinner",
+    "loser_type": "Vertical spinner; Lifter",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/terrortops",
+      "https://klvsh.com/en/fighters/minotaur",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 14,
+    "stage": "Pro League playoffs",
+    "winner": "The Twins",
+    "loser": "Golden Fury",
+    "winner_type": "2x Vertical spinners",
+    "loser_type": "Vertical spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/the-twins",
+      "https://klvsh.com/en/fighters/golden-fury",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-14-17-recap-on-outside-of-the-box"
+    ]
+  },
+  {
+    "episode": 8,
+    "stage": "Pro League group",
+    "winner": "TerrorTops",
+    "loser": "Skorpios",
+    "winner_type": "Vertical spinner; Lifter",
+    "loser_type": "Articulating overhead saw; Hammer saw; (WC IV-Present); Articulating flamethrower fangs (WC V); Overhead flamethrower; (WC VII-Present); Overhead swinging knife; (WC VII-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Hammer saw",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/terrortops",
+      "https://klvsh.com/en/fighters/skorpios",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 7,
+    "stage": "Pro League group",
+    "winner": "Manta",
+    "loser": "Valkyrie",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "Undercutter spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Horizontal spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/manta",
+      "https://klvsh.com/en/fighters/valkyrie",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 7,
+    "stage": "Pro League group",
+    "winner": "MadCatter",
+    "loser": "Magnitude",
+    "winner_type": "Vertical spinner; Axe; (WC IV-BB: Bounty Hunters); Lifting arm; (WC IV-WC VII)",
+    "loser_type": "Eggbeater drum spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/madcatter",
+      "https://klvsh.com/en/fighters/magnitude",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://www.reddit.com/r/battlebots/comments/1wcvtfw/this_was_the_worst_pro_league_episode/"
+    ]
+  },
+  {
+    "episode": 6,
+    "stage": "Pro League group",
+    "winner": "Minotaur",
+    "loser": "Huge",
+    "winner_type": "Drum spinner",
+    "loser_type": "Vertical bar spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/huge",
+      "https://klvsh.com/en/fighters/minotaur",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 4,
+    "stage": "Pro League group",
+    "winner": "Minotaur",
+    "loser": "Bloodsport",
+    "winner_type": "Drum spinner",
+    "loser_type": "Horizontal spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Horizontal spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/minotaur",
+      "https://klvsh.com/en/fighters/bloodsport",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 3,
+    "stage": "Pro League group",
+    "winner": "TerrorTops",
+    "loser": "Valkyrie",
+    "winner_type": "Vertical spinner; Lifter",
+    "loser_type": "Undercutter spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Horizontal spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/terrortops",
+      "https://klvsh.com/en/fighters/valkyrie",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 2,
+    "stage": "Pro League group",
+    "winner": "Manta",
+    "loser": "Skorpios",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "Articulating overhead saw; Hammer saw; (WC IV-Present); Articulating flamethrower fangs (WC V); Overhead flamethrower; (WC VII-Present); Overhead swinging knife; (WC VII-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Hammer saw",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/manta",
+      "https://klvsh.com/en/fighters/skorpios",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 2,
+    "stage": "Pro League group",
+    "winner": "MadCatter",
+    "loser": "Tombstone",
+    "winner_type": "Vertical spinner; Axe; (WC IV-BB: Bounty Hunters); Lifting arm; (WC IV-WC VII)",
+    "loser_type": "Horizontal bar spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Horizontal spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/madcatter",
+      "https://klvsh.com/en/fighters/tombstone",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 17,
+    "stage": "Pro League playoffs",
+    "winner": "Minotaur",
+    "loser": "Manta",
+    "winner_type": "Drum spinner",
+    "loser_type": "Eggbeater drum spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-14-17-recap-on-outside-of-the-box"
+    ]
+  },
+  {
+    "episode": 17,
+    "stage": "Pro League playoffs",
+    "winner": "The Twins",
+    "loser": "Witch Doctor",
+    "winner_type": "2x Vertical spinners",
+    "loser_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://www.youtube.com/watch?v=UU6Xy0NsPY8"
+    ]
+  },
+  {
+    "episode": 12,
+    "stage": "Pro League group",
+    "winner": "Orbitron",
+    "loser": "Ribbot",
+    "winner_type": "Twin vertical spinners",
+    "loser_type": "Vertical disk spinner; Horizontal undercutter; Vertical bar spinner; Lifter (WC IV); Eggbeater spinner; (BB BB Pro League)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/ribbot",
+      "https://klvsh.com/en/fighters/orbitron",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 12,
+    "stage": "Pro League group",
+    "winner": "Minotaur",
+    "loser": "HyperShock",
+    "winner_type": "Drum spinner",
+    "loser_type": "Piercing grappler (Crusher Shock)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Control / crusher",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/minotaur",
+      "https://klvsh.com/en/fighters/hypershock",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://pod.wave.co/podcast/outside-of-the-box/battlebots-pro-league-ep-11-13-recap-on-outside-of-the-box"
+    ]
+  },
+  {
+    "episode": 12,
+    "stage": "Pro League group",
+    "winner": "Witch Doctor",
+    "loser": "Switchback",
+    "winner_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
+    "loser_type": "Articulating eggbeater; spinner (WC VII-Present); Articulating drum spinner; (WC VI-BB: Champions I)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/witch-doctor",
+      "https://klvsh.com/en/fighters/switchback",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
+    ]
+  },
+  {
+    "episode": 11,
+    "stage": "Pro League group",
+    "winner": "End Game",
+    "loser": "Death Roll",
+    "winner_type": "Vertical spinner",
+    "loser_type": "Vertical spinning disk",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/death-roll",
+      "https://klvsh.com/en/fighters/end-game",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 11,
+    "stage": "Pro League group",
+    "winner": "Copperhead",
+    "loser": "The Twins",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "2x Vertical spinners",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "JD",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/copperhead",
+      "https://klvsh.com/en/fighters/the-twins",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://www.reddit.com/r/battlebots/comments/1wcvtfw/this_was_the_worst_pro_league_episode/"
+    ]
+  },
+  {
+    "episode": 11,
+    "stage": "Pro League group",
+    "winner": "MadCatter",
+    "loser": "Disarray",
+    "winner_type": "Vertical spinner; Axe; (WC IV-BB: Bounty Hunters); Lifting arm; (WC IV-WC VII)",
+    "loser_type": "Vertical drisk spinner; Vertical disk spinner; (Proving Ground 2024-Present); Flamethrower; (Proving Ground 2025-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/madcatter",
+      "https://klvsh.com/en/fighters/disarray",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 10,
+    "stage": "Pro League group",
+    "winner": "Calypso",
+    "loser": "Magnitude",
+    "winner_type": "Undercutter spinner",
+    "loser_type": "Eggbeater drum spinner",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/magnitude",
+      "https://klvsh.com/en/fighters/calypso",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://battlebotsglobe.com/robots/calypso/",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
+    ]
+  },
+  {
+    "episode": 10,
+    "stage": "Pro League group",
+    "winner": "Skorpios",
+    "loser": "Valkyrie",
+    "winner_type": "Articulating overhead saw; Hammer saw; (WC IV-Present); Articulating flamethrower fangs (WC V); Overhead flamethrower; (WC VII-Present); Overhead swinging knife; (WC VII-Present)",
+    "loser_type": "Undercutter spinner",
+    "winner_family": "Hammer saw",
+    "loser_family": "Horizontal spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/valkyrie",
+      "https://klvsh.com/en/fighters/skorpios",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 10,
+    "stage": "Pro League group",
+    "winner": "Golden Fury",
+    "loser": "Malice",
+    "winner_type": "Vertical spinner",
+    "loser_type": "Horizontal drum spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Horizontal spinner",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/malice",
+      "https://klvsh.com/en/fighters/golden-fury",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://www.youtube.com/watch?v=J5HrxRqwXHE&t=1153s"
+    ]
+  },
+  {
+    "episode": 9,
+    "stage": "Pro League group",
+    "winner": "Manta",
+    "loser": "TerrorTops",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "Vertical spinner; Lifter",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/manta",
+      "https://klvsh.com/en/fighters/terrortops",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 9,
+    "stage": "Pro League group",
+    "winner": "Cobalt",
+    "loser": "Jackpot",
+    "winner_type": "Horizontal spinner (WC II); Vertical spinner; (WC IV-Present)",
+    "loser_type": "Vertical spinner; Lifting forks; (WC VII-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/cobalt",
+      "https://klvsh.com/en/fighters/jackpot",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 9,
+    "stage": "Pro League group",
+    "winner": "Bloodsport",
+    "loser": "Huge",
+    "winner_type": "Horizontal spinner",
+    "loser_type": "Vertical bar spinner",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/huge",
+      "https://klvsh.com/en/fighters/bloodsport",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
+    ]
+  },
+  {
+    "episode": 8,
+    "stage": "Pro League group",
+    "winner": "Orbitron",
+    "loser": "Switchback",
+    "winner_type": "Twin vertical spinners",
+    "loser_type": "Articulating eggbeater; spinner (WC VII-Present); Articulating drum spinner; (WC VI-BB: Champions I)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/switchback",
+      "https://klvsh.com/en/fighters/orbitron",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 8,
+    "stage": "Pro League group",
+    "winner": "The Twins",
+    "loser": "Jackpot",
+    "winner_type": "2x Vertical spinners",
+    "loser_type": "Vertical spinner; Lifting forks; (WC VII-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/the-twins",
+      "https://klvsh.com/en/fighters/jackpot",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 7,
+    "stage": "Pro League group",
+    "winner": "Golden Fury",
+    "loser": "End Game",
+    "winner_type": "Vertical spinner",
+    "loser_type": "Vertical spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/golden-fury",
+      "https://klvsh.com/en/fighters/end-game",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 6,
+    "stage": "Pro League group",
+    "winner": "Ribbot",
+    "loser": "Witch Doctor",
+    "winner_type": "Vertical disk spinner; Horizontal undercutter; Vertical bar spinner; Lifter (WC IV); Eggbeater spinner; (BB BB Pro League)",
+    "loser_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/witch-doctor",
+      "https://klvsh.com/en/fighters/ribbot",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 6,
+    "stage": "Pro League group",
+    "winner": "Malice",
+    "loser": "Death Roll",
+    "winner_type": "Horizontal drum spinner",
+    "loser_type": "Vertical spinning disk",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/malice",
+      "https://klvsh.com/en/fighters/death-roll",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 5,
+    "stage": "Pro League group",
+    "winner": "Calypso",
+    "loser": "Disarray",
+    "winner_type": "Undercutter spinner",
+    "loser_type": "Vertical drisk spinner; Vertical disk spinner; (Proving Ground 2024-Present); Flamethrower; (Proving Ground 2025-Present)",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/disarray",
+      "https://klvsh.com/en/fighters/calypso",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://battlebotsglobe.com/robots/calypso/",
+      "https://www.reddit.com/r/battlebots/comments/1wcvtfw/this_was_the_worst_pro_league_episode/"
+    ]
+  },
+  {
+    "episode": 5,
+    "stage": "Pro League group",
+    "winner": "Cobalt",
+    "loser": "Copperhead",
+    "winner_type": "Horizontal spinner (WC II); Vertical spinner; (WC IV-Present)",
+    "loser_type": "Eggbeater drum spinner",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/copperhead",
+      "https://klvsh.com/en/fighters/cobalt",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 5,
+    "stage": "Pro League group",
+    "winner": "Bloodsport",
+    "loser": "HyperShock",
+    "winner_type": "Horizontal spinner",
+    "loser_type": "Vertical spinner; Hydraulic arms (WC I); Lifting wedges (WC II)",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/bloodsport",
+      "https://klvsh.com/en/fighters/hypershock",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 4,
+    "stage": "Pro League group",
+    "winner": "The Twins",
+    "loser": "Cobalt",
+    "winner_type": "2x Vertical spinners",
+    "loser_type": "Horizontal spinner (WC II); Vertical spinner; (WC IV-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/the-twins",
+      "https://klvsh.com/en/fighters/cobalt",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 4,
+    "stage": "Pro League group",
+    "winner": "Witch Doctor",
+    "loser": "Orbitron",
+    "winner_type": "Vertical disk spinner; Vertical drisk spinner; (WC II-Present); Flamethrower",
+    "loser_type": "Twin vertical spinners",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/witch-doctor",
+      "https://klvsh.com/en/fighters/orbitron",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 3,
+    "stage": "Pro League group",
+    "winner": "Switchback",
+    "loser": "Ribbot",
+    "winner_type": "Articulating eggbeater; spinner (WC VII-Present); Articulating drum spinner; (WC VI-BB: Champions I)",
+    "loser_type": "Vertical disk spinner; Horizontal undercutter; Vertical bar spinner; Lifter (WC IV); Eggbeater spinner; (BB BB Pro League)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/switchback",
+      "https://klvsh.com/en/fighters/ribbot",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 3,
+    "stage": "Pro League group",
+    "winner": "Magnitude",
+    "loser": "Disarray",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "Vertical drisk spinner; Vertical disk spinner; (Proving Ground 2024-Present); Flamethrower; (Proving Ground 2025-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/magnitude",
+      "https://klvsh.com/en/fighters/disarray",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 2,
+    "stage": "Pro League group",
+    "winner": "Copperhead",
+    "loser": "Jackpot",
+    "winner_type": "Eggbeater drum spinner",
+    "loser_type": "Vertical spinner; Lifting forks; (WC VII-Present)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/copperhead",
+      "https://klvsh.com/en/fighters/jackpot",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 1,
+    "stage": "Pro League group",
+    "winner": "Golden Fury",
+    "loser": "Death Roll",
+    "winner_type": "Vertical spinner",
+    "loser_type": "Vertical spinning disk",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/golden-fury",
+      "https://klvsh.com/en/fighters/death-roll",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  },
+  {
+    "episode": 1,
+    "stage": "Pro League group",
+    "winner": "Huge",
+    "loser": "HyperShock",
+    "winner_type": "Vertical bar spinner",
+    "loser_type": "Vertical spinner; Hydraulic arms (WC I); Lifting wedges (WC II)",
+    "winner_family": "Vertical spinner",
+    "loser_family": "Vertical spinner",
+    "method": "KO",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/huge",
+      "https://klvsh.com/en/fighters/hypershock",
+      "https://github.com/katnyeung/battlebots-2026-report",
+      "https://forums.giantitp.com/archive/index.php/t-720986.html"
+    ]
+  },
+  {
+    "episode": 1,
+    "stage": "Pro League group",
+    "winner": "Malice",
+    "loser": "End Game",
+    "winner_type": "Horizontal drum spinner",
+    "loser_type": "Vertical spinner",
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "method": "Unknown",
+    "sources": [
+      "https://chromefight.com/tournaments/battlebots-pro-league-2026/",
+      "https://www.youtube.com/watch?v=PuSRBK444WY",
+      "https://klvsh.com/en/fighters/malice",
+      "https://klvsh.com/en/fighters/end-game",
+      "https://github.com/katnyeung/battlebots-2026-report"
+    ]
+  }
+]

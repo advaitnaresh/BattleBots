@@ -96,7 +96,7 @@ def family_evidence(stage, fam, year='all', robot=None):
     n_app = int(len(sub))
     n_win = int(sub.win.sum()) if n_app else 0
     win_rate = (n_win / n_app * 100.0) if n_app else 0.0
-    wins_df = base[base.winner_family == fam]
+    wins_df = base[(base.winner_family == fam) & base.method.isin(['KO', 'JD'])]
     ko_wins = int((wins_df.method == 'KO').sum()) if len(wins_df) else 0
     ko_share = (ko_wins / len(wins_df) * 100.0) if len(wins_df) else 0.0
     ko_times = wins_df.loc[(wins_df.method == 'KO') & wins_df.ko_seconds.notna(), 'ko_seconds']
@@ -158,7 +158,7 @@ app.layout = html.Div(
                 html.Div('THE QUESTION', className='eyebrow'),
                 html.H2('Which weapon designs win and score knockouts most often?'),
                 html.P('Follow the evidence from broad weapon families to the distinctive designs hidden within them.'),
-                html.P('Across all included fights, punchers have the highest recorded win rate: 14 wins in 21 appearances (66.7%), all by Tantrum. Vertical spinners have 260 wins in 460 appearances (56.5%).'),
+                html.P('Across all included fights, punchers have the highest recorded win rate: 14 wins in 21 appearances (66.7%), all by Tantrum. Vertical spinners have 297 wins in 532 appearances (55.8%).'),
             ],
             className='question',
             id='explore',
@@ -180,6 +180,8 @@ app.layout = html.Div(
                                 {'label': 'All recorded fights', 'value': 'all'},
                                 {'label': 'Fight night', 'value': 'Fight night'},
                                 {'label': 'Championship bracket', 'value': 'Championship bracket'},
+                                {'label': 'Pro League group stage', 'value': 'Pro League group'},
+                                {'label': 'Pro League playoffs', 'value': 'Pro League playoffs'},
                                 {'label': 'Stage not verified', 'value': 'Stage not verified'},
                             ],
                             value='all',
@@ -324,7 +326,7 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('02  ·  Knockout rate'),
-                        html.P('KO wins ÷ robot appearances, with counts shown.'),
+                        html.P('KO wins ÷ appearances in fights with a documented finish method. Results with unknown methods are excluded; the available methods may not represent all fights.'),
                         dcc.Graph(id='outcomes', config={'displayModeBar': False}),
                     ],
                     className='card',
@@ -589,8 +591,12 @@ def update(stage, year, family, robot):
     selected = base if not family else base[(base.winner_family == family) | (base.loser_family == family)]
     # The family comparison is computed from the same base as the win-rate view;
     # selecting a family highlights it without hiding its peers.
-    ko_wins = base[base.method == 'KO'].groupby('winner_family').size()
-    values = stats.copy()
+    # The method is not yet confirmed for Pro League results. Such fights
+    # contribute to win rates, but neither the numerator nor denominator of
+    # the knockout rate. A zero denominator must not be displayed as 0%.
+    methods_known = base[base.method.isin(['KO', 'JD'])]
+    ko_wins = methods_known[methods_known.method == 'KO'].groupby('winner_family').size()
+    values = calculate(methods_known)
     values['ko'] = values.family.map(ko_wins).fillna(0).astype(int)
     values['ko_rate'] = values.ko / values.fights * 100
     bars = go.Figure(go.Bar(
@@ -603,6 +609,9 @@ def update(stage, year, family, robot):
     bars.update_xaxes(range=[0,115],title='Knockout wins per appearance (%)')
     layout(bars, max(360,35*len(stats)+90))
     bars.update_layout(margin=dict(l=150,r=35,t=22,b=60))
+    if values.empty:
+        bars.add_annotation(text='No verified finish methods for this selection.',
+                            x=.5, y=.5, xref='paper', yref='paper', showarrow=False)
 
     # A season view exposes changing participation instead of pooling every
     # appearance into a single apparent "best" result. Discrete markers do
@@ -719,7 +728,8 @@ def update(stage, year, family, robot):
     for _, r in selected.sort_values(['year', 'episode', 'winner']).iterrows():
         result = r['method'] + (f' · {int(r.ko_seconds)}s' if pd.notna(r.ko_seconds) else '')
         urls = r.source_urls.split(' | ')
-        labels = (['Fight results', 'Winner profile', 'Loser profile'] + [f'Additional source {i+1}' for i in range(max(0, len(urls)-3))] if r.year != 2023
+        labels = ([f'Source {i+1}' for i in range(len(urls))] if r.year == 2026 else
+                  ['Fight results', 'Winner profile', 'Loser profile'] + [f'Additional source {i+1}' for i in range(max(0, len(urls)-3))] if r.year != 2023
                   else [f'Official profile {i+1}' for i in range(len(urls))])
         sources = [html.A(labels[i], href=url, target='_blank', rel='noopener noreferrer') for i, url in enumerate(urls)]
         rows.append(
