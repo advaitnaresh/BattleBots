@@ -9,7 +9,7 @@ Inside the BattleBox asks: **How do different weapon designs compare in fight ou
 ## Explore the dashboard
 
 - **3D design lab:** Choose a weapon family or robot, rotate the model, inspect its components, and switch between available weapon variants. The selected season's recorded family determines the model; when several families are present, the latest recorded family is shown. The models illustrate general mechanical designs; they are not measured replicas.
-- **Weapon family outcomes:** Compare win rates using labeled wins and robot appearances. Click a bar to filter the other views while keeping the family comparison visible.
+- **Weapon family outcomes:** Compare win rates using labeled wins and robot appearances. Click a bar or use the keyboard-accessible family filter to update the other views while keeping the comparison visible. A white outline and selected label identify the active bar.
 - **Knockout outcomes and matchups:** Compare knockout wins per robot appearance, with sample sizes shown and knockout counts available on hover. The matchup matrix shows the row family's win rate and wins/fights against each opponent. Ø means no fight in the current selection; zero means fights occurred but the row family recorded no wins. A dash marks a within-family pairing.
 - **Across seasons:** Compare the selected family's win rate and appearance counts for each included season. Points are not joined across years because coverage is incomplete.
 - **Weapon variants and knockout timing:** Explore the original weapon descriptions and the elapsed times of recorded knockouts.

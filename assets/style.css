@@ -57,3 +57,7 @@ html{scroll-behavior:smooth}.page{max-width:1500px}.hero{min-height:410px;align-
 .lab-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:32px;text-align:center;color:#b9c7d3;background:#101723;z-index:6}
 .lab-fallback[hidden]{display:none}
 @media(max-width:980px){.design-lab{grid-template-columns:1fr}.lab-copy{padding:24px}.model-stage{min-height:440px;border-left:0;border-top:1px solid #2a3a4c}.lab-evidence{grid-template-columns:1fr 1fr}}
+
+/* Make keyboard focus visible on dropdown controls as well as buttons. */
+.filters .Select-control:focus-within,.filters [role="combobox"]:focus-visible{outline:3px solid #ffe3ba;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.lab-pin,.lab-part-popover{transition:none}}

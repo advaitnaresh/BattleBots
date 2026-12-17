@@ -284,7 +284,7 @@ app.layout = html.Div(
                                 ),
                             ],
                         ),
-                        html.Canvas(id='lab-webgl-canvas', className='lab-canvas'),
+                        html.Canvas(id='lab-webgl-canvas', className='lab-canvas', role='img', **{'aria-label': 'Interactive illustration of the selected weapon. Use the labeled camera buttons to change the view.'}),
                         html.Div(id='lab-annotations', className='lab-annotations'),
                         html.Div(id='lab-part-popover', className='lab-part-popover'),
                         html.Div(
@@ -318,7 +318,7 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('01  ·  Weapon family outcomes'),
-                        html.P('Wins ÷ robot appearances; labels show n; hover for wins. Select a bar to filter other views.'),
+                        html.P('Wins ÷ robot appearances; labels show n; hover for wins. Select a bar or use the Weapon family filter. A white outline and label mark selection.'),
                         dcc.Graph(id='rates', config={'displayModeBar': False}),
                     ],
                     className='card',
@@ -576,8 +576,8 @@ def update(stage, year, family, robot):
             x=stats.rate,
             y=stats.family,
             orientation='h',
-            marker_color=[ORANGE if f == family else '#738499' for f in stats.family],
-            text=[f'{r:.1f}%  (n={n})' for r, w, n in zip(stats.rate, stats.wins, stats.fights)],
+            marker=dict(color=[ORANGE if f == family else '#738499' for f in stats.family], line=dict(color=[INK if f == family else '#738499' for f in stats.family], width=[3 if f == family else 0 for f in stats.family])),
+            text=[f'{r:.1f}%  (n={n})' + (' - selected' if f == family else '') for f, r, n in zip(stats.family, stats.rate, stats.fights)],
             textposition='outside',
             cliponaxis=False,
             customdata=stats[['family', 'wins', 'fights']],
@@ -601,8 +601,8 @@ def update(stage, year, family, robot):
     values['ko_rate'] = values.ko / values.fights * 100
     bars = go.Figure(go.Bar(
         x=values.ko_rate, y=values.family, orientation='h',
-        marker_color=[ORANGE if f == family else BLUE for f in values.family],
-        text=[f'{rate:.1f}%  (n={n})' for rate,k,n in zip(values.ko_rate,values.ko,values.fights)],
+        marker=dict(color=[ORANGE if f == family else BLUE for f in values.family], line=dict(color=[INK if f == family else BLUE for f in values.family], width=[3 if f == family else 0 for f in values.family])),
+        text=[f'{rate:.1f}%  (n={n})' + (' - selected' if f == family else '') for f, rate, n in zip(values.family, values.ko_rate, values.fights)],
         textposition='outside', cliponaxis=False, customdata=values[['ko','fights']],
         hovertemplate='%{y}<br>KO wins: %{customdata[0]} / %{customdata[1]} appearances<br>KO rate: %{x:.1f}%<extra></extra>'
     ))
