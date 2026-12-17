@@ -17,6 +17,8 @@ Inside the BattleBox asks: **How do different weapon designs compare in fight ou
 
 Use the **season**, **stage**, **weapon family**, and **robot** filters to narrow the data. **Clear selection** resets the family and robot selections; it leaves season and stage unchanged. The 3D view requires a browser with WebGL2 support; descriptive text remains available if the view cannot run.
 
+The matchup matrix also has an expandable accessible table. It mirrors the active filters and spells out win rates, counts, no-fight cells, and within-family pairings with row and column headers.
+
 ## Data and interpretation
 
 The dataset is a **partial compilation** of 627 one-on-one fights across eight seasons. It combines official season-specific robot descriptions with season-result tables and episode summaries from Wikipedia; the original 2023 subset uses official World Championship VII robot histories:
@@ -73,7 +75,7 @@ The application reads the checked-in `data/fights.csv` directly. To reproduce th
 
 ## Hosting
 
-The dashboard can run on Render because Dash callbacks and the 3D model endpoint require a Python server. A free Render instance may take a minute or longer to wake after inactivity. The existing Render service was connected using the public repository URL and requires a manual deploy for repository updates unless a Git provider connection or Blueprint is configured for automatic deployment. Until the current commit is deployed, use the local setup above for the multi-season version.
+The dashboard can run on Render because Dash callbacks and the 3D model endpoint require a Python server. A free Render instance may take a minute or longer to wake after inactivity. The existing Render service was connected using the public repository URL and requires a manual deploy for repository updates unless a Git provider connection or Blueprint is configured for automatic deployment. The live dashboard is available at https://battlebots-wd5a.onrender.com/.
 
 The included `render.yaml` supplies the build and start commands for a compatible Python web service. The older `Inside_the_BattleBox_Interactive.html` slide companion predates the multi-season dataset and should not be used for current numerical claims.
 

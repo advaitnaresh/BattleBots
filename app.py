@@ -346,6 +346,10 @@ app.layout = html.Div(
                             'Row family win rate against the column family; each cell shows wins / fights. Ø means no fight in the current selection; — marks a within-family pairing.'
                         ),
                         dcc.Graph(id='matrix', config={'displayModeBar': False}),
+                        html.Details([
+                            html.Summary('View matchup results as an accessible table'),
+                            html.Div(id='matrix-table'),
+                        ], className='matrix-table-details'),
                     ],
                     className='card full',
                 ),
@@ -553,6 +557,7 @@ clientside_callback(
     Output('outcomes', 'figure'),
     Output('season-trend', 'figure'),
     Output('matrix', 'figure'),
+    Output('matrix-table', 'children'),
     Output('variants', 'figure'),
     Output('times', 'figure'),
     Output('timing-caption', 'children'),
@@ -670,6 +675,26 @@ def update(stage, year, family, robot):
         customdata=[[(f'Within-family: {totals.loc[row,col]} recorded fights' if row == col else 'No matchup in the current selection') for col in names] for row in names],
         texttemplate='%{text}', hovertemplate='%{customdata}<extra></extra>', hoverongaps=False,
     ))
+    # The graph's heatmap cells are not consistently exposed to assistive technology.
+    # Use the same counts as the chart for a semantic, filter-aware HTML table.
+    table_rows = []
+    for row in names:
+        cells = []
+        for col in names:
+            wins, fights = int(cross.loc[row, col]), int(totals.loc[row, col])
+            if row == col:
+                description = f'Within-family pairing; {fights} recorded fights, rate not applicable'
+            elif not fights:
+                description = 'No recorded fights'
+            else:
+                description = f'{100 * wins / fights:.0f}% win rate; {wins} wins in {fights} fights'
+            cells.append(html.Td(description))
+        table_rows.append(html.Tr([html.Th(row, scope='row'), *cells]))
+    matrix_table = html.Table([
+        html.Caption('Row weapon family results against column opponent family, for the current filters'),
+        html.Thead(html.Tr([html.Th('Weapon family', scope='col')] + [html.Th(col, scope='col') for col in names])),
+        html.Tbody(table_rows),
+    ]) if names else html.P('No matchup data for the current filters.')
     matrix.update_xaxes(title='Opponent weapon family', tickangle=-35)
     matrix.update_yaxes(title='Weapon family')
     layout(matrix, 560)
@@ -765,7 +790,7 @@ def update(stage, year, family, robot):
         + (f' · Weapon family: {family}' if family else '')
         + (f' · Robot: {robot}' if robot else '')
     )
-    return fig, bars, trend, matrix, variant_fig, dots, timing_caption, html.Table(rows), status, metrics
+    return fig, bars, trend, matrix, matrix_table, variant_fig, dots, timing_caption, html.Table(rows), status, metrics
 
 
 if __name__ == '__main__':
