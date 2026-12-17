@@ -24,6 +24,34 @@ OUT.mkdir(parents=True, exist_ok=True)
 YEARS = {6: 2015, 7: 2016, 8: 2018, 9: 2019, 10: 2020, 11: 2021}
 INDEX = {2015: 'season-1-robots', 2016: 'season-2-robots', 2018: '2018-season-robots', 2019: '2019-season-robots', 2020: '2020-season-robots', 2021: '2021-season-robots'}
 
+# Reviewed against the episode summaries and championship brackets. Finale
+# descriptions are divided by round rather than using the regular fight-card
+# syntax, and a few episode summaries separately list YouTube exclusives.
+# (season, episode, winner, loser, outcome, KO seconds when stated)
+REVIEWED = [
+    (10,14,'Black Dragon','Ribbot','JD',None),
+    (10,14,'End Game','Shatter!','KO',117),
+    (10,14,'Tantrum','SawBlaze','JD',None),
+    (10,14,'Whiplash','Hydra','JD',None),
+    (10,14,'End Game','Tantrum','KO',176),
+    (10,14,'Whiplash','Black Dragon','JD',None),
+    (10,14,'End Game','Whiplash','KO',110),
+    (11,11,'Skorpios','Malice','JD',None),
+    (11,11,'Uppercut','HUGE','JD',None),
+    (11,11,'Copperhead','Lucky','JD',None),
+    (11,12,'Hydra','Defender','KO',129),
+    (11,12,'Hydra','Ribbot','KO',124),
+    (11,12,'Whiplash','Icewave','KO',58),
+    (11,12,'Rotator','Captain Shrederator','KO',76),
+    (11,14,'SawBlaze','Riptide','KO',98),
+    (11,14,'Tantrum','Cobalt','KO',95),
+    (11,14,'Hydra','Blip','KO',63),
+    (11,14,'Witch Doctor','Minotaur','JD',None),
+    (11,14,'Tantrum','Hydra','JD',None),
+    (11,14,'Witch Doctor','SawBlaze','KO',65),
+    (11,14,'Tantrum','Witch Doctor','KO',173),
+]
+
 
 def clean(value):
     return ' '.join(str(value).split())
@@ -45,7 +73,9 @@ def family(value):
         return 'Mixed / modular'
     if 'hammer saw' in value or 'hammersaw' in value:
         return 'Hammer saw'
-    if 'horizontal' in value:
+    # An undercutter is a horizontal spinner mounted below the chassis; see
+    # the Valkyrie team's weapon description in the project README.
+    if 'horizontal' in value or 'undercutter' in value:
         return 'Horizontal spinner'
     if re.search(r'full bod(?:y|ied)|shell spinner', value) and 'drum' not in value:
         return 'Full-body spinner'
@@ -153,17 +183,20 @@ for season, year in YEARS.items():
     ps = profiles(year)
     card, skipped = candidates_from_cards(season)
     table = candidates_from_tables(season)
+    reviewed = [{'season': s, 'episode': ep, 'winner': w, 'loser': l, 'method': m,
+               'ko_seconds': seconds, 'source_kind': 'reviewed episode result'}
+              for s, ep, w, l, m, seconds in REVIEWED if s == season]
     problems.extend(skipped)
     # Use tables first where both representations contain a fight; retain repeated
     # matchups when they occur in different episodes.
     distinct = {}
-    for rec in table + card:
+    for rec in table + reviewed + card:
         identity = (rec['episode'], key(rec['winner']), key(rec['loser']), rec['method'])
         if identity not in distinct:
             distinct[identity] = rec
         elif distinct[identity]['ko_seconds'] is None:
             distinct[identity]['ko_seconds'] = rec['ko_seconds']
-    n_missing = n_unclassified = 0
+    n_missing = n_unclassified = n_conflict = 0
     for rec in distinct.values():
         wp, lp = ps.get(key(rec['winner'])), ps.get(key(rec['loser']))
         if not wp or not lp:
@@ -174,8 +207,15 @@ for season, year in YEARS.items():
             n_unclassified += 1
             problems.append({**rec, 'winner_type': wp['type'], 'loser_type': lp['type'], 'reason': 'ambiguous or unclassified weapon'})
             continue
+        # Official profiles and the episode summary disagree on the finish
+        # method. Exclude this fight pending a source review, rather than
+        # inventing a method or silently changing the knockout denominator.
+        if year == 2019 and rec['episode'] == 13 and key(rec['winner']) == 'freeshipping' and key(rec['loser']) == 'railgunmax':
+            n_conflict += 1
+            problems.append({**rec, 'reason':'conflicting finish method: official profiles report KO; episode summary reports JD'})
+            continue
         all_rows.append({**rec, 'year': year, 'winner_type': wp['type'], 'winner_family': wp['family'], 'loser_type': lp['type'], 'loser_family': lp['family'], 'winner_profile': wp['url'], 'loser_profile': lp['url'], 'fight_source': f'https://en.wikipedia.org/wiki/BattleBots_season_{season}'})
-    coverage[str(year)] = {'profiles':len(ps),'episode_card_candidates':len(card),'table_candidates':len(table),'distinct_candidates':len(distinct),'missing_profile':n_missing,'unclassified':n_unclassified,'included':len(distinct)-n_missing-n_unclassified,'unpaired_result_mentions':len(skipped)}
+    coverage[str(year)] = {'profiles':len(ps),'episode_card_candidates':len(card),'table_candidates':len(table),'reviewed_episode_candidates':len(reviewed),'distinct_candidates':len(distinct),'missing_profile':n_missing,'unclassified':n_unclassified,'conflicting_method':n_conflict,'included':len(distinct)-n_missing-n_unclassified-n_conflict,'unpaired_result_mentions':len(skipped)}
 
 keys = list(all_rows[0]) if all_rows else []
 with (OUT / 'multi_season_candidates.csv').open('w', newline='') as f:

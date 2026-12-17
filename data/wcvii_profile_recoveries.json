@@ -1,0 +1,12 @@
+{
+  "Captain Shrederator": {
+    "type": "Full Bodied Spinner",
+    "family": "Full-body spinner",
+    "source_url": "https://battlebots.com/robot/captain-shredderator-wcvii/"
+  },
+  "Death Roll": {
+    "type": "Disc spinner (vertical)",
+    "family": "Vertical spinner",
+    "source_url": "https://battlebots.com/robot/deathroll-wcvii/"
+  }
+}

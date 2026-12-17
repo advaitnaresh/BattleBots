@@ -4,9 +4,11 @@
       "profiles": 28,
       "episode_card_candidates": 0,
       "table_candidates": 27,
+      "reviewed_episode_candidates": 0,
       "distinct_candidates": 27,
       "missing_profile": 4,
       "unclassified": 11,
+      "conflicting_method": 0,
       "included": 12,
       "unpaired_result_mentions": 0
     },
@@ -14,9 +16,11 @@
       "profiles": 60,
       "episode_card_candidates": 0,
       "table_candidates": 54,
+      "reviewed_episode_candidates": 0,
       "distinct_candidates": 54,
       "missing_profile": 5,
       "unclassified": 9,
+      "conflicting_method": 0,
       "included": 40,
       "unpaired_result_mentions": 0
     },
@@ -24,9 +28,11 @@
       "profiles": 55,
       "episode_card_candidates": 87,
       "table_candidates": 23,
+      "reviewed_episode_candidates": 0,
       "distinct_candidates": 109,
       "missing_profile": 6,
       "unclassified": 8,
+      "conflicting_method": 0,
       "included": 95,
       "unpaired_result_mentions": 20
     },
@@ -34,30 +40,36 @@
       "profiles": 69,
       "episode_card_candidates": 98,
       "table_candidates": 22,
+      "reviewed_episode_candidates": 0,
       "distinct_candidates": 120,
       "missing_profile": 6,
-      "unclassified": 19,
-      "included": 95,
+      "unclassified": 15,
+      "conflicting_method": 1,
+      "included": 98,
       "unpaired_result_mentions": 12
     },
     "2020": {
       "profiles": 62,
       "episode_card_candidates": 95,
       "table_candidates": 0,
-      "distinct_candidates": 95,
+      "reviewed_episode_candidates": 7,
+      "distinct_candidates": 102,
       "missing_profile": 3,
-      "unclassified": 11,
-      "included": 81,
+      "unclassified": 6,
+      "conflicting_method": 0,
+      "included": 93,
       "unpaired_result_mentions": 1
     },
     "2021": {
       "profiles": 63,
       "episode_card_candidates": 90,
       "table_candidates": 0,
-      "distinct_candidates": 90,
+      "reviewed_episode_candidates": 14,
+      "distinct_candidates": 103,
       "missing_profile": 0,
       "unclassified": 4,
-      "included": 86,
+      "conflicting_method": 0,
+      "included": 99,
       "unpaired_result_mentions": 4
     }
   },
@@ -776,18 +788,6 @@
     },
     {
       "season": 9,
-      "episode": 1,
-      "winner": "HyperShock",
-      "loser": "Valkyrie",
-      "method": "KO",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Disc spinner (vertical)",
-      "loser_type": "Undercutter",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 9,
       "episode": 2,
       "winner": "Son of Whyachi",
       "loser": "HUGE",
@@ -880,18 +880,6 @@
     },
     {
       "season": 9,
-      "episode": 6,
-      "winner": "Valkyrie",
-      "loser": "Ragnar\u00f6k",
-      "method": "KO",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Undercutter",
-      "loser_type": "Axe",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 9,
       "episode": 7,
       "winner": "SawBlaze",
       "loser": "Blacksmith",
@@ -939,18 +927,6 @@
     {
       "season": 9,
       "episode": 10,
-      "winner": "Valkyrie",
-      "loser": "Monsoon",
-      "method": "JD",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Undercutter",
-      "loser_type": "Bar spinner (vertical)",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 9,
-      "episode": 10,
       "winner": "Chronos",
       "loser": "Copperhead",
       "method": "KO",
@@ -985,6 +961,16 @@
     {
       "season": 9,
       "episode": 13,
+      "winner": "Free Shipping",
+      "loser": "RailGun Max",
+      "method": "JD",
+      "ko_seconds": null,
+      "source_kind": "episode fight card",
+      "reason": "conflicting finish method: official profiles report KO; episode summary reports JD"
+    },
+    {
+      "season": 9,
+      "episode": 13,
       "winner": "Uppercut",
       "loser": "Skorpios",
       "method": "KO",
@@ -992,18 +978,6 @@
       "source_kind": "episode fight card",
       "winner_type": "Puncher",
       "loser_type": "Top Attack Saw",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 9,
-      "episode": 14,
-      "winner": "Quantum",
-      "loser": "Valkyrie",
-      "method": "KO",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Crusher",
-      "loser_type": "Undercutter",
       "reason": "ambiguous or unclassified weapon"
     },
     {
@@ -1055,30 +1029,6 @@
       "ko_seconds": null,
       "source_kind": "episode fight card",
       "reason": "no exact season-specific profile match"
-    },
-    {
-      "season": 10,
-      "episode": 3,
-      "winner": "Valkyrie",
-      "loser": "Tantrum",
-      "method": "KO",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Undercutter",
-      "loser_type": "Puncher",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 10,
-      "episode": 6,
-      "winner": "Valkyrie",
-      "loser": "Rotator",
-      "method": "JD",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Undercutter",
-      "loser_type": "Disc Spinner (horizontal)",
-      "reason": "ambiguous or unclassified weapon"
     },
     {
       "season": 10,
@@ -1152,18 +1102,6 @@
     },
     {
       "season": 10,
-      "episode": 10,
-      "winner": "Whiplash",
-      "loser": "Valkyrie",
-      "method": "JD",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Articulated Lifter / Vertical Disc Spinner",
-      "loser_type": "Undercutter",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 10,
       "episode": 11,
       "winner": "Black Dragon",
       "loser": "SlawMow!",
@@ -1171,30 +1109,6 @@
       "ko_seconds": 128,
       "source_kind": "episode fight card",
       "reason": "no exact season-specific profile match"
-    },
-    {
-      "season": 10,
-      "episode": 11,
-      "winner": "Valkyrie",
-      "loser": "SubZero",
-      "method": "KO",
-      "ko_seconds": 99,
-      "source_kind": "episode fight card",
-      "winner_type": "Undercutter",
-      "loser_type": "Flipper",
-      "reason": "ambiguous or unclassified weapon"
-    },
-    {
-      "season": 10,
-      "episode": 13,
-      "winner": "Whiplash",
-      "loser": "Valkyrie",
-      "method": "JD",
-      "ko_seconds": null,
-      "source_kind": "episode fight card",
-      "winner_type": "Articulated Lifter / Vertical Disc Spinner",
-      "loser_type": "Undercutter",
-      "reason": "ambiguous or unclassified weapon"
     },
     {
       "season": 11,

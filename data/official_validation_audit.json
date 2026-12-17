@@ -1,0 +1,111 @@
+{
+  "profiles_fetched": 122,
+  "matched_fights": 283,
+  "corroborated_fights": 282,
+  "proposed_missing_times": 136,
+  "conflicts": [
+    {
+      "id": [
+        2021,
+        14,
+        "blip",
+        "hydra"
+      ],
+      "kind": "KO time",
+      "existing": 63,
+      "observations": [
+        {
+          "url": "https://battlebots.com/robot/blip-2021/",
+          "winner": "Hydra",
+          "method": "KO",
+          "seconds": 73,
+          "agrees": true
+        },
+        {
+          "url": "https://battlebots.com/robot/hydra-2021/",
+          "winner": "Hydra",
+          "method": "KO",
+          "seconds": 73,
+          "agrees": true
+        }
+      ]
+    },
+    {
+      "id": [
+        2020,
+        14,
+        "endgame",
+        "tantrum"
+      ],
+      "kind": "KO time",
+      "existing": 176,
+      "observations": [
+        {
+          "url": "https://battlebots.com/robot/end-game-2021/",
+          "winner": "End Game",
+          "method": "KO",
+          "seconds": 116,
+          "agrees": true
+        },
+        {
+          "url": "https://battlebots.com/robot/tantrum-2021/",
+          "winner": "End Game",
+          "method": "KO",
+          "seconds": 116,
+          "agrees": true
+        }
+      ]
+    },
+    {
+      "id": [
+        2019,
+        13,
+        "freeshipping",
+        "railgunmax"
+      ],
+      "kind": "winner or method",
+      "observations": [
+        {
+          "url": "https://battlebots.com/robot/free-shipping-2021/",
+          "winner": "Free Shipping",
+          "method": "KO",
+          "seconds": null,
+          "agrees": false
+        },
+        {
+          "url": "https://battlebots.com/robot/railgun-max/",
+          "winner": "Free Shipping",
+          "method": "KO",
+          "seconds": null,
+          "agrees": false
+        }
+      ]
+    },
+    {
+      "id": [
+        2021,
+        14,
+        "sawblaze",
+        "witchdoctor"
+      ],
+      "kind": "KO time",
+      "existing": 65,
+      "observations": [
+        {
+          "url": "https://battlebots.com/robot/sawblaze-2021/",
+          "winner": "Witch Doctor",
+          "method": "KO",
+          "seconds": 75,
+          "agrees": true
+        },
+        {
+          "url": "https://battlebots.com/robot/witch-doctor-2021/",
+          "winner": "Witch Doctor",
+          "method": "KO",
+          "seconds": 75,
+          "agrees": true
+        }
+      ]
+    }
+  ]
+}

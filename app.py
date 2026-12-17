@@ -2,6 +2,8 @@
 from functools import lru_cache
 import gzip
 import json
+import re
+import unicodedata
 from pathlib import Path
 from urllib.parse import urlencode
 from dash import ALL, Dash, Input, Output, State, clientside_callback, ctx, dcc, html
@@ -20,6 +22,22 @@ from robot_schematic import (
 ROOT = Path(__file__).resolve().parent
 df = pd.read_csv(ROOT / 'data/fights.csv')
 audit = json.loads((ROOT / 'data/audit.json').read_text())
+
+
+def canonical_robot(name):
+    """Unify verified spelling and capitalization variants for filtering."""
+    key = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
+    key = re.sub(r'[^a-z0-9]', '', key)
+    aliases = {'hijinx':'HiJinx', 'madcatter':'MaDCaTter', 'hypershock':'HyperShock',
+               'deathroll':'Death Roll', 'rotator':'Rotator', 'jackpot':'Jackpot',
+               'shatter':'Shatter', 'grabot':'GRABOT'}
+    if re.fullmatch(r'sme{3,}', key):
+        return 'SMEEEEEEEEEEE'
+    return aliases.get(key, name)
+
+
+df['winner'] = df['winner'].map(canonical_robot)
+df['loser'] = df['loser'].map(canonical_robot)
 ORANGE = '#ff9d32'
 BLUE = '#58a9dc'
 GRAY = '#b6c3cf'
@@ -60,11 +78,13 @@ def calculate(data):
     return stats.sort_values('fights', ascending=True)
 
 
-def family_evidence(stage, fam, year='all'):
+def family_evidence(stage, fam, year='all', robot=None):
     """Compute live descriptive stats for a weapon family under the selected stage."""
     base = df if stage == 'all' else df[df.stage == stage]
     if year != 'all':
         base = base[base.year == int(year)]
+    if robot:
+        base = base[(base.winner == robot) | (base.loser == robot)]
     appearances = pd.concat(
         [
             base[['winner', 'winner_family', 'method', 'ko_seconds']].rename(columns={'winner': 'robot', 'winner_family': 'family'}).assign(win=1),
@@ -84,8 +104,8 @@ def family_evidence(stage, fam, year='all'):
     return {
         'appearances': n_app,
         'wins': n_win,
-        'win_rate': f'{win_rate:.1f}%',
-        'ko_share': f'{ko_share:.0f}%',
+        'win_rate': f'{win_rate:.1f}%' if n_app else '—',
+        'ko_share': f'{ko_share:.0f}%' if len(wins_df) else '—',
         'median_ko': med_ko,
         'bots': int(sub.robot.nunique()) if n_app else 0,
     }
@@ -204,7 +224,7 @@ app.layout = html.Div(
                         html.P(
                             'A family label helps reveal patterns, but it can hide the details that make each machine unique. Select a weapon family below, then explore the original profile descriptions in the variant view.'
                         ),
-                        html.A('Jump to weapon variants  ↓', href='#variant-section', className='text-link'),
+                        html.A('Explore weapon variants  ↑', href='#variant-section', className='text-link'),
                     ]
                 ),
                 html.Img(src='/assets/weapon_lineup.png', alt='Illustrative render of different combat robot weapon designs'),
@@ -223,7 +243,7 @@ app.layout = html.Div(
                         html.Div('INTERACTIVE DESIGN', className='eyebrow'),
                         html.H2('Get to know the weapons.'),
                         html.P(
-                            'Select any weapon family to inspect an interactive 3D CAD schematic and filter the fight views below. Hover parts to inspect mechanics or toggle Explode to reveal internal drive assemblies.'
+                            'Select a weapon family to inspect a 3D schematic and filter the linked fight views. Hover parts or toggle Explode to reveal internal drive assemblies.'
                         ),
                         html.Div(
                             className='weapon-buttons',
@@ -315,9 +335,17 @@ app.layout = html.Div(
                 ),
                 html.Section(
                     [
-                        html.H2('03  ·  Weapon matchup matrix'),
+                        html.H2('03  ·  Outcomes across seasons'),
+                        html.P('Win rate for the selected family, or vertical spinners by default. Labels show appearances; select All included seasons to compare years. Coverage varies.'),
+                        dcc.Graph(id='season-trend', config={'displayModeBar': False}),
+                    ],
+                    className='card full',
+                ),
+                html.Section(
+                    [
+                        html.H2('04  ·  Weapon matchup matrix'),
                         html.P(
-                            'Row: winner family · column: opponent family. Ø means no recorded matchup; 0 means they fought, but the row family did not win. Unknown weapons excluded.'
+                            'Row family win rate against the column family; each cell shows wins / fights. Ø means no fight in the current selection; — marks a within-family pairing. Small counts are less reliable.'
                         ),
                         dcc.Graph(id='matrix', config={'displayModeBar': False}),
                     ],
@@ -325,7 +353,7 @@ app.layout = html.Div(
                 ),
                 html.Section(
                     [
-                        html.H2('04  ·  Inside the weapon families'),
+                        html.H2('05  ·  Inside the weapon families'),
                         html.P(
                             'Original profile descriptions are preserved here. Bars show appearance counts—not wins. Select a family above to reveal its variants; hover for the number of robots and recorded wins.'
                         ),
@@ -336,15 +364,15 @@ app.layout = html.Div(
                 ),
                 html.Section(
                     [
-                        html.H2('05  ·  Knockout timing'),
-                        html.P('Each dot is one recorded knockout; hover for competitors and elapsed time.'),
+                        html.H2('06  ·  Knockout timing'),
+                        html.P(id='timing-caption'),
                         dcc.Graph(id='times', config={'displayModeBar': False}),
                     ],
                     className='card full',
                 ),
                 html.Section(
                     [
-                        html.H2('06  ·  Fight explorer'),
+                        html.H2('07  ·  Fight explorer'),
                         html.P('Explore recorded results, original weapon descriptions, and links to source profiles.'),
                         html.Div(id='table', className='table-wrap'),
                     ],
@@ -362,6 +390,14 @@ app.layout = html.Div(
         ),
     ],
 )
+
+# Place the evidence views before the explanatory 3D lab in both the visual
+# layout and the DOM, so keyboard and screen-reader order matches the page.
+page_children = app.layout.children
+chart_grid = next(child for child in page_children if getattr(child, 'className', None) == 'grid')
+page_children.remove(chart_grid)
+spotlight_index = next(i for i, child in enumerate(page_children) if getattr(child, 'className', None) == 'spotlight')
+page_children.insert(spotlight_index, chart_grid)
 
 
 @app.callback(
@@ -412,7 +448,21 @@ def select_variant(family, robot, variant_clicks):
     State({'type': 'lab-family-btn', 'family': ALL}, 'id'),
 )
 def update_lab(stage, year, family, robot, variant_override, btn_ids):
-    active_fam, active_var = resolve_archetype(family, variant_override, robot)
+    model_family = family
+    observed_families = set()
+    if robot and not family:
+        relevant = df if stage == 'all' else df[df.stage == stage]
+        if year != 'all':
+            relevant = relevant[relevant.year == int(year)]
+        robot_fights = relevant[(relevant.winner == robot) | (relevant.loser == robot)].sort_values('year')
+        observed = [row.winner_family if row.winner == robot else row.loser_family for row in robot_fights.itertuples()]
+        observed = [item for item in observed if item != 'Unknown']
+        observed_families = set(observed)
+        if observed:
+            model_family = observed[-1]
+    # The selected season's recorded family takes precedence over a fixed
+    # robot archetype because a robot may change designs between seasons.
+    active_fam, active_var = resolve_archetype(model_family, variant_override, robot if model_family else None)
     pressed = ['true' if family == bid['family'] else 'false' for bid in btn_ids]
 
     opts = VARIANT_OPTIONS.get(active_fam, [])
@@ -448,17 +498,21 @@ def update_lab(stage, year, family, robot, variant_override, btn_ids):
     else:
         opt = next(o for o in opts if o['id'] == active_var)
         badge_text = f'{active_fam.upper()}  ·  {opt["label"].upper()}'
-        if robot and robot in ROBOT_ARCHETYPES and (not family or family == ROBOT_ARCHETYPES[robot][0]):
-            kicker = f'MATCHING ARCHETYPE · {robot.upper()}'
+        if robot:
+            kicker = f'SELECTED ROBOT · {robot.upper()}'
         elif family:
             kicker = 'ACTIVE FAMILY FILTER'
         else:
             kicker = 'FEATURED EXAMPLE · SELECT A FAMILY TO FILTER'
         title = f'{active_fam} — {opt["label"]}'
         summary = opt['summary']
+        if len(observed_families) > 1:
+            summary += ' This robot appears in multiple families; the model shows its latest family in the current selection.'
+        elif robot and not family and not observed_families:
+            summary = 'No recorded fights for this robot match the current filters. Select another season or clear the robot filter.'
         examples_text = opt['examples']
 
-    ev = family_evidence(stage, active_fam, year)
+    ev = family_evidence(stage, active_fam, year, robot)
     desc_children = [
         html.Div(kicker, className='lab-desc-kicker'),
         html.Strong(title),
@@ -499,9 +553,11 @@ clientside_callback(
 @app.callback(
     Output('rates', 'figure'),
     Output('outcomes', 'figure'),
+    Output('season-trend', 'figure'),
     Output('matrix', 'figure'),
     Output('variants', 'figure'),
     Output('times', 'figure'),
+    Output('timing-caption', 'children'),
     Output('table', 'children'),
     Output('status', 'children'),
     Output('metrics', 'children'),
@@ -551,33 +607,66 @@ def update(stage, year, family, robot):
     bars.update_xaxes(range=[0,115],title='Knockout wins per appearance (%)')
     layout(bars, max(360,35*len(stats)+90))
     bars.update_layout(margin=dict(l=150,r=35,t=22,b=60))
+
+    # A season view exposes changing participation instead of pooling every
+    # appearance into a single apparent "best" result. Discrete markers do
+    # not suggest that missing seasons were measured.
+    trend_family = family or 'Vertical spinner'
+    season_rows = []
+    for season in sorted(base.year.unique()):
+        entry = calculate(base[base.year == season])
+        entry = entry[entry.family == trend_family]
+        if not entry.empty:
+            season_rows.append((int(season), float(entry.iloc[0].rate), int(entry.iloc[0].wins), int(entry.iloc[0].fights)))
+    trend = go.Figure()
+    if season_rows:
+        trend.add_trace(go.Scatter(
+            x=[str(row[0]) if row[0] != 2021 else '2021–22' for row in season_rows],
+            y=[row[1] for row in season_rows], mode='markers+text',
+            marker=dict(size=13, color=ORANGE, line=dict(color='#fff', width=1)),
+            text=[f'{row[1]:.0f}%<br>n={row[3]}' for row in season_rows],
+            textposition='top center', textfont=dict(color=INK, size=11),
+            customdata=[[row[2], row[3]] for row in season_rows],
+            hovertemplate=f'{trend_family}<br>%{{x}}<br>Wins: %{{customdata[0]}} / %{{customdata[1]}}<br>Win rate: %{{y:.1f}}%<extra></extra>',
+        ))
+    else:
+        trend.add_annotation(text=f'No recorded appearances for {trend_family} under these filters.', x=.5, y=.5, xref='paper', yref='paper', showarrow=False)
+    layout(trend, 320)
+    trend.update_yaxes(range=[0, 112], title='Win rate (%)', ticksuffix='%')
+    trend.update_xaxes(title='Season', type='category')
+    trend.update_layout(title=dict(text=trend_family, font=dict(size=14)), margin=dict(l=75, r=30, t=52, b=65))
+
     names = sorted((set(selected.winner_family) | set(selected.loser_family)) - {'Unknown'})
     subset = selected[selected.winner_family.isin(names) & selected.loser_family.isin(names)]
     cross = pd.crosstab(subset.winner_family, subset.loser_family).reindex(index=names, columns=names, fill_value=0)
     totals = cross.add(cross.T)
     for name in names:
         totals.loc[name, name] = cross.loc[name, name]
+    rates_matrix = [[100 * cross.loc[row, col] / totals.loc[row, col] if row != col and totals.loc[row, col] else None for col in names] for row in names]
+    labels_matrix = [[f'{cross.loc[row,col] / totals.loc[row,col]:.0%}<br>{cross.loc[row,col]}/{totals.loc[row,col]}' if row != col and totals.loc[row,col] else '' for col in names] for row in names]
+    details_matrix = [[[int(cross.loc[row,col]), int(totals.loc[row,col])] for col in names] for row in names]
     matrix = go.Figure(
         go.Heatmap(
-            z=cross.values,
+            z=rates_matrix, zmin=0, zmax=100,
             x=names,
             y=names,
-            colorscale=[[0, '#25354b'], [0.35, '#bc8c4d'], [1, '#ffe1a6']],
-            text=[['' if totals.loc[row,col] == 0 else str(cross.loc[row,col]) for col in names] for row in names],
+            colorscale=[[0, '#12617a'], [0.5, '#eef3f7'], [1, '#b45309']],
+            text=labels_matrix,
             texttemplate='%{text}',
-            customdata=totals.values,
-            hovertemplate='Winner: %{y}<br>Opponent: %{x}<br>Recorded wins: %{z}<br>Recorded matchup fights: %{customdata}<extra></extra>',
-            colorbar=dict(title='Wins'),
+            customdata=details_matrix,
+            hovertemplate='Family: %{y}<br>Opponent: %{x}<br>Wins: %{customdata[0]} / %{customdata[1]} fights<br>Win rate: %{z:.1f}%<extra></extra>',
+            colorbar=dict(title='Win %', ticksuffix='%'), hoverongaps=False,
         )
     )
     matrix.add_trace(go.Heatmap(
-        z=[[1 if totals.loc[row,col] == 0 else None for col in names] for row in names],
+        z=[[1 if row == col or totals.loc[row,col] == 0 else None for col in names] for row in names],
         x=names, y=names, colorscale=[[0, '#526274'], [1, '#526274']],
-        showscale=False, text=[['Ø' if totals.loc[row,col] == 0 else '' for col in names] for row in names],
-        texttemplate='%{text}', hovertemplate='No recorded matchup<extra></extra>',
+        showscale=False, text=[['—' if row == col else ('Ø' if totals.loc[row,col] == 0 else '') for col in names] for row in names],
+        customdata=[[(f'Within-family: {totals.loc[row,col]} recorded fights' if row == col else 'No matchup in the current selection') for col in names] for row in names],
+        texttemplate='%{text}', hovertemplate='%{customdata}<extra></extra>', hoverongaps=False,
     ))
     matrix.update_xaxes(title='Opponent weapon family', tickangle=-35)
-    matrix.update_yaxes(title='Winning weapon family')
+    matrix.update_yaxes(title='Weapon family')
     layout(matrix, 560)
     matrix.update_layout(margin=dict(l=165, r=45, t=22, b=145))
 
@@ -621,7 +710,7 @@ def update(stage, year, family, robot):
             x=ko.ko_seconds,
             y=ko.winner_family,
             mode='markers',
-            marker=dict(color=ORANGE, size=10, line=dict(color='white', width=1)),
+            marker=dict(color=ORANGE, size=10, opacity=0.75, line=dict(color='white', width=1)),
             customdata=ko[['winner', 'loser', 'episode']],
             hovertemplate='%{customdata[0]} defeated %{customdata[1]}<br>Episode %{customdata[2]}<br>KO: %{x} seconds<extra></extra>',
         )
@@ -634,7 +723,7 @@ def update(stage, year, family, robot):
     for _, r in selected.sort_values(['year', 'episode', 'winner']).iterrows():
         result = r['method'] + (f' · {int(r.ko_seconds)}s' if pd.notna(r.ko_seconds) else '')
         urls = r.source_urls.split(' | ')
-        labels = (['Fight results', 'Winner profile', 'Loser profile'] if r.year != 2023
+        labels = (['Fight results', 'Winner profile', 'Loser profile'] + [f'Additional source {i+1}' for i in range(max(0, len(urls)-3))] if r.year != 2023
                   else [f'Official profile {i+1}' for i in range(len(urls))])
         sources = [html.A(labels[i], href=url, target='_blank', rel='noopener noreferrer') for i, url in enumerate(urls)]
         rows.append(
@@ -652,15 +741,16 @@ def update(stage, year, family, robot):
             )
         )
     knockout_count = int((selected.method == 'KO').sum())
+    timing_caption = f'{len(ko)} of {knockout_count} recorded knockouts have times. Each dot is one timed fight; overlapping dots may hide repeats.'
     robot_count = len(set(selected.winner) | set(selected.loser))
-    unknown_count = int(((selected.winner_family == 'Unknown') | (selected.loser_family == 'Unknown')).sum())
+    season_count = int(selected.year.nunique())
     metrics = [
         html.Div([html.Strong(str(value)), html.Span(label)])
         for value, label in [
             (len(selected), 'recorded fights'),
             (robot_count, 'distinct robots'),
             (knockout_count, 'knockout finishes'),
-            (unknown_count, 'fights with unknown weapons'),
+            (season_count, 'seasons represented'),
         ]
     ]
     status = (
@@ -669,7 +759,7 @@ def update(stage, year, family, robot):
         + (f' · Weapon family: {family}' if family else '')
         + (f' · Robot: {robot}' if robot else '')
     )
-    return fig, bars, matrix, variant_fig, dots, html.Table(rows), status, metrics
+    return fig, bars, trend, matrix, variant_fig, dots, timing_caption, html.Table(rows), status, metrics
 
 
 if __name__ == '__main__':
