@@ -158,7 +158,6 @@ app.layout = html.Div(
                 html.Div('THE QUESTION', className='eyebrow'),
                 html.H2('Which weapon designs win and score knockouts most often?'),
                 html.P('Follow the evidence from broad weapon families to the distinctive designs hidden within them.'),
-                html.P('A partial multi-season compilation. Rates describe recorded robot appearances; they do not establish that a weapon causes a victory.', className='notice'),
             ],
             className='question',
             id='explore',
@@ -260,10 +259,6 @@ app.layout = html.Div(
                         ),
                         html.Div(id='lab-variants-row', className='lab-variants-row'),
                         html.Div(id='model-description', className='model-description', role='status'),
-                        html.P(
-                            'Schematics illustrate shared mechanical principles; they are not measured CAD replicas or physics simulations.',
-                            className='model-note',
-                        ),
                     ],
                 ),
                 html.Div(
@@ -320,7 +315,7 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('01  ·  Weapon family outcomes'),
-                        html.P('Wins ÷ robot appearances; labels show n; hover for wins. Select a bar to filter other views. Small n means less stable rates.'),
+                        html.P('Wins ÷ robot appearances; labels show n; hover for wins. Select a bar to filter other views.'),
                         dcc.Graph(id='rates', config={'displayModeBar': False}),
                     ],
                     className='card',
@@ -328,7 +323,7 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('02  ·  Knockout rate'),
-                        html.P('KO wins ÷ robot appearances, with counts shown. Compare rates only with their sample sizes in mind.'),
+                        html.P('KO wins ÷ robot appearances, with counts shown.'),
                         dcc.Graph(id='outcomes', config={'displayModeBar': False}),
                     ],
                     className='card',
@@ -336,7 +331,7 @@ app.layout = html.Div(
                 html.Section(
                     [
                         html.H2('03  ·  Outcomes across seasons'),
-                        html.P('Win rate for the selected family, or vertical spinners by default. Labels show appearances; select All included seasons to compare years. Coverage varies.'),
+                        html.P('Win rate for the selected family, or vertical spinners by default. Labels show appearances; select All included seasons to compare years.'),
                         dcc.Graph(id='season-trend', config={'displayModeBar': False}),
                     ],
                     className='card full',
@@ -345,7 +340,7 @@ app.layout = html.Div(
                     [
                         html.H2('04  ·  Weapon matchup matrix'),
                         html.P(
-                            'Row family win rate against the column family; each cell shows wins / fights. Ø means no fight in the current selection; — marks a within-family pairing. Small counts are less reliable.'
+                            'Row family win rate against the column family; each cell shows wins / fights. Ø means no fight in the current selection; — marks a within-family pairing.'
                         ),
                         dcc.Graph(id='matrix', config={'displayModeBar': False}),
                     ],
@@ -385,7 +380,7 @@ app.layout = html.Div(
             [
                 'Data: ',
                 html.A('BattleBots season profiles', href='https://battlebots.com/robots/', target='_blank'),
-                ' and linked season results. Coverage and classifications vary by season.',
+                ' and linked season results.',
             ]
         ),
     ],
