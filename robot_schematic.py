@@ -11,8 +11,10 @@ import base64
 from dataclasses import dataclass, field
 from functools import lru_cache
 import math
+import re
 import struct
 from typing import Any
+import unicodedata
 import plotly.graph_objects as go
 
 
@@ -77,38 +79,38 @@ MODEL_INFO: dict[str, tuple[str, str]] = {
 
 VARIANT_OPTIONS: dict[str, list[dict[str, str]]] = {
     'Vertical spinner': [
-        {'id': 'disc', 'label': 'Vertical disc', 'examples': 'Witch Doctor, Cobalt, HyperShock', 'summary': 'Large-diameter single or dual-tooth disc concentrates kinetic energy into deep upward bites while front wedgelets win ground clearance.'},
-        {'id': 'drum', 'label': 'Drum spinner', 'examples': 'Minotaur, Copperhead, Ominous', 'summary': 'Compact wide steel cylinder with staggered tooth cleats delivers rapid multi-hit uppercuts with low rotational inertia and a tight wheelbase.'},
+        {'id': 'disc', 'label': 'Vertical disc / 4WD bar', 'examples': 'Witch Doctor, End Game, Bite Force, Cobalt', 'summary': 'Large-diameter disc or compact vertical bar mounted on a 4WD chassis concentrates energy into upward bites while front wedgelets win ground clearance.'},
+        {'id': 'drum', 'label': 'Drum spinner', 'examples': 'Minotaur, Copperhead, HyperShock', 'summary': 'Compact wide steel cylinder with staggered tooth cleats delivers rapid multi-hit uppercuts with low rotational inertia and a tight wheelbase.'},
         {'id': 'eggbeater', 'label': 'Eggbeater', 'examples': 'Riptide, Black Dragon, Glitch', 'summary': 'Open-frame dual-rail rotor combines a drum’s wide engagement zone with high tip speed and open air-gap clearance for deep tooth bite.'},
-        {'id': 'bar', 'label': 'Tall vertical bar', 'examples': 'HUGE, Monsoon, End Game', 'summary': 'High-reach vertical bar (or oversized wheels flanking a slim central pod) strikes downward onto top armor and avoids low wedges.'},
+        {'id': 'bar', 'label': 'Tall vertical bar', 'examples': 'HUGE, Monsoon', 'summary': 'High-reach vertical bar (or oversized wheels flanking a slim central pod) strikes downward onto top armor and avoids low wedges.'},
     ],
     'Horizontal spinner': [
-        {'id': 'bar', 'label': 'Horizontal bar', 'examples': 'Bloodsport, HiJinx, Triton', 'summary': 'Long tapered steel bar mounted on a rigid central spindle maximizes tip reach and stored angular momentum across a wide strike arc.'},
+        {'id': 'bar', 'label': 'Horizontal bar', 'examples': 'Tombstone, Bloodsport, Icewave, HiJinx', 'summary': 'Long tapered steel bar mounted on a rigid central spindle maximizes tip reach and stored angular momentum across a wide strike arc.'},
         {'id': 'disc', 'label': 'Undercutter disc', 'examples': 'Valkyrie, Rotator', 'summary': 'Low-slung toothed disc spins just millimeters off the arena floor to shear under opposing wedges and attack exposed tires.'},
         {'id': 'drum', 'label': 'Horizontal drum', 'examples': 'Malice', 'summary': 'Thick, compact horizontal billet rotor trades raw reach for extreme torsional stiffness and shock survivability on impact.'},
     ],
     'Flipper': [
-        {'id': 'wedge', 'label': 'Wedge launcher', 'examples': 'Hydra, Blip, Lucky, Banshee', 'summary': 'Flush-fitting hinged front spatula driven by pneumatic rams or coil springs channels energy straight underneath an opponent’s chassis.'},
+        {'id': 'wedge', 'label': 'Wedge launcher', 'examples': 'Hydra, Bronco, Blip, Lucky', 'summary': 'Flush-fitting hinged front spatula driven by pneumatic rams or coil springs channels energy straight underneath an opponent’s chassis.'},
     ],
     'Hammer saw': [
         {'id': 'overhead', 'label': 'Articulated saw arm', 'examples': 'SawBlaze, Skorpios, Horizon', 'summary': 'Wide three-prong dustpan forks corral opponents against the front wedge while an overhead truss boom brings a spinning carbide saw down on top.'},
     ],
     'Control / crusher': [
-        {'id': 'crusher', 'label': 'Hydraulic crusher', 'examples': 'Quantum, Kraken', 'summary': 'Twin low bite forks brace the target beneath an arched piercing beak actuated by an oversized rear hydraulic cylinder.'},
-        {'id': 'lifter', 'label': 'Lifter / grappler', 'examples': 'Claw Viper, Big Dill, Gruff, Overhaul', 'summary': 'High-traction 4WD wedge chassis pairs front lifting forks with an upper clamp arm to pin, lift, and slam opponents into arena hazards.'},
+        {'id': 'crusher', 'label': 'Hydraulic crusher', 'examples': 'Quantum, Kraken, Petunia', 'summary': 'Twin low bite forks brace the target beneath an arched piercing beak actuated by an oversized rear hydraulic cylinder.'},
+        {'id': 'lifter', 'label': 'Lifter / grappler', 'examples': 'Claw Viper, Gruff, Overhaul, Big Dill', 'summary': 'High-traction 4WD wedge chassis pairs front lifting forks with an upper clamp arm to pin, lift, and slam opponents into arena hazards.'},
     ],
     'Hammer': [
-        {'id': 'overhead', 'label': 'Overhead hammer', 'examples': 'Beta, Shatter', 'summary': 'Full-perimeter pyramidal wedge armor deflects spinners while a high-speed dorsal hammer delivers concentrated downward blows.'},
+        {'id': 'overhead', 'label': 'Overhead hammer', 'examples': 'Beta, Shatter, Blacksmith, Chomp', 'summary': 'Full-perimeter pyramidal wedge armor deflects spinners while a high-speed dorsal hammer delivers concentrated downward blows.'},
     ],
     'Mixed / modular': [
-        {'id': 'lifter_spinner', 'label': 'Lifter + vertical disc', 'examples': 'Whiplash, Ribbot', 'summary': 'Articulated front lifting arms carry an active vertical disc at the tip, allowing the driver to either lift opponents or cut at varied heights.'},
+        {'id': 'lifter_spinner', 'label': 'Lifter + vertical disc', 'examples': 'Whiplash, Ribbot, Bombshell', 'summary': 'Articulated front lifting arms carry an active vertical disc at the tip, allowing the driver to either lift opponents or cut at varied heights.'},
         {'id': 'combo', 'label': 'Dual-weapon combo', 'examples': 'Fusion', 'summary': 'Reversible dual-ended layout mounts a horizontal undercutter on one face and a vertical drum on the opposite end.'},
     ],
     'Puncher': [
         {'id': 'puncher', 'label': 'Sliding puncher', 'examples': 'Tantrum', 'summary': 'A heavy spinning flywheel drum stays protected behind armored forks and punches forward along linear rails only on contact.'},
     ],
     'Full-body spinner': [
-        {'id': 'shell', 'label': 'Spinning shell', 'examples': 'Gigabyte', 'summary': 'An outer domed steel shell with perimeter tooth bars spins around a stationary central self-righting mast and enclosed drivetrain.'},
+        {'id': 'shell', 'label': 'Spinning shell', 'examples': 'Captain Shrederator, Gigabyte', 'summary': 'An outer domed steel shell with perimeter tooth bars spins around a stationary central self-righting mast and enclosed drivetrain.'},
     ],
     'Other / unclassified': [
         {'id': 'thwackbot', 'label': 'Oversized thwackbot', 'examples': 'Starchild', 'summary': 'Tall spoked wheels surround a narrow hub body and long overhead thwack blade that whips over the chassis during turns and snaps.'},
@@ -125,6 +127,12 @@ ROBOT_ARCHETYPES: dict[str, tuple[str, str]] = {
     'Lock-Jaw': ('Vertical spinner', 'disc'),
     'MaDCaTter': ('Vertical spinner', 'disc'),
     'RIPeroni': ('Vertical spinner', 'disc'),
+    'Bite Force': ('Vertical spinner', 'disc'),
+    'End Game': ('Vertical spinner', 'disc'),
+    'Death Roll': ('Vertical spinner', 'disc'),
+    'Uppercut': ('Vertical spinner', 'disc'),
+    'Deep Six': ('Vertical spinner', 'disc'),
+    'Yeti': ('Vertical spinner', 'drum'),
     'Minotaur': ('Vertical spinner', 'drum'),
     'Copperhead': ('Vertical spinner', 'drum'),
     'Ominous': ('Vertical spinner', 'drum'),
@@ -133,18 +141,30 @@ ROBOT_ARCHETYPES: dict[str, tuple[str, str]] = {
     'Riptide': ('Vertical spinner', 'eggbeater'),
     'Black Dragon': ('Vertical spinner', 'eggbeater'),
     'Glitch': ('Vertical spinner', 'eggbeater'),
+    'Manta': ('Vertical spinner', 'eggbeater'),
+    'Magnitude': ('Vertical spinner', 'eggbeater'),
     'HUGE': ('Vertical spinner', 'bar'),
+    'Huge': ('Vertical spinner', 'bar'),
     'Monsoon': ('Vertical spinner', 'bar'),
-    'End Game': ('Vertical spinner', 'bar'),
+    'Tombstone': ('Horizontal spinner', 'bar'),
+    'Icewave': ('Horizontal spinner', 'bar'),
     'Bloodsport': ('Horizontal spinner', 'bar'),
     'HiJinx': ('Horizontal spinner', 'bar'),
     'Triton': ('Horizontal spinner', 'bar'),
+    'Perfect Phoenix': ('Horizontal spinner', 'bar'),
+    'Blade': ('Horizontal spinner', 'bar'),
     'Valkyrie': ('Horizontal spinner', 'disc'),
     'Rotator': ('Horizontal spinner', 'disc'),
+    'Texas Twister': ('Horizontal spinner', 'disc'),
+    'Retrograde': ('Horizontal spinner', 'disc'),
+    'Calypso': ('Horizontal spinner', 'disc'),
+    "The Disk O' Inferno": ('Horizontal spinner', 'disc'),
     'Malice': ('Horizontal spinner', 'drum'),
     'Hydra': ('Flipper', 'wedge'),
+    'Bronco': ('Flipper', 'wedge'),
     'Blip': ('Flipper', 'wedge'),
     'Lucky': ('Flipper', 'wedge'),
+    'SubZero': ('Flipper', 'wedge'),
     'Banshee': ('Flipper', 'wedge'),
     'Mammoth': ('Flipper', 'wedge'),
     'SawBlaze': ('Hammer saw', 'overhead'),
@@ -152,18 +172,39 @@ ROBOT_ARCHETYPES: dict[str, tuple[str, str]] = {
     'Horizon': ('Hammer saw', 'overhead'),
     'Quantum': ('Control / crusher', 'crusher'),
     'Kraken': ('Control / crusher', 'crusher'),
+    'Petunia': ('Control / crusher', 'crusher'),
+    'Photon Storm': ('Control / crusher', 'crusher'),
     'Claw Viper': ('Control / crusher', 'lifter'),
     'Big Dill': ('Control / crusher', 'lifter'),
     'Gruff': ('Control / crusher', 'lifter'),
     'Overhaul': ('Control / crusher', 'lifter'),
+    'DUCK!': ('Control / crusher', 'lifter'),
+    'Complete Control': ('Control / crusher', 'lifter'),
     'Beta': ('Hammer', 'overhead'),
     'Shatter': ('Hammer', 'overhead'),
+    'Blacksmith': ('Hammer', 'overhead'),
+    'Chomp': ('Hammer', 'overhead'),
     'Whiplash': ('Mixed / modular', 'lifter_spinner'),
     'Ribbot': ('Mixed / modular', 'lifter_spinner'),
+    'Bombshell': ('Mixed / modular', 'lifter_spinner'),
     'Fusion': ('Mixed / modular', 'combo'),
     'Tantrum': ('Puncher', 'puncher'),
+    'Captain Shrederator': ('Full-body spinner', 'shell'),
     'Gigabyte': ('Full-body spinner', 'shell'),
+    'Shellshock': ('Full-body spinner', 'shell'),
     'Starchild': ('Other / unclassified', 'thwackbot'),
+}
+
+
+def _robot_key(name: str | None) -> str:
+    if not name:
+        return ''
+    normed = unicodedata.normalize('NFKD', str(name)).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]', '', normed)
+
+
+_ROBOT_ARCHETYPES_BY_KEY: dict[str, tuple[str, str]] = {
+    _robot_key(name): val for name, val in ROBOT_ARCHETYPES.items()
 }
 
 
@@ -2049,6 +2090,8 @@ def _build_full_body_spinner(asm: RobotAssembly) -> None:
         explode=(0.0, 0.0, 0.34),
         pivot=(0.0, 0.0, 0.22),
         parent='fbs_shell',
+        anchor=(-0.86, 0.0, 0.12),
+        show_label=True,
     )
     # Conical tiered shell
     shell.mesh.add_cylinder_oriented((0.0, 0.0, 0.06), (0.0, 0.0, 0.24), 0.84, 0.72, segments=36, bevel=0.015, cap0=False)
@@ -2299,20 +2342,88 @@ _BUILDERS = {
 }
 
 
-def resolve_archetype(family: str | None, variant: str | None = None, robot: str | None = None) -> tuple[str, str]:
+def infer_schematic_variant(
+    family: str,
+    robot: str | None = None,
+    weapon_types: tuple[str, ...] | list[str] | None = None,
+) -> str:
+    """Infer the closest illustrative 3D schematic sub-variant from recorded types & robot."""
+    opts = VARIANT_OPTIONS.get(family, [])
+    if not opts:
+        return 'unknown'
+    valid_ids = {o['id'] for o in opts}
+    rkey = _robot_key(robot)
+    types_text = ' | '.join(str(t).lower() for t in (weapon_types or ()) if t)
+
+    if family == 'Vertical spinner':
+        if 'eggbeater' in types_text or 'egg beater' in types_text:
+            return 'eggbeater'
+        if rkey in ('huge', 'monsoon'):
+            return 'bar'
+        if 'drum' in types_text:
+            return 'drum'
+        if rkey in _ROBOT_ARCHETYPES_BY_KEY and _ROBOT_ARCHETYPES_BY_KEY[rkey][0] == family:
+            cand = _ROBOT_ARCHETYPES_BY_KEY[rkey][1]
+            if cand in valid_ids:
+                return cand
+        return 'disc'
+
+    if family == 'Horizontal spinner':
+        if 'undercutter' in types_text:
+            return 'disc'
+        if 'drum' in types_text:
+            return 'drum'
+        if rkey in _ROBOT_ARCHETYPES_BY_KEY and _ROBOT_ARCHETYPES_BY_KEY[rkey][0] == family:
+            cand = _ROBOT_ARCHETYPES_BY_KEY[rkey][1]
+            if cand in valid_ids:
+                return cand
+        if 'disc' in types_text or 'disk' in types_text:
+            return 'disc'
+        return 'bar'
+
+    if family == 'Control / crusher':
+        if ('crusher' in types_text or 'krusher' in types_text or 'piercing' in types_text) and 'lifter' not in types_text:
+            return 'crusher'
+        if rkey in _ROBOT_ARCHETYPES_BY_KEY and _ROBOT_ARCHETYPES_BY_KEY[rkey][0] == family:
+            cand = _ROBOT_ARCHETYPES_BY_KEY[rkey][1]
+            if cand in valid_ids:
+                return cand
+        if 'crusher' in types_text or 'krusher' in types_text or 'piercing' in types_text:
+            return 'crusher'
+        return 'lifter'
+
+    if family == 'Mixed / modular':
+        if 'combo' in types_text or 'bi-weapon' in types_text:
+            return 'combo'
+        if rkey in _ROBOT_ARCHETYPES_BY_KEY and _ROBOT_ARCHETYPES_BY_KEY[rkey][0] == family:
+            cand = _ROBOT_ARCHETYPES_BY_KEY[rkey][1]
+            if cand in valid_ids:
+                return cand
+        return 'lifter_spinner'
+
+    return opts[0]['id']
+
+
+def resolve_archetype(
+    family: str | None,
+    variant: str | None = None,
+    robot: str | None = None,
+    weapon_types: tuple[str, ...] | list[str] | None = None,
+) -> tuple[str, str]:
     """Resolve a canonical (family, variant) pair from UI inputs."""
-    if robot and robot in ROBOT_ARCHETYPES and (not family or family == ROBOT_ARCHETYPES[robot][0]):
-        rf, rv = ROBOT_ARCHETYPES[robot]
-        if not variant or not any(o['id'] == variant for o in VARIANT_OPTIONS.get(rf, [])):
-            return rf, rv
-        return rf, variant
+    rkey = _robot_key(robot)
+    if not family and rkey in _ROBOT_ARCHETYPES_BY_KEY:
+        rf, rv = _ROBOT_ARCHETYPES_BY_KEY[rkey]
+        if variant and any(o['id'] == variant for o in VARIANT_OPTIONS.get(rf, [])):
+            return rf, variant
+        return rf, infer_schematic_variant(rf, robot, weapon_types) if weapon_types else rv
     fam = family if family in VARIANT_OPTIONS or family == 'Unknown' else 'Vertical spinner'
     if fam == 'Unknown':
         return 'Unknown', 'unknown'
     opts = VARIANT_OPTIONS[fam]
     if variant and any(o['id'] == variant for o in opts):
         return fam, variant
-    return fam, opts[0]['id']
+    return fam, infer_schematic_variant(fam, robot, weapon_types)
 
 
 @lru_cache(maxsize=32)
@@ -2322,8 +2433,8 @@ def build_lab_scene(family: str | None = 'Vertical spinner', variant: str | None
     if fam == 'Unknown':
         title = 'Unknown weapon profile'
         subtitle = 'Missing official profile data'
-        desc = 'Two robots in this dataset lack retrieved official profile pages, so no specific weapon schematic is rendered.'
-        examples = 'Captain Shrederator, Death Roll'
+        desc = 'No specific weapon profile is available for this selection, so no weapon geometry is assumed.'
+        examples = ''
     else:
         title = MODEL_INFO[fam][0]
         opt = next(o for o in VARIANT_OPTIONS[fam] if o['id'] == var)
@@ -2345,6 +2456,23 @@ def build_lab_scene(family: str | None = 'Vertical spinner', variant: str | None
         'parts': [p.to_dict() for p in asm.parts.values()],
         'links': asm.links,
     }
+
+
+@lru_cache(maxsize=32)
+def get_scene_parts_meta(family: str | None = 'Vertical spinner', variant: str | None = None) -> tuple[dict[str, Any], ...]:
+    """Return cached lightweight metadata for all modeled parts of a schematic."""
+    scene = build_lab_scene(family, variant)
+    return tuple(
+        {
+            'id': p['id'],
+            'name': p['name'],
+            'role': p['role'],
+            'description': p['description'],
+            'color': p['color'],
+            'showLabel': bool(p.get('showLabel', False)),
+        }
+        for p in scene['parts']
+    )
 
 
 def make_robot(family: str | None, variant: str | None = None) -> go.Figure:
