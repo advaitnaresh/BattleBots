@@ -54,9 +54,34 @@ for row in historic:
         'source_urls': ' | '.join(sources),
         'source_count': str(len(sources)),
     })
+# Correct Uppercut’s mechanical family while preserving the original profile label.
+# BattleBots profiles say "Puncher"; the machine uses a vertical spinning bar.
+# Sources: https://battlebots.com/robot/uppercut-2019/ and
+# https://battlebots.fandom.com/wiki/Uppercut
+for row in records:
+    for side in ('winner', 'loser'):
+        if norm(row[side]) == 'uppercut':
+            row[f'{side}_family'] = 'Vertical spinner'
+            sources = row['source_urls'].split(' | ')
+            ref = 'https://battlebots.fandom.com/wiki/Uppercut'
+            if ref not in sources:
+                sources.append(ref)
+            row['source_urls'] = ' | '.join(sources)
+            row['source_count'] = str(len(sources))
+# Verified 2015 Tombstone results; one disputed KO time remains unknown.
+for row in json.loads((data / 'tombstone_2015_recoveries.json').read_text()):
+    records.append({
+        'year': str(row['year']), 'episode': str(row['episode']),
+        'stage': 'Stage not verified', 'winner': row['winner'], 'loser': row['loser'],
+        'winner_type': row['winner_type'], 'loser_type': row['loser_type'],
+        'winner_family': row['winner_family'], 'loser_family': row['loser_family'],
+        'method': row['method'], 'ko_seconds': row['ko_seconds'] or '',
+        'source_urls': ' | '.join(row['sources']), 'source_count': str(len(row['sources'])),
+    })
+records.sort(key=lambda r: (int(r['year']), int(r['episode']), r['winner']))
 fields = ['year', 'episode', 'stage', 'winner', 'loser', 'winner_type', 'loser_type', 'winner_family', 'loser_family', 'method', 'ko_seconds', 'source_urls', 'source_count']
 with (data / 'fights.csv').open('w', newline='') as f:
     writer = csv.DictWriter(f, fieldnames=fields, lineterminator='\n')
     writer.writeheader()
     writer.writerows(records)
-print(f'{len(records)} fights: {len(current)} in 2023 and {len(historic)} earlier')
+print(f'{len(records)} fights after verified recoveries and classification corrections')

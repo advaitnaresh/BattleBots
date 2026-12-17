@@ -19,12 +19,12 @@ Use the **season**, **stage**, **weapon family**, and **robot** filters to narro
 
 ## Data and interpretation
 
-The dataset is a **partial compilation** of 564 one-on-one fights across seven seasons. It combines official season-specific robot descriptions with season-result tables and episode summaries from Wikipedia; the original 2023 subset uses official World Championship VII robot histories:
+The dataset is a **partial compilation** of 569 one-on-one fights across seven seasons. It combines official season-specific robot descriptions with season-result tables and episode summaries from Wikipedia; the original 2023 subset uses official World Championship VII robot histories:
 
-- The six earlier seasons contribute **437 fights**: 2015 (12), 2016 (40), 2018 (95), 2019 (98), 2020 (93), and 2021–22 (99). In 515 distinct earlier-season candidates, 24 lacked an exact season-specific profile match 53 had at least one unclassified weapon description, and one had a disputed finish method; these fights were excluded. Some automatically unpaired result mentions were recovered by manual review; other mentions and multi-robot fights remain outside the dataset. The exclusions can bias the results.
+- The six earlier seasons contribute **442 fights**: 2015 (17), 2016 (40), 2018 (95), 2019 (98), 2020 (93), and 2021–22 (99). In 515 distinct earlier-season candidates, 24 lacked an exact season-specific profile match 53 had at least one unclassified weapon description, and one had a disputed finish method; these fights were initially excluded; five 2015 Tombstone fights were subsequently recovered from official match history. Some automatically unpaired result mentions were recovered by manual review; other mentions and multi-robot fights remain outside the dataset. The exclusions can bias the results.
 - **127 fights** are included from 2023. The original extraction covered **48 of 50** scheduled profiles. The official WCVII profiles for Death Roll and Captain Shrederator were subsequently recovered, filling the nine missing weapon classifications. Four fights involving Starchild were excluded with the unclassified family, also removing those opponents' results.
 - Earlier-season stage labels are **not verified**; the 2023 labels are inferred from episode numbers. Not all seasons, episodes, robots, or available fights are represented.
-- The same robot may appear repeatedly, and its fight-specific weapon configuration may differ from its season profile. Groupings are a documented interpretation, not official weapon categories. Official profiles corroborated the outcomes of 282 episode-matched fights and supplied 136 previously missing knockout times. Three knockout times with conflicting sources are kept missing. In total, 343 of 364 knockout records include a time.
+- The same robot may appear repeatedly, and its fight-specific weapon configuration may differ from its season profile. Groupings are a documented interpretation, not official weapon categories. Official profiles corroborated the outcomes of 282 episode-matched fights and supplied 136 previously missing knockout times. Four knockout times with conflicting sources are kept missing, including Tombstone vs Bronco in 2015. In total, 346 of 368 knockout records include a time. Uppercut is grouped with vertical spinners by mechanism while its original profile label is retained.
 - The interface normalizes verified robot-name spelling and capitalization variants for filtering; original names remain in the source CSVs.
 
 Win rates count **robot appearances**, not independent fights. When two robots in the same family meet, that fight contributes one win and one loss to the family. Knockout timing includes only recorded knockouts with a time. Results are descriptive: differences in opponents, individual robots, driving, repairs, and sample sizes mean a weapon type alone cannot be credited with causing a win.
@@ -51,6 +51,7 @@ On Windows, activate the environment with `.venv\Scripts\activate` instead. Open
 | `assets/` | WebGL renderer, styling, and visual assets |
 | `data/fights.csv` | Cleaned fight-level data used by the dashboard |
 | `data/fights_wc7.csv` | Preserved 2023 dataset before the multi-season merge |
+| `data/tombstone_2015_recoveries.json` | Five reviewed 2015 fight recoveries |
 | `data/wcvii_profile_recoveries.json` | Two recovered official WCVII profiles and weapon classifications |
 | `data/multi_season_candidates.csv` | Earlier-season rows matched to season-specific profiles |
 | `data/multi_season_audit.json` | Earlier-season coverage and excluded or ambiguous records |

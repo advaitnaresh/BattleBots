@@ -158,6 +158,7 @@ app.layout = html.Div(
                 html.Div('THE QUESTION', className='eyebrow'),
                 html.H2('Which weapon designs win and score knockouts most often?'),
                 html.P('Follow the evidence from broad weapon families to the distinctive designs hidden within them.'),
+                html.P('Across all included fights, punchers have the highest recorded win rate: 14 wins in 21 appearances (66.7%), all by Tantrum. Vertical spinners have 255 wins in 448 appearances (56.9%).'),
             ],
             className='question',
             id='explore',

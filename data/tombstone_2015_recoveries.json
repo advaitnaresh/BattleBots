@@ -1,0 +1,102 @@
+[
+  {
+    "season": 6,
+    "episode": 2,
+    "winner": "Tombstone",
+    "loser": "Counter Revolution",
+    "method": "KO",
+    "ko_seconds": 37,
+    "source_kind": "result table",
+    "winner_type": "Bar Spinner",
+    "loser_type": "Dual Vertical Spinner",
+    "reason": "ambiguous or unclassified weapon",
+    "year": 2015,
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BattleBots_season_6",
+      "https://battlebots.com/robot/tombstone/",
+      "https://battlebots.com/coreweave-hoh/tombstone/"
+    ]
+  },
+  {
+    "season": 6,
+    "episode": 4,
+    "winner": "Tombstone",
+    "loser": "Radioactive",
+    "method": "KO",
+    "ko_seconds": 69,
+    "source_kind": "result table",
+    "winner_type": "Bar Spinner",
+    "loser_type": "HammerBot with Articulated Driving Pods",
+    "reason": "ambiguous or unclassified weapon",
+    "year": 2015,
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Hammer",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BattleBots_season_6",
+      "https://battlebots.com/robot/tombstone/",
+      "https://battlebots.com/coreweave-hoh/tombstone/"
+    ]
+  },
+  {
+    "season": 6,
+    "episode": 5,
+    "winner": "Tombstone",
+    "loser": "Witch Doctor",
+    "method": "KO",
+    "ko_seconds": 61,
+    "source_kind": "result table",
+    "winner_type": "Bar Spinner",
+    "loser_type": "Drum Spinner with Flame-Spitting Partner Bot",
+    "reason": "ambiguous or unclassified weapon",
+    "year": 2015,
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Vertical spinner",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BattleBots_season_6",
+      "https://battlebots.com/robot/tombstone/",
+      "https://battlebots.com/coreweave-hoh/tombstone/"
+    ]
+  },
+  {
+    "season": 6,
+    "episode": 6,
+    "winner": "Tombstone",
+    "loser": "Bronco",
+    "method": "KO",
+    "ko_seconds": null,
+    "source_kind": "result table",
+    "winner_type": "Bar Spinner",
+    "loser_type": "Launcher",
+    "reason": "ambiguous or unclassified weapon",
+    "year": 2015,
+    "winner_family": "Horizontal spinner",
+    "loser_family": "Flipper",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BattleBots_season_6",
+      "https://battlebots.com/robot/tombstone/",
+      "https://battlebots.com/coreweave-hoh/tombstone/"
+    ]
+  },
+  {
+    "season": 6,
+    "episode": 6,
+    "winner": "Bite Force",
+    "loser": "Tombstone",
+    "method": "JD",
+    "ko_seconds": null,
+    "source_kind": "result table",
+    "winner_type": "Grappler",
+    "loser_type": "Bar Spinner",
+    "reason": "ambiguous or unclassified weapon",
+    "year": 2015,
+    "winner_family": "Control / crusher",
+    "loser_family": "Horizontal spinner",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BattleBots_season_6",
+      "https://battlebots.com/robot/tombstone/",
+      "https://battlebots.com/coreweave-hoh/tombstone/"
+    ]
+  }
+]
